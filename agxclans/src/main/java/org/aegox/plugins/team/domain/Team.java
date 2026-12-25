@@ -1,4 +1,4 @@
-package org.aegox.plugins.team.domain;
+﻿package org.aegox.plugins.team.domain;
 
 import org.aegox.plugins.core.Main;
 import org.aegox.plugins.storage.engine.TeamStorage;
@@ -12,7 +12,7 @@ import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 
 /**
- * Representa un equipo (clan) en BetterTeams.
+ * Representa un equipo (clan) en AGX Clans.
  * Paquete: org.aegox.plugins.team.domain
  *
  * @author booksaw / aegox
@@ -132,3 +132,4 @@ public class Team {
         return Objects.hash(id);
     }
 }
+

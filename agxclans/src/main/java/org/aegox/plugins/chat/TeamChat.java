@@ -1,4 +1,4 @@
-package org.aegox.plugins.chat.teamally;
+﻿package org.aegox.plugins.chat.teamally;
 
 import org.aegox.plugins.core.Main;
 import org.aegox.plugins.team.domain.Team;
@@ -22,12 +22,12 @@ public class TeamChat implements Listener {
 
         if (team == null) return;
 
-        // Si el jugador está en modo chat de equipo
+        // Si el jugador estÃ¡ en modo chat de equipo
         if (plugin.getTeamManager().isInTeamChat(player)) {
             event.setCancelled(true);
             String message = event.getMessage();
-            String formatted = plugin.getConfig().getString("prefixFormat", "&7[&6BetterTeams&7] ") +
-                    "&b[Equipo]&f" + player.getName() + "§f: " + message;
+            String formatted = plugin.getConfig().getString("prefixFormat", "&7[&6AGX Clans&7] ") +
+                    "&b[Equipo]&f" + player.getName() + "Â§f: " + message;
 
             // Enviar a todos los miembros del equipo
             team.getMembers().forEach(uuid -> {
@@ -39,8 +39,8 @@ public class TeamChat implements Listener {
         } else if (plugin.getTeamManager().isInAllyChat(player)) {
             event.setCancelled(true);
             String message = event.getMessage();
-            String formatted = plugin.getConfig().getString("prefixFormat", "&7[&6BetterTeams&7] ") +
-                    "&d[Aliado]&f" + player.getName() + "§f: " + message;
+            String formatted = plugin.getConfig().getString("prefixFormat", "&7[&6AGX Clans&7] ") +
+                    "&d[Aliado]&f" + player.getName() + "Â§f: " + message;
 
             // Enviar a miembros del equipo y aliados
             team.getMembers().forEach(uuid -> {
@@ -64,3 +64,4 @@ public class TeamChat implements Listener {
         }
     }
 }
+

@@ -1,7 +1,7 @@
-﻿# BetterTeams - Mensajes en español
+﻿# AGX Clans - Mensajes en español
 # Soporta PlaceholderAPI y MiniMessage (colores hex/RGB)
 
-prefix: '&7[&6BetterTeams&7] '
+prefix: '&7[&6AGX Clans&7] '
 
 # Errores generales
 invalidArg: '&4Argumentos inválidos'
@@ -81,6 +81,7 @@ war.declared: '&4¡Su equipo está ahora en guerra con &b{0}'
 war.ended: '&6La guerra con &b{0} &6ha terminado'
 
 # Admin
-admin.reload: '&6BetterTeams recargado'
+admin.reload: '&6AGX Clans recargado'
 admin.purge: '&6Puntuaciones de todos los equipos reiniciadas'
 admin.noPerm: '&4No tienes permiso para hacer eso'
+

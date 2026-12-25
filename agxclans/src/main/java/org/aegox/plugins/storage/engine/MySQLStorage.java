@@ -1,4 +1,4 @@
-package org.aegox.plugins.storage.engine;
+﻿package org.aegox.plugins.storage.engine;
 
 import org.aegox.plugins.core.Main;
 import org.bukkit.configuration.file.FileConfiguration;
@@ -19,7 +19,7 @@ public class MySQLStorage implements TeamStorage {
         try {
             String host = config.getString("database.host", "localhost");
             int port = config.getInt("database.port", 3306);
-            String database = config.getString("database.database", "betterteams");
+            String database = config.getString("database.database", "AGX Clans");
             String user = config.getString("database.user", "root");
             String password = config.getString("database.password", "password");
 
@@ -97,3 +97,4 @@ public class MySQLStorage implements TeamStorage {
         if (connection != null && !connection.isClosed()) connection.close();
     }
 }
+

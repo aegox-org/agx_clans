@@ -1,4 +1,4 @@
-﻿# BetterTeams configuración principal
+﻿# AGX Clans configuración principal
 # Paquete: org.aegox.plugins.core
 
 # Idioma del plugin (en, es, etc.)
@@ -21,7 +21,7 @@ encryptSensitiveData: true
 encryptionKey: "cambia_esta_clave_por_una_segura_32_chars"
 
 # Prefijo de mensajes
-prefixFormat: '&7[&6BetterTeams&7] '
+prefixFormat: '&7[&6AGX Clans&7] '
 
 # Nombre del equipo sobre la cabeza
 prefix: name
@@ -125,3 +125,4 @@ command.teama:
 
 # Tab completion
 tabCompletion: true
+

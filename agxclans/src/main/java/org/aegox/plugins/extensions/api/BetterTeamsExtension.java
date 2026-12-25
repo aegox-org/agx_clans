@@ -1,4 +1,4 @@
-package org.aegox.plugins.extensions.api;
+﻿package org.aegox.plugins.extensions.api;
 
 import org.aegox.plugins.core.Main;
 import org.bukkit.plugin.Plugin;
@@ -6,61 +6,61 @@ import org.bukkit.plugin.Plugin;
 import java.util.List;
 
 /**
- * Interfaz para extensiones de BetterTeams / AGX Clans.
+ * Interfaz para extensiones de AGX Clans / AGX Clans.
  * 
  * Las extensiones permiten agregar funcionalidad al plugin sin modificar
- * el núcleo principal. Cada extensión se carga desde un JAR en la carpeta
- * plugins/BetterTeams/extensions/.
+ * el nÃºcleo principal. Cada extensiÃ³n se carga desde un JAR en la carpeta
+ * plugins/AGX Clans/extensions/.
  *
  * @author aegox
  * @version 5.2.0
  */
-public interface BetterTeamsExtension {
+public interface AGX ClansExtension {
 
     /**
-     * Obtiene el nombre de la extensión.
-     * @return Nombre único de la extensión
+     * Obtiene el nombre de la extensiÃ³n.
+     * @return Nombre Ãºnico de la extensiÃ³n
      */
     String getName();
 
     /**
-     * Obtiene la versión de la extensión.
-     * @return Versión de la extensión
+     * Obtiene la versiÃ³n de la extensiÃ³n.
+     * @return VersiÃ³n de la extensiÃ³n
      */
     String getVersion();
 
     /**
-     * Obtiene el autor de la extensión.
+     * Obtiene el autor de la extensiÃ³n.
      * @return Nombre del autor
      */
     String getAuthor();
 
     /**
-     * Obtiene una descripción de la extensión.
-     * @return Descripción de la extensión
+     * Obtiene una descripciÃ³n de la extensiÃ³n.
+     * @return DescripciÃ³n de la extensiÃ³n
      */
     default String getDescription() {
         return "No description provided";
     }
 
     /**
-     * Obtiene la versión mínima de BetterTeams requerida.
-     * @return Versión mínima requerida
+     * Obtiene la versiÃ³n mÃ­nima de AGX Clans requerida.
+     * @return VersiÃ³n mÃ­nima requerida
      */
     default String getRequiredVersion() {
         return "5.2.0";
     }
 
     /**
-     * Verifica si la extensión está habilitada.
-     * @return true si está habilitada
+     * Verifica si la extensiÃ³n estÃ¡ habilitada.
+     * @return true si estÃ¡ habilitada
      */
     default boolean isEnabled() {
         return true;
     }
 
     /**
-     * Obtiene los permisos que esta extensión requiere.
+     * Obtiene los permisos que esta extensiÃ³n requiere.
      * @return Conjunto de nodos de permiso
      */
     default java.util.Set<String> getPermissions() {
@@ -68,18 +68,19 @@ public interface BetterTeamsExtension {
     }
 
     /**
-     * Se llama cuando la extensión se inicializa.
-     * Aquí se registran comandos, listeners, eventos, etc.
+     * Se llama cuando la extensiÃ³n se inicializa.
+     * AquÃ­ se registran comandos, listeners, eventos, etc.
      *
-     * @param plugin Instancia principal de BetterTeams
+     * @param plugin Instancia principal de AGX Clans
      */
     void onEnable(Main plugin);
 
     /**
-     * Se llama cuando la extensión se deshabilita.
-     * Aquí se deben limpiar recursos, desregistrar eventos, etc.
+     * Se llama cuando la extensiÃ³n se deshabilita.
+     * AquÃ­ se deben limpiar recursos, desregistrar eventos, etc.
      *
-     * @param plugin Instancia principal de BetterTeams
+     * @param plugin Instancia principal de AGX Clans
      */
     void onDisable(Main plugin);
 }
+

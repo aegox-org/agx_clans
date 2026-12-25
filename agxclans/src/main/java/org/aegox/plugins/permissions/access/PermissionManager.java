@@ -1,4 +1,4 @@
-package org.aegox.plugins.permissions.access;
+﻿package org.aegox.plugins.permissions.access;
 
 import org.aegox.plugins.core.Main;
 import org.bukkit.entity.Player;
@@ -12,7 +12,7 @@ public class PermissionManager {
     private final Main plugin;
     private final Map<String, Set<String>> rolePermissions = new HashMap<>();
     private final Map<String, Integer> roleHierarchy = new HashMap<>();
-    private static final Pattern DYNAMIC_LIMIT = Pattern.compile("betterteams\\.limit\\.(\\d+)");
+    private static final Pattern DYNAMIC_LIMIT = Pattern.compile("AGX Clans\\.limit\\.(\\d+)");
 
     public PermissionManager(Main plugin) {
         this.plugin = plugin;
@@ -21,16 +21,16 @@ public class PermissionManager {
 
     private void loadDefaultPermissions() {
         Set<String> defaults = new HashSet<>();
-        defaults.add("betterteams.chat");
-        defaults.add("betterteams.warp");
+        defaults.add("AGX Clans.chat");
+        defaults.add("AGX Clans.warp");
         rolePermissions.put("DEFAULT", defaults);
         roleHierarchy.put("DEFAULT", 0);
 
         Set<String> admins = new HashSet<>();
-        admins.add("betterteams.invite");
-        admins.add("betterteams.kick");
-        admins.add("betterteams.promote");
-        admins.add("betterteams.demote");
+        admins.add("AGX Clans.invite");
+        admins.add("AGX Clans.kick");
+        admins.add("AGX Clans.promote");
+        admins.add("AGX Clans.demote");
         rolePermissions.put("ADMIN", admins);
         roleHierarchy.put("ADMIN", 10);
 
@@ -60,7 +60,7 @@ public class PermissionManager {
 
     private boolean hasLimitPermission(Player player, int limit) {
         for (int i = 100; i >= 1; i--) {
-            String node = "betterteams.limit." + i;
+            String node = "AGX Clans.limit." + i;
             if (player.hasPermission(node) && i <= limit) {
                 return true;
             }
@@ -91,3 +91,4 @@ public class PermissionManager {
         return childHierarchy >= parentHierarchy;
     }
 }
+

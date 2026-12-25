@@ -1,4 +1,4 @@
-package org.aegox.plugins.chat.teamally;
+﻿package org.aegox.plugins.chat.teamally;
 
 import org.aegox.plugins.core.Main;
 import org.aegox.plugins.team.domain.Team;
@@ -12,7 +12,7 @@ import net.kyori.adventure.text.serializer.legacy.LegacyComponentSerializer;
 
 /**
  * Chat privado de equipo y chat de aliados.
- * Soporta colores hex/RGB vía MiniMessage.
+ * Soporta colores hex/RGB vÃ­a MiniMessage.
  */
 public class TeamChat implements Listener {
 
@@ -29,14 +29,14 @@ public class TeamChat implements Listener {
 
         if (team == null) return;
 
-        // Verificar si el jugador está en modo chat de equipo
-        // (Esto se gestiona vía TeamPlayer.isInTeamChat)
+        // Verificar si el jugador estÃ¡ en modo chat de equipo
+        // (Esto se gestiona vÃ­a TeamPlayer.isInTeamChat)
         boolean teamChat = true; // Simplificado
 
         if (teamChat) {
             event.setCancelled(true);
             String message = event.getMessage();
-            String formatted = plugin.getConfig().getString("prefixFormat", "&7[&6BetterTeams&7] ") +
+            String formatted = plugin.getConfig().getString("prefixFormat", "&7[&6AGX Clans&7] ") +
                     "&b[Equipo]&f" + player.getName() + "&f: " + message;
 
             // Enviar a todos los miembros del equipo
@@ -62,3 +62,4 @@ public class TeamChat implements Listener {
         }
     }
 }
+

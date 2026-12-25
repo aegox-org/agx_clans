@@ -1,9 +1,9 @@
-﻿# AGENTS.md - BetterTeams (agx-clans)
+﻿# AGENTS.md - AGX Clans (agx-clans)
 
-Este archivo brinda instrucciones a agentes de IA que trabajen sobre el repositorio **BetterTeams** (paquete `org.aegox.plugins`).
+Este archivo brinda instrucciones a agentes de IA que trabajen sobre el repositorio **AGX Clans** (paquete `org.aegox.plugins`).
 
-> Repositorio: `C:\Users\Hp 15-Fb3093\OneDrive\Documents\opencode-mc-proyects\agx-clans\BetterTeams`  
-> Proyecto: **BetterTeams** (agx-clans) — Plugin de equipos/clanes para Minecraft  
+> Repositorio: `C:\Users\Hp 15-Fb3093\OneDrive\Documents\opencode-mc-proyects\agx-clans\AGX Clans`  
+> Proyecto: **AGX Clans** (agx-clans) — Plugin de equipos/clanes para Minecraft  
 > Versión: **5.3.0**  
 > Paquete base: **org.aegox.plugins**  
 > Versiones de Minecraft soportadas: **1.19.x, 1.20.x, 1.21.x, 26.x.x**  
@@ -28,7 +28,7 @@ org.aegox.plugins
 ├── chest.claims              (M12) - ChestClaim, reclamación de cofres
 ├── enderchest.shared         (M13) - SharedEnderChest, ender chest compartido
 ├── levels.score              (M14) - LevelManager, niveles escalonados, puntuación
-├── extensions.api            (M16) - BetterTeamsExtension, ExtensionManager, ExtensionInfo
+├── extensions.api            (M16) - AGX ClansExtension, ExtensionManager, ExtensionInfo
 ├── localization              (M18) - MessageLoader, mensajes en español, 30+ idiomas
 ├── security.audit            (M19) - AuditLogger, RateLimiter, InputSanitizer, SecurityManager
 ├── testing.qa                (M20) - Pruebas JUnit 5
@@ -43,7 +43,7 @@ org.aegox.plugins
 
 ## Cómo compilar
 
-Desde la raíz del repositorio (`BetterTeams/`):
+Desde la raíz del repositorio (`AGX Clans/`):
 
 ```bash
 # Compilar todo
@@ -115,16 +115,16 @@ El JAR resultante se genera en `agxclans/target/AgxClans-5.3.0.jar` y se copia a
 
 ## Permisos
 
-Prefijo: `betterteams.*`
+Prefijo: `AGX Clans.*`
 
-- `betterteams.standard` — Acceso básico al sistema (default: true)
-- `betterteams.admin` — Acceso a comandos de admin (default: op)
-- `betterteams.cooldown.bypass` — Saltar enfriamientos (default: op)
-- `betterteams.limit.<numero>` — Límite de tamaño de equipo (default: false)
+- `AGX Clans.standard` — Acceso básico al sistema (default: true)
+- `AGX Clans.admin` — Acceso a comandos de admin (default: op)
+- `AGX Clans.cooldown.bypass` — Saltar enfriamientos (default: op)
+- `AGX Clans.limit.<numero>` — Límite de tamaño de equipo (default: false)
 
 ## Extensiones
 
-El sistema de extensiones permite cargar JARs desde `plugins/BetterTeams/extensions/`.
+El sistema de extensiones permite cargar JARs desde `plugins/AGX Clans/extensions/`.
 
 Extensiones incluidas:
 - **discord-extension**: Notificaciones de Discord vía webhook
@@ -140,3 +140,4 @@ Extensiones incluidas:
 ## Licencia
 
 MIT License
+

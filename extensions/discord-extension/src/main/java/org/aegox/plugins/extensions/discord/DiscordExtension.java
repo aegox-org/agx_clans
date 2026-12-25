@@ -1,7 +1,7 @@
-package org.aegox.plugins.extensions.discord;
+﻿package org.aegox.plugins.extensions.discord;
 
 import org.aegox.plugins.core.Main;
-import org.aegox.plugins.extensions.api.BetterTeamsExtension;
+import org.aegox.plugins.extensions.api.AGX ClansExtension;
 import org.aegox.plugins.extensions.api.ExtensionInfo;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
@@ -12,7 +12,7 @@ import org.bukkit.event.player.PlayerQuitEvent;
 import java.io.File;
 import java.util.logging.Level;
 
-public class DiscordExtension implements BetterTeamsExtension {
+public class DiscordExtension implements AGX ClansExtension {
 
     private DiscordWebhookManager webhookManager;
     private Main plugin;
@@ -39,7 +39,7 @@ public class DiscordExtension implements BetterTeamsExtension {
 
     @Override
     public String getDescription() {
-        return "Envía notificaciones de eventos de clanes a Discord vía webhook";
+        return "EnvÃ­a notificaciones de eventos de clanes a Discord vÃ­a webhook";
     }
 
     @Override
@@ -125,7 +125,7 @@ public class DiscordExtension implements BetterTeamsExtension {
 
         @EventHandler
         public void onPlayerJoin(PlayerJoinEvent event) {
-            // Aquí se podría integrar con TeamManager para saber a qué equipo se une
+            // AquÃ­ se podrÃ­a integrar con TeamManager para saber a quÃ© equipo se une
         }
 
         @EventHandler
@@ -134,3 +134,4 @@ public class DiscordExtension implements BetterTeamsExtension {
         }
     }
 }
+

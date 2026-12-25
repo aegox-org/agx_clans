@@ -1,4 +1,4 @@
-package org.aegox.plugins.events.listeners;
+﻿package org.aegox.plugins.events.listeners;
 
 import org.aegox.plugins.core.Main;
 import org.bukkit.event.Event;
@@ -8,7 +8,7 @@ import org.bukkit.plugin.java.JavaPlugin;
 import java.util.logging.Level;
 
 /**
- * Registro de eventos personalizados de BetterTeams.
+ * Registro de eventos personalizados de AGX Clans.
  * Otros plugins pueden escuchar: ClanCreateEvent, ClanDisbandEvent, ClanPromoteEvent, ClanWarDeclaredEvent.
  */
 public class CustomEventsRegistry {
@@ -26,8 +26,8 @@ public class CustomEventsRegistry {
                 null,
                 org.bukkit.event.EventPriority.NORMAL,
                 (listener, event) -> {
-                    // HandlerList.runListeners no está disponible directamente en esta API version
-                    // Los eventos se manejan a través del plugin manager estándar
+                    // HandlerList.runListeners no estÃ¡ disponible directamente en esta API version
+                    // Los eventos se manejan a travÃ©s del plugin manager estÃ¡ndar
                 },
                 plugin,
                 false
@@ -37,3 +37,4 @@ public class CustomEventsRegistry {
         }
     }
 }
+

@@ -7,21 +7,21 @@ roles:
     hierarchy: 0
     color: "DEFAULT"
     permissions:
-      - betterteams.chat
-      - betterteams.warp
-      - betterteams.info
+      - AGX Clans.chat
+      - AGX Clans.warp
+      - AGX Clans.info
 
   ADMIN:
     display-name: "Administrador"
     hierarchy: 10
     color: "GOLD"
     permissions:
-      - betterteams.invite
-      - betterteams.kick
-      - betterteams.promote
-      - betterteams.demote
-      - betterteams.chat
-      - betterteams.warp
+      - AGX Clans.invite
+      - AGX Clans.kick
+      - AGX Clans.promote
+      - AGX Clans.demote
+      - AGX Clans.chat
+      - AGX Clans.warp
 
   OWNER:
     display-name: "Dueño"
@@ -29,3 +29,4 @@ roles:
     color: "RED"
     permissions:
       - "*"
+

@@ -1,4 +1,4 @@
-﻿name: BetterTeams
+﻿name: AGX Clans
 version: ${project.version}
 author: aegox
 description: Sistema de equipos/clanes para Minecraft 1.19.x - 1.21.x y 26.x
@@ -16,139 +16,140 @@ softdepend:
   - LuckPerms
 
 permissions:
-  betterteams.standard:
+  AGX Clans.standard:
     description: Acceso al sistema de equipos
     default: true
-  betterteams.admin:
+  AGX Clans.admin:
     description: Acceso a comandos de administrador
     default: op
-  betterteams.create:
+  AGX Clans.create:
     default: true
-  betterteams.join:
+  AGX Clans.join:
     default: true
-  betterteams.leave:
+  AGX Clans.leave:
     default: true
-  betterteams.disband:
+  AGX Clans.disband:
     default: true
-  betterteams.invite:
+  AGX Clans.invite:
     default: true
-  betterteams.kick:
+  AGX Clans.kick:
     default: true
-  betterteams.promote:
+  AGX Clans.promote:
     default: true
-  betterteams.demote:
+  AGX Clans.demote:
     default: true
-  betterteams.setowner:
+  AGX Clans.setowner:
     default: op
-  betterteams.chat:
+  AGX Clans.chat:
     default: true
-  betterteams.allychat:
+  AGX Clans.allychat:
     default: true
-  betterteams.info:
+  AGX Clans.info:
     default: true
-  betterteams.name:
+  AGX Clans.name:
     default: true
-  betterteams.tag:
+  AGX Clans.tag:
     default: true
-  betterteams.description:
+  AGX Clans.description:
     default: true
-  betterteams.color:
+  AGX Clans.color:
     default: true
-  betterteams.title:
+  AGX Clans.title:
     default: true
-  betterteams.home:
+  AGX Clans.home:
     default: true
-  betterteams.sethome:
+  AGX Clans.sethome:
     default: true
-  betterteams.delhome:
+  AGX Clans.delhome:
     default: true
-  betterteams.anchor:
+  AGX Clans.anchor:
     default: true
-  betterteams.setanchor:
+  AGX Clans.setanchor:
     default: true
-  betterteams.warp:
+  AGX Clans.warp:
     default: true
-  betterteams.setwarp:
+  AGX Clans.setwarp:
     default: true
-  betterteams.delwarp:
+  AGX Clans.delwarp:
     default: true
-  betterteams.warps:
+  AGX Clans.warps:
     default: true
-  betterteams.echest:
+  AGX Clans.echest:
     default: true
-  betterteams.chest.claim:
+  AGX Clans.chest.claim:
     default: true
-  betterteams.chest.remove:
+  AGX Clans.chest.remove:
     default: true
-  betterteams.balance:
+  AGX Clans.balance:
     default: true
-  betterteams.deposit:
+  AGX Clans.deposit:
     default: true
-  betterteams.withdraw:
+  AGX Clans.withdraw:
     default: true
-  betterteams.top:
+  AGX Clans.top:
     default: true
-  betterteams.baltop:
+  AGX Clans.baltop:
     default: true
-  betterteams.rank:
+  AGX Clans.rank:
     default: true
-  betterteams.rankup:
+  AGX Clans.rankup:
     default: true
-  betterteams.list:
+  AGX Clans.list:
     default: true
-  betterteams.ally:
+  AGX Clans.ally:
     default: true
-  betterteams.neutral:
+  AGX Clans.neutral:
     default: true
-  betterteams.pvp:
+  AGX Clans.pvp:
     default: true
-  betterteams.teamName:
+  AGX Clans.teamName:
     default: true
-  betterteams.cooldown.bypass:
+  AGX Clans.cooldown.bypass:
     default: op
-  betterteams.cost.bypass:
+  AGX Clans.cost.bypass:
     default: op
-  betterteams.warmup.bypass:
+  AGX Clans.warmup.bypass:
     default: op
-  betterteams.chest.bypass:
+  AGX Clans.chest.bypass:
     default: op
-  betterteams.admin.chatspy:
+  AGX Clans.admin.chatspy:
     default: op
-  betterteams.admin.reload:
+  AGX Clans.admin.reload:
     default: op
-  betterteams.admin.purge:
+  AGX Clans.admin.purge:
     default: op
-  betterteams.admin.disband:
+  AGX Clans.admin.disband:
     default: op
-  betterteams.admin.score.*:
+  AGX Clans.admin.score.*:
     default: op
-  betterteams.admin.money.*:
+  AGX Clans.admin.money.*:
     default: op
-  betterteams.limit.*:
+  AGX Clans.limit.*:
     default: false
-  betterteams.echest.admin:
+  AGX Clans.echest.admin:
     default: op
-  betterteams.claim.admin:
+  AGX Clans.claim.admin:
     default: op
-  betterteams.home.multiple:
+  AGX Clans.home.multiple:
     default: false
-  betterteams.feed:
+  AGX Clans.feed:
     default: true
-  betterteams.heal:
+  AGX Clans.heal:
     default: true
-  betterteams.fly:
+  AGX Clans.fly:
     default: false
-  betterteams.gamemode:
+  AGX Clans.gamemode:
     default: op
-  betterteams.nick:
+  AGX Clans.nick:
     default: true
-  betterteams.nick.other:
+  AGX Clans.nick.other:
     default: op
-  betterteams.chat.global:
+  AGX Clans.chat.global:
     default: true
-  betterteams.chat.ally:
+  AGX Clans.chat.ally:
     default: true
-  betterteams.admin.title:
+  AGX Clans.admin.title:
     default: op
-  betterteams.admin.chatspy:
+  AGX Clans.admin.chatspy:
     default: op
+

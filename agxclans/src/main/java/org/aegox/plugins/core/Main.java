@@ -1,4 +1,4 @@
-package org.aegox.plugins.core;
+﻿package org.aegox.plugins.core;
 
 import org.aegox.plugins.team.domain.TeamManager;
 import org.aegox.plugins.storage.engine.StorageType;
@@ -43,7 +43,7 @@ import java.io.File;
 import java.util.logging.Level;
 
 /**
- * Main class of BetterTeams / AGX Clans.
+ * Main class of AGX Clans / AGX Clans.
  * Paquete: org.aegox.plugins.core
  *
  * @author booksaw / aegox
@@ -358,3 +358,4 @@ public class Main extends JavaPlugin {
         return teamShop;
     }
 }
+

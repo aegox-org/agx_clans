@@ -1,4 +1,4 @@
-package org.aegox.plugins.extensions.api;
+﻿package org.aegox.plugins.extensions.api;
 
 import org.aegox.plugins.core.Main;
 import org.bukkit.plugin.java.JavaPlugin;
@@ -14,12 +14,12 @@ import java.util.jar.JarFile;
 import java.util.logging.Level;
 
 /**
- * Gestor de extensiones de BetterTeams / AGX Clans.
+ * Gestor de extensiones de AGX Clans / AGX Clans.
  *
- * <p>Descubre automáticamente archivos JAR en la carpeta
- * {@code plugins/BetterTeams/extensions/}, los carga con su propio
+ * <p>Descubre automÃ¡ticamente archivos JAR en la carpeta
+ * {@code plugins/AGX Clans/extensions/}, los carga con su propio
  * {@link URLClassLoader} para evitar conflictos de clases, e inicializa
- * cada extensión que implemente {@link BetterTeamsExtension}.
+ * cada extensiÃ³n que implemente {@link AGX ClansExtension}.
  *
  * @author aegox
  * @version 5.2.0
@@ -28,7 +28,7 @@ public class ExtensionManager {
 
     private final Main plugin;
     private final File extensionsFolder;
-    private final Map<String, BetterTeamsExtension> extensions = new ConcurrentHashMap<>();
+    private final Map<String, AGX ClansExtension> extensions = new ConcurrentHashMap<>();
     private final Map<String, ExtensionInfo> extensionInfos = new ConcurrentHashMap<>();
     private URLClassLoader extensionClassLoader;
 
@@ -41,7 +41,7 @@ public class ExtensionManager {
     }
 
     /**
-     * Escanea la carpeta de extensiones y carga todas las extensiones válidas.
+     * Escanea la carpeta de extensiones y carga todas las extensiones vÃ¡lidas.
      * Se invoca durante {@code onEnable} del plugin principal.
      */
     public void initializeExtensions() {
@@ -76,7 +76,7 @@ public class ExtensionManager {
             try {
                 loadExtension(jar);
             } catch (Exception e) {
-                plugin.getLogger().severe("Error cargando extensión " + jar.getName() + ": " + e.getMessage());
+                plugin.getLogger().severe("Error cargando extensiÃ³n " + jar.getName() + ": " + e.getMessage());
                 e.printStackTrace();
             }
         }
@@ -85,8 +85,8 @@ public class ExtensionManager {
     }
 
     /**
-     * Carga una extensión desde un archivo JAR individual.
-     * Busca clases que implementen {@link BetterTeamsExtension} y las instancia.
+     * Carga una extensiÃ³n desde un archivo JAR individual.
+     * Busca clases que implementen {@link AGX ClansExtension} y las instancia.
      */
     private void loadExtension(File jarFile) throws Exception {
         try (JarFile jar = new JarFile(jarFile)) {
@@ -102,15 +102,15 @@ public class ExtensionManager {
 
                 try {
                     Class<?> clazz = extensionClassLoader.loadClass(className);
-                    if (BetterTeamsExtension.class.isAssignableFrom(clazz)
+                    if (AGX ClansExtension.class.isAssignableFrom(clazz)
                             && !clazz.isInterface()
                             && !java.lang.reflect.Modifier.isAbstract(clazz.getModifiers())) {
 
-                        BetterTeamsExtension extension = (BetterTeamsExtension) clazz.getDeclaredConstructor().newInstance();
+                        AGX ClansExtension extension = (AGX ClansExtension) clazz.getDeclaredConstructor().newInstance();
                         String extName = extension.getName();
 
                         if (extensions.containsKey(extName)) {
-                            plugin.getLogger().warning("Extensión duplicada '" + extName + "' ignorada");
+                            plugin.getLogger().warning("ExtensiÃ³n duplicada '" + extName + "' ignorada");
                             continue;
                         }
 
@@ -124,7 +124,7 @@ public class ExtensionManager {
                         ));
 
                         extension.onEnable(plugin);
-                        plugin.getLogger().info("[Extensión] Cargada: " + extName + " v" + extension.getVersion() + " por " + extension.getAuthor());
+                        plugin.getLogger().info("[ExtensiÃ³n] Cargada: " + extName + " v" + extension.getVersion() + " por " + extension.getAuthor());
                     }
                 } catch (NoClassDefFoundError | NoSuchMethodError e) {
                     plugin.getLogger().fine("Clase no cargable en " + className + ": " + e.getMessage());
@@ -139,12 +139,12 @@ public class ExtensionManager {
      * Descarga todas las extensiones cargadas.
      */
     public void unloadExtensions() {
-        List<BetterTeamsExtension> toUnload = new ArrayList<>(extensions.values());
-        for (BetterTeamsExtension ext : toUnload) {
+        List<AGX ClansExtension> toUnload = new ArrayList<>(extensions.values());
+        for (AGX ClansExtension ext : toUnload) {
             try {
                 ext.onDisable(plugin);
             } catch (Exception e) {
-                plugin.getLogger().severe("Error desactivando extensión '" + ext.getName() + "': " + e.getMessage());
+                plugin.getLogger().severe("Error desactivando extensiÃ³n '" + ext.getName() + "': " + e.getMessage());
             }
         }
         extensions.clear();
@@ -153,16 +153,16 @@ public class ExtensionManager {
     }
 
     /**
-     * Devuelve la extensión con el nombre especificado, o null si no existe.
+     * Devuelve la extensiÃ³n con el nombre especificado, o null si no existe.
      */
-    public BetterTeamsExtension getExtension(String name) {
+    public AGX ClansExtension getExtension(String name) {
         return extensions.get(name);
     }
 
     /**
      * Devuelve todas las extensiones cargadas.
      */
-    public Collection<BetterTeamsExtension> getExtensions() {
+    public Collection<AGX ClansExtension> getExtensions() {
         return Collections.unmodifiableCollection(extensions.values());
     }
 
@@ -174,7 +174,7 @@ public class ExtensionManager {
     }
 
     /**
-     * Verifica si una extensión con el nombre dado está cargada.
+     * Verifica si una extensiÃ³n con el nombre dado estÃ¡ cargada.
      */
     public boolean isExtensionLoaded(String name) {
         return extensions.containsKey(name);
@@ -185,7 +185,8 @@ public class ExtensionManager {
     }
 
     public boolean isExtensionEnabled(String name) {
-        BetterTeamsExtension ext = extensions.get(name);
+        AGX ClansExtension ext = extensions.get(name);
         return ext != null && ext.isEnabled();
     }
 }
+

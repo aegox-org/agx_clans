@@ -1,7 +1,7 @@
-package org.aegox.plugins.extensions.discord;
+﻿package org.aegox.plugins.extensions.discord;
 
 import org.aegox.plugins.core.Main;
-import org.aegox.plugins.extensions.api.BetterTeamsExtension;
+import org.aegox.plugins.extensions.api.AGX ClansExtension;
 import org.aegox.plugins.extensions.api.ExtensionInfo;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
@@ -15,14 +15,14 @@ import java.util.Map;
 import java.util.logging.Level;
 
 /**
- * Extensión de Discord para BetterTeams / AGX Clans.
+ * ExtensiÃ³n de Discord para AGX Clans / AGX Clans.
  *
  * <p>Permite enviar notificaciones a Discord mediante webhooks cuando ocurren
- * eventos importantes en el servidor (creación de equipo, disolución, abandono,
- * unión, etc.). Cada extensión de Discord tiene su propia URL de webhook y
- * configuración independiente.</p>
+ * eventos importantes en el servidor (creaciÃ³n de equipo, disoluciÃ³n, abandono,
+ * uniÃ³n, etc.). Cada extensiÃ³n de Discord tiene su propia URL de webhook y
+ * configuraciÃ³n independiente.</p>
  */
-public class DiscordExtension implements BetterTeamsExtension {
+public class DiscordExtension implements AGX ClansExtension {
 
     private final DiscordWebhookManager webhookManager;
     private Main plugin;
@@ -49,14 +49,14 @@ public class DiscordExtension implements BetterTeamsExtension {
 
     @Override
     public String getDescription() {
-        return "Envía notificaciones de eventos de clanes a Discord vía webhooks.";
+        return "EnvÃ­a notificaciones de eventos de clanes a Discord vÃ­a webhooks.";
     }
 
     @Override
     public void onEnable(Main plugin) {
         this.plugin = plugin;
 
-        // Cargar configuración desde el config.yml del plugin principal
+        // Cargar configuraciÃ³n desde el config.yml del plugin principal
         String webhookUrl = plugin.getConfig().getString("extensions.discord.webhookUrl", "");
         boolean sendJoin = plugin.getConfig().getBoolean("extensions.discord.notifyJoin", true);
         boolean sendLeave = plugin.getConfig().getBoolean("extensions.discord.notifyLeave", true);
@@ -95,7 +95,7 @@ public class DiscordExtension implements BetterTeamsExtension {
     }
 
     /**
-     * Envía un mensaje personalizado al webhook de Discord (para uso de otras extensiones o comandos).
+     * EnvÃ­a un mensaje personalizado al webhook de Discord (para uso de otras extensiones o comandos).
      */
     public void sendWebhookMessage(String title, String description, int color) {
         if (enabled && webhookManager.hasWebhook()) {
@@ -104,7 +104,7 @@ public class DiscordExtension implements BetterTeamsExtension {
     }
 
     /**
-     * Notifica la creación de un equipo.
+     * Notifica la creaciÃ³n de un equipo.
      */
     public void onTeamCreated(String teamName, String ownerName, String tag) {
         if (!enabled || !webhookManager.isNotifyCreate()) return;
@@ -112,7 +112,7 @@ public class DiscordExtension implements BetterTeamsExtension {
     }
 
     /**
-     * Notifica la disolución de un equipo.
+     * Notifica la disoluciÃ³n de un equipo.
      */
     public void onTeamDisbanded(String teamName, String disbanderName) {
         if (!enabled || !webhookManager.isNotifyDisband()) return;
@@ -120,7 +120,7 @@ public class DiscordExtension implements BetterTeamsExtension {
     }
 
     /**
-     * Notifica que un jugador se unió a un equipo.
+     * Notifica que un jugador se uniÃ³ a un equipo.
      */
     public void onPlayerJoinedTeam(String playerName, String teamName) {
         if (!enabled || !webhookManager.isNotifyJoin()) return;
@@ -128,7 +128,7 @@ public class DiscordExtension implements BetterTeamsExtension {
     }
 
     /**
-     * Notifica que un jugador abandonó un equipo.
+     * Notifica que un jugador abandonÃ³ un equipo.
      */
     public void onPlayerLeftTeam(String playerName, String teamName) {
         if (!enabled || !webhookManager.isNotifyLeave()) return;
@@ -144,7 +144,7 @@ public class DiscordExtension implements BetterTeamsExtension {
     }
 
     /**
-     * Notifica que se rompió una alianza.
+     * Notifica que se rompiÃ³ una alianza.
      */
     public void onAllyRemoved(String teamA, String teamB) {
         if (!enabled || !webhookManager.isNotifyNeutral()) return;
@@ -152,7 +152,7 @@ public class DiscordExtension implements BetterTeamsExtension {
     }
 
     /**
-     * Devuelve información de la extensión.
+     * Devuelve informaciÃ³n de la extensiÃ³n.
      */
     public ExtensionInfo getExtensionInfo() {
         return new ExtensionInfo(getName(), getVersion(), getAuthor(), getDescription(), null);
@@ -170,7 +170,7 @@ public class DiscordExtension implements BetterTeamsExtension {
 
         @EventHandler
         public void onPlayerJoin(PlayerJoinEvent event) {
-            // Aquí se podría integrar con el TeamManager para saber a qué equipo se une
+            // AquÃ­ se podrÃ­a integrar con el TeamManager para saber a quÃ© equipo se une
             // Por ahora es un esqueleto para futuras integraciones
         }
 
@@ -180,3 +180,4 @@ public class DiscordExtension implements BetterTeamsExtension {
         }
     }
 }
+

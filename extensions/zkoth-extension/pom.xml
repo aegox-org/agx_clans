@@ -14,7 +14,7 @@
     <artifactId>zkoth-extension</artifactId>
     <packaging>jar</packaging>
     <name>ZKoth Extension</name>
-    <description>Extensión de integración con zKoth para BetterTeams</description>
+    <description>Extensión de integración con zKoth para AGX Clans</description>
 
     <dependencies>
         <dependency>
@@ -55,3 +55,4 @@
         </resources>
     </build>
 </project>
+
