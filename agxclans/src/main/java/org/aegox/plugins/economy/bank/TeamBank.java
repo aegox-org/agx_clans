@@ -12,7 +12,7 @@ import java.util.logging.Level;
 
 /**
  * Banco de equipo. Usa Vault si está disponible, si no usa sistema interno.
- * Impuestos (team tax) configurables.
+ * Impuestos (team tax) configurables y aplicados automáticamente.
  */
 public class TeamBank {
 
@@ -63,10 +63,33 @@ public class TeamBank {
         team.setBalance(amount);
     }
 
+    /**
+     * Deposita dinero al banco del equipo. Si está habilitado el impuesto de equipo,
+     * un porcentaje se retiene automáticamente.
+     *
+     * @param team   el equipo
+     * @param amount cantidad a depositar
+     * @return true si el depósito se realizó con éxito
+     */
     public boolean deposit(Team team, double amount) {
         if (amount <= 0) return false;
+
+        double amountToDeposit = amount;
+        double taxAmount = 0.0;
+
+        // Aplicar impuesto de equipo si está habilitado
+        if (plugin.getConfig().getBoolean("teamTaxEnabled", false)) {
+            double percentage = plugin.getConfig().getDouble("teamTaxPercentage", 5.0);
+            taxAmount = amount * (percentage / 100.0);
+            amountToDeposit = amount - taxAmount;
+
+            if (taxAmount > 0) {
+                plugin.getLogger().info("Impuesto de equipo aplicado: " + taxAmount + " de " + amount);
+            }
+        }
+
         double current = getBalance(team);
-        setBalance(team, current + amount);
+        setBalance(team, current + amountToDeposit);
         return true;
     }
 
@@ -106,5 +129,17 @@ public class TeamBank {
         }
 
         return newBalance > maxBalance;
+    }
+
+    /**
+     * Calcula el impuesto que se aplicaría a una cantidad dada.
+     * Útil para mostrar al usuario cuánto se retendrá antes de hacer el depósito.
+     */
+    public double calculateTax(double amount) {
+        if (!plugin.getConfig().getBoolean("teamTaxEnabled", false)) {
+            return 0.0;
+        }
+        double percentage = plugin.getConfig().getDouble("teamTaxPercentage", 5.0);
+        return amount * (percentage / 100.0);
     }
 }
