@@ -1,0 +1,48 @@
+# roles.yml - Definición de roles de equipo/clan por servidor
+# Cada servidor puede crear sus propios roles con permisos personalizados.
+# Los roles se pierden al salir del equipo y se reinician al unirse a otro.
+
+roles:
+  DEFAULT:
+    display-name: "Miembro"
+    hierarchy: 0
+    color: "DEFAULT"
+    permissions:
+      - betterteams.chat
+      - betterteams.warp
+      - betterteams.info
+
+  ADMIN:
+    display-name: "Administrador"
+    hierarchy: 10
+    color: "GOLD"
+    permissions:
+      - betterteams.invite
+      - betterteams.kick
+      - betterteams.promote
+      - betterteams.demote
+      - betterteams.chat
+      - betterteams.warp
+
+  OWNER:
+    display-name: "Dueño"
+    hierarchy: 100
+    color: "RED"
+    permissions:
+      - "*"
+
+  MODERADOR:
+    display-name: "Moderador"
+    hierarchy: 5
+    color: "BLUE"
+    permissions:
+      - betterteams.chat
+      - betterteams.warp
+
+  VETERANO:
+    display-name: "Veterano"
+    hierarchy: 3
+    color: "GREEN"
+    permissions:
+      - betterteams.chat
+      - betterteams.warp

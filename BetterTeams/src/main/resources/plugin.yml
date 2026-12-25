@@ -1,15 +1,13 @@
 name: BetterTeams
 version: ${project.version}
-author: booksaw
-description: A plugin to create teams with other players
-main: com.booksaw.betterTeams.Main
-website: https://www.spigotmc.org/resources/better-teams.17129/
-folia-supported: true
+author: aegox
+description: Sistema de equipos/clanes para Minecraft 1.19.x - 1.21.x y 26.x
+main: org.aegox.plugins.core.Main
 api-version: 1.21
+folia-supported: true
 
 softdepend:
   - PlaceholderAPI
-  - HolographicDisplays
   - Vault
   - WorldGuard
   - UltimateClaims
@@ -18,281 +16,117 @@ softdepend:
   - LuckPerms
 
 permissions:
-  betterTeams.standard:
-    description: This permission gives the user access to the teams system (joining, leaving teams etc.)
+  org.aegox.plugin.clans.standard:
+    description: Acceso al sistema de clanes
     default: true
-  betterTeams.admin:
-    description: This permission gives the user access to the admin system for BetterTeams
+  org.aegox.plugin.clans.admin:
+    description: Acceso a comandos de administrador
     default: op
-  betterTeams.join:
+  org.aegox.plugin.clans.create:
     default: true
-    description: Allows access to /team join
-  betterTeams.echest:
+  org.aegox.plugin.clans.join:
     default: true
-    description: Allows access to /team echest
-  betterTeams.ban:
+  org.aegox.plugin.clans.leave:
     default: true
-    description: Allows access to /team ban
-  betterTeams.chat:
+  org.aegox.plugin.clans.disband:
     default: true
-    description: Allows access to /team chat
-  betterTeams.create:
+  org.aegox.plugin.clans.invite:
     default: true
-    description: Allows access to /team create
-  betterTeams.promote:
+  org.aegox.plugin.clans.kick:
     default: true
-    description: Allows access to /team promote
-  betterTeams.description:
+  org.aegox.plugin.clans.promote:
     default: true
-    description: Allows access to /team description
-  betterTeams.disband:
+  org.aegox.plugin.clans.demote:
     default: true
-    description: Allows access to /team disband
-  betterTeams.home:
+  org.aegox.plugin.clans.setowner:
+    default: op
+  org.aegox.plugin.clans.chat:
     default: true
-    description: Allows access to /team home
-  betterTeams.anchor:
+  org.aegox.plugin.clans.allychat:
     default: true
-    description: Allows access to /team anchor
-  betterTeams.anchor.use:
+  org.aegox.plugin.clans.info:
     default: true
-    description: Allows the user to actually be affected by home anchor (if requirements are met) on respawn
-  betterTeams.setanchor:
+  org.aegox.plugin.clans.name:
     default: true
-    description: Allows access to /team setanchor
-  betterTeams.setanchor.notify:
+  org.aegox.plugin.clans.tag:
     default: true
-    description: Allows the user to be notified about team anchor state change
-  betterTeams.invite:
+  org.aegox.plugin.clans.description:
     default: true
-    description: Allows access to /team invite
-  betterTeams.kick:
+  org.aegox.plugin.clans.color:
     default: true
-    description: Allows access to /team kick
-  betterTeams.info:
+  org.aegox.plugin.clans.title:
     default: true
-    description: Allows access to /team info
-  betterTeams.leave:
+  org.aegox.plugin.clans.home:
     default: true
-    description: Allows access to /team leave
-  betterTeams.name:
+  org.aegox.plugin.clans.sethome:
     default: true
-    description: Allows access to /team name
-  betterTeams.open:
+  org.aegox.plugin.clans.delhome:
     default: true
-    description: Allows access to /team open
-  betterTeams.teamName:
+  org.aegox.plugin.clans.anchor:
     default: true
-    description: Users with this permission will have their team name dispalyed above their head
-  betterTeams.balance:
+  org.aegox.plugin.clans.setanchor:
     default: true
-    description: Allows access to /team bal, /team withdraw and /team balance
-  betterTeams.title:
+  org.aegox.plugin.clans.warp:
     default: true
-    description: Allows access to /team title
-  betterTeams.title.color.color:
-    default: op
-    description: Allows the user to add color codes into their titles
-  betterTeams.title.color.format:
-    default: op
-    description: Allows the user to add format codes into their titles
-  betterTeams.title.self:
-    default: op
-    description: Allows the user to change their own title even if they are not the team owner
-  betterTeams.unban:
+  org.aegox.plugin.clans.setwarp:
     default: true
-    description: Allows access to /team unban
-  betterTeams.sethome:
+  org.aegox.plugin.clans.delwarp:
     default: true
-    description: Allows access to /team sethome
-  betterTeams.delhome:
+  org.aegox.plugin.clans.warps:
     default: true
-    description: Allows access to /team delhome
-  betterTeams.demote:
+  org.aegox.plugin.clans.echest:
     default: true
-    description: Allows access to /team demote
-  betterTeams.top:
+  org.aegox.plugin.clans.chest.claim:
     default: true
-    description: Allows access to /team top
-  betterTeams.baltop:
+  org.aegox.plugin.clans.chest.remove:
     default: true
-    description: Allows access to /team baltop
-  betterTeams.rank:
+  org.aegox.plugin.clans.balance:
     default: true
-    description: Allows access to /team rank
-  betterTeams.rankup:
+  org.aegox.plugin.clans.deposit:
     default: true
-    description: Allows access to /team rankup
-  betterTeams.tag:
+  org.aegox.plugin.clans.withdraw:
     default: true
-    description: Allows access to /team tag
-  betterTeams.pvp:
+  org.aegox.plugin.clans.top:
     default: true
-    description: Allows access to /team pvp
-  betterTeams.admin.version:
-    default: op
-    description: Allows access to /teama version
-  betterTeams.admin.home:
-    default: op
-    description: Allows access to /teama home
-  betterTeams.admin.anchor:
-    default: op
-    description: Allows access to /teama anchor
-  betterTeams.admin.setanchor:
-    default: op
-    description: Allows access to /teama setanchor
-  betterTeams.cooldown.bypass:
-    default: op
-    description: Allows access to bypass command cooldown
-  betterTeams.cost.bypass:
-    default: op
-    description: Allows access to bypass command cost
-  betterTeams.admin.chatspy:
-    default: op
-    description: Allows access to /teama chatspy
-  betterTeams.admin.title:
-    default: op
-    description: Allows access to /teama title
-  betterTeams.color:
+  org.aegox.plugin.clans.baltop:
     default: true
-    description: Allows the player to change access to the team color
-  betterTeams.admin.name:
-    default: op
-    description: gives access to /teama name
-  betterTeams.admin.description:
-    default: op
-    description: gives access to /teama description
-  betterTeams.admin.open:
-    default: op
-    description: gives access to /teama open
-  betterTeams.admin.invite:
-    default: op
-    description: gives access to /teama invite
-  betterTeams.admin.create:
-    default: op
-    description: gives access to /teama create
-  betterTeams.admin.join:
-    default: op
-    description: gives access to /teama join
-  betterTeams.admin.demote:
-    default: op
-    description: gives access to /teama demote
-  betterTeams.admin.promote:
-    default: op
-    description: gives access to /teama promote
-  betterTeams.admin.setowner:
-    default: op
-    description: gives access to /teama setowner
-  betterTeams.admin.leave:
-    default: op
-    description: gives access to /teama leave
-  betterTeams.ally:
+  org.aegox.plugin.clans.rank:
     default: true
-    description: gives access to /team ally
-  betterTeams.neutral:
+  org.aegox.plugin.clans.rankup:
     default: true
-    description: gives access to /team neutral
-  betterTeams.allychat:
+  org.aegox.plugin.clans.list:
     default: true
-    description: gives access to /team allychat
-  betterTeams.warmup.bypass:
-    default: op
-    description: gives access to bypass the teleport warnmup
-  betterTeams.list:
+  org.aegox.plugin.clans.ally:
     default: true
-    description: gives access to the command /team list
-  betterTeams.warp:
+  org.aegox.plugin.clans.neutral:
     default: true
-    description: gives access to the command /team warp
-  betterTeams.warps:
+  org.aegox.plugin.clans.pvp:
     default: true
-    description: gives access to the command /team warps
-  betterTeams.setwarp:
+  org.aegox.plugin.clans.clanName:
     default: true
-    description: gives access to the command /team setwarp
-  betterTeams.delwarp:
-    default: true
-    description: gives access to the command /team delwarp
-  betterTeams.admin.warp:
+  org.aegox.plugin.clans.cooldown.bypass:
     default: op
-    description: gives access to the command /teama warp
-  betterTeams.admin.setwarp:
+  org.aegox.plugin.clans.cost.bypass:
     default: op
-    description: gives access to the command /teama setwarp
-  betterTeams.admin.delwarp:
+  org.aegox.plugin.clans.warmup.bypass:
     default: op
-    description: gives access to the command /teama delwarp
-  betterTeams.admin.setrank:
+  org.aegox.plugin.clans.chest.bypass:
     default: op
-    description: gives access to the command /teama setrank
-  betterTeams.admin.tag:
+  org.aegox.plugin.clans.admin.chatspy:
     default: op
-    description: gives access to the command /teama tag
-  betterTeams.admin.purge:
+  org.aegox.plugin.clans.admin.reload:
     default: op
-    description: gives access to the command /teama purge
-  betterTeams.admin.score.add:
+  org.aegox.plugin.clans.admin.purge:
     default: op
-    description: gives access to the command /teama score add
-  betterTeams.admin.score.set:
+  org.aegox.plugin.clans.admin.disband:
     default: op
-    description: gives access to the command /teama score set
-  betterTeams.admin.score.remove:
+  org.aegox.plugin.clans.admin.score.*:
     default: op
-    description: gives access to the command /teama score remove
-  betterTeams.admin.money.add:
+  org.aegox.plugin.clans.admin.money.*:
     default: op
-    description: gives access to the command /teama money add
-  betterTeams.admin.money.set:
+  org.aegox.plugin.clans.limit.*:
+    default: false
+  org.aegox.plugin.clans.echest.admin:
     default: op
-    description: gives access to the command /teama money set
-  betterTeams.admin.money.remove:
+  org.aegox.plugin.clans.claim.admin:
     default: op
-    description: gives access to the command /teama money remove
-  betterTeams.admin.color:
-    default: op
-    description: gives access to the command /teama color
-  betterTeams.admin.disband:
-    default: op
-    description: gives access to the command /teama disband
-  betterTeams.chest.claim:
-    default: true
-    description: gives access to the command /team chest claim
-  betterTeams.chest.remove:
-    default: true
-    description: gives access to the command /team chest remove
-  betterTeams.chest.removeall:
-    default: true
-    description: gives access to the command /team chest removeall
-  betterTeams.admin.selector:
-    default: op
-    description: gives access to @a and @p
-  betterTeams.admin.chest.claim:
-    default: op
-    description: gives access to the command /teama chest claim
-  betterTeams.admin.chest.remove:
-    default: op
-    description: gives access to the command /teama chest remove
-  betterTeams.admin.chest.removeall:
-    default: op
-    description: gives access to the command /teama chest removeall
-  betterTeams.admin.chest.enable:
-    default: op
-    description: gives access to the command /teama chest enableclaims
-  betterTeams.admin.chest.disable:
-    default: op
-    description: gives access to the command /teama chest disableclaims
-  betterTeams.admin.meta.set:
-    default: op
-    description: gives access to the command /teama meta set
-  betterTeams.admin.meta.remove:
-    default: op
-    description: gives access to the command /teama meta remove
-  betterTeams.admin.meta.get:
-    default: op
-    description: gives access to the command /teama meta get
-  betterTeams.chest.bypass:
-    default: op
-    description: Bypass chest claims
-      
-      

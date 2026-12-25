@@ -1,0 +1,81 @@
+package org.aegox.plugins.enderchest.shared;
+
+import org.aegox.plugins.core.Main;
+import org.aegox.plugins.team.domain.Team;
+import org.bukkit.Bukkit;
+import org.bukkit.entity.HumanEntity;
+import org.bukkit.entity.Player;
+import org.bukkit.inventory.Inventory;
+
+import java.util.*;
+import java.util.concurrent.ConcurrentHashMap;
+
+/**
+ * Ender Chest compartido por clan.
+ * Soporta modo compartido (un inventario para todo el clan) o individual (vista filtrada por jugador).
+ * Cierre automático al expulsar jugador o disolver clan para evitar duplicación de objetos.
+ */
+public class SharedEnderChest {
+
+    private final Main plugin;
+    private final Map<UUID, Inventory> clanEchests = new ConcurrentHashMap<>();
+    private final Set<Player> adminViewers = new HashSet<>();
+    private final boolean sharedMode; // true = compartido, false = individual por jugador
+
+    public SharedEnderChest(Main plugin) {
+        this.plugin = plugin;
+        this.sharedMode = plugin.getConfig().getBoolean("echest.sharedMode", true);
+    }
+
+    public Inventory getEchest(Team clan, Player viewer) {
+        if (sharedMode) {
+            // Un inventario para todo el clan
+            return clanEchests.computeIfAbsent(clan.getId(), k -> {
+                Inventory inv = Bukkit.createInventory(null, 54, "Ender Chest del Clan: " + clan.getName());
+                return inv;
+            });
+        } else {
+            // Vista individual por jugador (filtrada)
+            String key = clan.getId() + ":" + viewer.getUniqueId();
+            // En modo individual, cada jugador ve su propio ender chest normal
+            return viewer.getEnderChest();
+        }
+    }
+
+    public void closeViewers(Team clan) {
+        Inventory echest = clanEchests.get(clan.getId());
+        if (echest == null) return;
+
+        for (HumanEntity viewer : new ArrayList<>(echest.getViewers())) {
+            viewer.closeInventory();
+            if (viewer instanceof Player) {
+                adminViewers.remove((Player) viewer);
+            }
+        }
+    }
+
+    public boolean isAdminViewer(Player player) {
+        return adminViewers.contains(player);
+    }
+
+    public void setAdminViewer(Player player, boolean value) {
+        if (value) adminViewers.add(player);
+        else adminViewers.remove(player);
+    }
+
+    public Inventory getAdminEchest(Team clan) {
+        // Admin puede ver el ender chest de cualquier clan
+        return clanEchests.computeIfAbsent(clan.getId(), k -> {
+            Inventory inv = Bukkit.createInventory(null, 54, "Ender Chest del Clan (Admin): " + clan.getName());
+            return inv;
+        });
+    }
+
+    public int getMaxSlots() {
+        return plugin.getConfig().getInt("echest.maxSlots", 54);
+    }
+
+    public void removeClanEchest(Team clan) {
+        clanEchests.remove(clan.getId());
+    }
+}
