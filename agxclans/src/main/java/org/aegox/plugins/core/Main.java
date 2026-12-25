@@ -35,8 +35,8 @@ import java.io.File;
 import java.util.logging.Level;
 
 /**
- * Main class of AGX Clans.
- * Package: org.aegox.plugins.core
+ * Main class of BetterTeams / AGX Clans.
+ * Paquete: org.aegox.plugins.core
  *
  * @author aegox
  * @version 5.2.0
@@ -79,7 +79,6 @@ public class Main extends JavaPlugin {
         configManager = new ConfigManager(this);
         config = configManager.getConfig();
 
-        // Cargar configuración de almacenamiento
         String storageName = config.getString("storageType", "SQLITE");
         activeStorage = StorageType.fromString(storageName);
 
@@ -95,10 +94,8 @@ public class Main extends JavaPlugin {
         configManager.reload();
         config = configManager.getConfig();
 
-        // Inicializar almacenamiento
         initializeStorage();
 
-        // Inicializar gestores de negocio
         teamManager = new TeamManager(this);
         permissionManager = new PermissionManager(this);
         teamBank = new TeamBank(this);
@@ -106,32 +103,21 @@ public class Main extends JavaPlugin {
         commandFramework = new CommandFramework(this);
         extensionManager = new ExtensionManager(this);
 
-        // M10 - Warps
         warpManager = new WarpManager(this);
-
-        // M12 - Claims de cofres
         chestClaimManager = new ChestClaimManager(this);
-
-        // M13 - Ender Chest compartido
         sharedEnderChest = new SharedEnderChest(this);
 
-        // M15 - Aliados
         clanRelationManager = new ClanRelationManager(this);
-
-        // M19 - Seguridad
         securityManager = new SecurityManager(this);
 
-        // M17 - Integraciones
         hologramManager = new ClanHologramManager(this);
         apolloIntegration = new ApolloIntegration(this);
-        discordWebhookManager = new DiscordWebhookManager(this);
+        discordWebhookManager = new DiscordWebhookManager();
         clanPlaceholders = new ClanPlaceholders(this);
 
-        // Registrar comandos y listeners
         commandFramework.registerCommands();
         commandFramework.registerListeners();
 
-        // M8 - Registrar listeners de eventos
         Bukkit.getPluginManager().registerEvents(new PlayerJoinListener(this), this);
         Bukkit.getPluginManager().registerEvents(new CombatProtectionListener(this), this);
         Bukkit.getPluginManager().registerEvents(new RespawnListener(this), this);
@@ -139,16 +125,14 @@ public class Main extends JavaPlugin {
         Bukkit.getPluginManager().registerEvents(new ClaimProtectionListener(this, chestClaimManager), this);
         Bukkit.getPluginManager().registerEvents(new EnderChestProtectionListener(this, sharedEnderChest), this);
 
-        // Registro de eventos personalizados
         CustomEventsRegistry customEvents = new CustomEventsRegistry(this);
 
-        // Inicializar extensiones
         extensionManager.initializeExtensions();
 
-        // Métricas bStats
         setupMetrics();
 
         getLogger().info("AGX Clans v" + getDescription().getVersion() + " habilitado correctamente.");
+        getLogger().info("Extensiones cargadas: " + extensionManager.getExtensions().size());
     }
 
     @Override
@@ -169,9 +153,6 @@ public class Main extends JavaPlugin {
         getLogger().info("AGX Clans deshabilitado.");
     }
 
-    /**
-     * Recarga en caliente sin reiniciar el servidor.
-     */
     public void reloadPlugin() {
         getLogger().info("Recargando AGX Clans en caliente...");
 
@@ -222,8 +203,6 @@ public class Main extends JavaPlugin {
         }
     }
 
-    // Getters estáticos y de instancia
-
     public static Main getPlugin() {
         return plugin;
     }
@@ -265,32 +244,26 @@ public class Main extends JavaPlugin {
         return activeStorage;
     }
 
-    // M10 - Warps
     public WarpManager getWarpManager() {
         return warpManager;
     }
 
-    // M12 - Claims
     public ChestClaimManager getChestClaimManager() {
         return chestClaimManager;
     }
 
-    // M13 - Ender Chest
     public SharedEnderChest getSharedEnderChest() {
         return sharedEnderChest;
     }
 
-    // M15 - Aliados
     public ClanRelationManager getClanRelationManager() {
         return clanRelationManager;
     }
 
-    // M19 - Seguridad
     public SecurityManager getSecurityManager() {
         return securityManager;
     }
 
-    // M17 - Integraciones
     public ClanHologramManager getHologramManager() {
         return hologramManager;
     }
