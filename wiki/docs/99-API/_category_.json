@@ -1,8 +1,9 @@
-{
+﻿{
   "label": "API",
   "position": 99,
   "link": {
     "type": "generated-index",
-    "description": "Developer API Documentation for BetterTeams"
+    "description": "Developer API Documentation for AGX Clans"
   }
 }
+

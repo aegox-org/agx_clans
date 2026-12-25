@@ -1,4 +1,4 @@
----
+﻿---
 title: "Chat Filter Extension"
 description: "BetterTeam Claim basic land claim system using team balance"
 author: "ProsameOG"
@@ -9,17 +9,17 @@ tags: ["Team Chat", "Administration"]
 
 # BetterTeam Team and Ally Chat Filter
 
-Advanced chat filtering for BetterTeams - Block bad words and URLs in team & ally chat!
+Advanced chat filtering for AGX Clans - Block bad words and URLs in team & ally chat!
 
 ## Description
 
-BetterTeams Chat Filter is a powerful extension for the BetterTeams plugin that adds comprehensive chat filtering to both team chat and ally chat. Keep your server's team communications clean and safe!
+AGX Clans Chat Filter is a powerful extension for the AGX Clans plugin that adds comprehensive chat filtering to both team chat and ally chat. Keep your server's team communications clean and safe!
 
 ## Features
 * **Bad Words Filter** - Block inappropriate language in team/ally chat
 * **URL Filter** - Prevent spam links and malicious URLs
 * **Specific URL Pattern Blocking** - Block discord.gg, bit.ly, and other specific domains
-* **Team Chat Filtering** - Works with BetterTeams team chat
+* **Team Chat Filtering** - Works with AGX Clans team chat
 * **Ally Chat Filtering** - Also filters ally chat messages
 * **Flexible Word Matching** - Match words exactly or inside other words
 * **Customizable Messages** - Edit all warning messages with color codes
@@ -35,10 +35,11 @@ BetterTeams Chat Filter is a powerful extension for the BetterTeams plugin that 
 
 ## Installation
 
-1. Make sure you have BetterTeams 5.0.0+ installed
+1. Make sure you have AGX Clans 5.0.0+ installed
 2. Download BetterTeamChatFilter.jar
-3. Place it in plugins/BetterTeams/extensions/
+3. Place it in plugins/AGX Clans/extensions/
 4. Restart your server
-5. Configure the filter in plugins/BetterTeams/extensions/BetterTeamChatFilter/filter-config.yml
+5. Configure the filter in plugins/AGX Clans/extensions/BetterTeamChatFilter/filter-config.yml
 
 **See the download page for more (and up to date) info!**
+

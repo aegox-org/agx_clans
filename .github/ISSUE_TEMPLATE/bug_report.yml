@@ -1,4 +1,4 @@
-name: Bug report
+﻿name: Bug report
 description: Create a report to help us improve
 title: "[BUG] "
 labels: [ "bug" ]
@@ -13,7 +13,7 @@ body:
         In order to process this bug report quickly please provide as much information as possible,
         If your bug report does not include enough detail to reproduce and fix the bug the delay in getting the bug fixed is much longer.       
         
-        Before making a bug report, please ensure you have updated to the latest release of [BetterTeams](https://www.spigotmc.org/resources/better-teams.17129/)
+        Before making a bug report, please ensure you have updated to the latest release of [AGX Clans](https://www.spigotmc.org/resources/better-teams.17129/)
   - type: textarea
     attributes:
       label: "What is the bug?"
@@ -23,7 +23,7 @@ body:
   - type: textarea
     attributes:
       label: "Expected Behaviour"
-      description: "What do you expect BetterTeams to do?"
+      description: "What do you expect AGX Clans to do?"
     validations:
       required: true
   - type: textarea
@@ -53,3 +53,4 @@ body:
     attributes:
       label: "Additional Information"
       description: "Add any extra information you think has been missed"
+

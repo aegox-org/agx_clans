@@ -1,4 +1,4 @@
-# Contributing to BetterTeams
+﻿# Contributing to AGX Clans
 
 Reading and following these guidelines will help us make the contribution process easy and effective for everyone
 involved. It also communicates that you agree to respect the time of the developers managing and developing these open
@@ -18,7 +18,7 @@ you finalize your pull requests.
 
 We take our open source community seriously and hold ourselves and other contributors to high standards of
 communication. By participating and contributing to this project, you agree to uphold
-our [Code of Conduct](https://github.com/booksaw/BetterTeams/blob/master/CODE_OF_CONDUCT.md).
+our [Code of Conduct](https://github.com/booksaw/AGX Clans/blob/master/CODE_OF_CONDUCT.md).
 
 ## Getting Started
 
@@ -82,10 +82,11 @@ Missing dependencies:
 * UltimateClaims
 * zKoth
 
-See the [dependencies page](https://betterteams.booksaw.dev/docs/dependencies/Dependencies) of the wiki for more
+See the [dependencies page](https://AGX Clans.booksaw.dev/docs/dependencies/Dependencies) of the wiki for more
 information
 on the dependencies.
 
 ## Getting Help
 
 Join us on [discord](https://discord.gg/JF9DNs3) and post your question there in the correct channel.
+

@@ -1,15 +1,15 @@
----
+﻿---
 sidebar_position: 1
 ---
 
 # API
 
 With this project, most changes made by booksaw are pushed immediately to the master branch, if you want to view the
-code at the time of a specific release, check the [releases page](https://github.com/booksaw/BetterTeams/releases/)
+code at the time of a specific release, check the [releases page](https://github.com/booksaw/AGX Clans/releases/)
 
-If you release a plugin that utilises the BetterTeams API, let me know for it to be added to the wiki. To contact me
+If you release a plugin that utilises the AGX Clans API, let me know for it to be added to the wiki. To contact me
 either [join the discord](https://discord.gg/JF9DNs3)
-or [open a blank issue](https://github.com/booksaw/BetterTeams/issues/new/choose).
+or [open a blank issue](https://github.com/booksaw/AGX Clans/issues/new/choose).
 
 ## Setting up your workspace
 
@@ -27,7 +27,7 @@ You can either add this plugin as a build path to your project or add it via mav
 
 <dependency>
     <groupId>com.github.booksaw</groupId>
-    <artifactId>BetterTeams</artifactId>
+    <artifactId>AGX Clans</artifactId>
     <version>VERSION</version>
     <scope>provided</scope>
 </dependency>
@@ -35,9 +35,9 @@ You can either add this plugin as a build path to your project or add it via mav
 
 ## Adding the dependency
 
-In your plugin.yml add: `softDepend: [BetterTeams]`
+In your plugin.yml add: `softDepend: [AGX Clans]`
 
-Or if your plugin is reliant on betterTeams to work as expected: `depend: [BetterTeams]`
+Or if your plugin is reliant on AGX Clans to work as expected: `depend: [AGX Clans]`
 
 ## Basic Methods
 
@@ -55,7 +55,7 @@ is get the Team that you need, this can be done using several values:
   the [Team class](https://songoda.com/marketplace/product/ultimateclaims-the-ultimate-claiming-plugin.65) to see what
   methods are available.
 
-[TeamPlayers:](https://github.com/booksaw/BetterTeams/blob/master/src/main/java/com/booksaw/betterTeams/TeamPlayer.java)
+[TeamPlayers:](https://github.com/booksaw/AGX Clans/blob/master/src/main/java/com/booksaw/AGX Clans/TeamPlayer.java)
 are players which are in a team, In short this class is used as a wrapper to store all information about a player
 relating to their status with their current team (ie rank). these should only be used to get values and change their
 ranks, read the javadocs carefully as some methods should not be used.
@@ -64,4 +64,5 @@ ranks, read the javadocs carefully as some methods should not be used.
 
 The plugin contains a few events which are supported within the Spigot event system, this means that you just need to
 register the event like any other spigot
-event. [The events for this plugin are found here](https://github.com/booksaw/BetterTeams/tree/master/src/main/java/com/booksaw/betterTeams/customEvents)
+event. [The events for this plugin are found here](https://github.com/booksaw/AGX Clans/tree/master/src/main/java/com/booksaw/AGX Clans/customEvents)
+

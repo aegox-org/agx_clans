@@ -1,0 +1,665 @@
+﻿## EXISTING FILE
+# All translations in this file are community made, this means there may be errors / missed translations, if you are able to improve upon any translation it would be greatly appreciated
+
+# Able to help with translations? Either improving a already existing language, or adding a whole new one. Join the discord server: https://discord.gg/JF9DNs3 
+# or message me on spigot: https://www.spigotmc.org/members/booksaw123.120955/
+
+# Any placeholders from placeholder API will work in this file
+
+# Credit for contributions to this file: Duplon, Edekoo, Guaz, Kuszaa, Rain
+
+invalidArg: '&4NieprawidÅ‚owe argumenty, uÅ¼yj pomocy'
+inTeam: '&4Musisz byÄ‡ w druÅ¼ynie, aby to zrobiÄ‡'
+internalError: '&4CoÅ› poszÅ‚o nie tak podczas wykonywania komendy, zgÅ‚oÅ› to administracji'
+notInTeam: '&4Musisz opuÅ›ciÄ‡ obecnÄ… druÅ¼ynÄ™, zanim to zrobisz'
+needOwner: '&4Musisz byÄ‡ wÅ‚aÅ›cicielem druÅ¼yny, aby to zrobiÄ‡'
+needAdmin: '&4Musisz byÄ‡ adminem lub wÅ‚aÅ›cicielem druÅ¼yny, aby to zrobiÄ‡'
+needPlayer: '&4Tylko gracz moÅ¼e wykonaÄ‡ tÄ™ komendÄ™'
+noPlayer: '&4Nie znaleziono podanego gracza'
+notTeam: '&4Ta druÅ¼yna nie istnieje. SprÃ³buj &b/team create <nazwa>'
+needSameTeam: '&6Nie jesteÅ› w tej samej druÅ¼ynie co ta osoba'
+noPerm: '&4Nie masz uprawnieÅ„ do wykonania tej czynnoÅ›ci'
+prefixSyntax: '&7[{0}&7] &r{1}'
+bannedChar: '&4UÅ¼yto niedozwolonego znaku'
+noTeam: '&4Taka druÅ¼yna nie istnieje'
+loading: '&6Åadowanie...'
+cooldown:
+  wait: '&4Musisz odczekaÄ‡ jeszcze &b{0} &4sekund przed ponownym uÅ¼yciem!'
+cost:
+  tooPoor: '&4Nie masz wystarczajÄ…co pieniÄ™dzy, potrzebujesz &b{0}'
+  run: '&4&l-{0}'
+placeholder:
+  noTeam: ''
+  noMeta: ''
+  noDescription: ''
+  money: '{0}'
+  owner: WÅ‚aÅ›ciciel
+  admin: Admin
+  default: CzÅ‚onek
+  name: '{0}'
+  tag: '{0}'
+  displayname: '{0}'
+  inteam: 'true'
+  notinteam: 'false'
+  noTitle: ''
+  hasHome: 'true'
+  noHome: 'false'
+  teamChat: Czat DruÅ¼yny
+  globalChat: Czat Globalny
+  allyChat: Czat Sojuszu
+prefix:
+  owner: ' **'
+  admin: ' *'
+  default: ' '
+create:
+  exists: '&6Taka druÅ¼yna juÅ¼ istnieje'
+  success: '&6Twoja druÅ¼yna &b{0} &6zostaÅ‚a utworzona'
+  banned: '&4Ta nazwa druÅ¼yny jest zablokowana'
+  maxLength: '&4Nazwa druÅ¼yny jest za dÅ‚uga'
+  minLength: '&4Nazwa druÅ¼yny jest za krÃ³tka'
+leave:
+  success: '&6OpuÅ›ciÅ‚eÅ› druÅ¼ynÄ™'
+  lastOwner: '&6JesteÅ› jedynym wÅ‚aÅ›cicielem. Awansuj kogoÅ› innego lub uÅ¼yj &b/team
+    disband&6, aby rozwiÄ…zaÄ‡ druÅ¼ynÄ™.'
+announce:
+  join: '&3{0} &7doÅ‚Ä…czyÅ‚ do druÅ¼yny {1}'
+  leave: '&3{0} &7opuÅ›ciÅ‚ druÅ¼ynÄ™ {1}'
+  disband: '&7DruÅ¼yna &b{0} &7zostaÅ‚a rozwiÄ…zana'
+rank:
+  noTeam: '&4Nie znaleziono druÅ¼yny'
+  info: '&6Pozycja druÅ¼yny:'
+  infos: '&6Ranga druÅ¼yny: &b{0} &7(Potrzeba {1} punktÃ³w do nastÄ™pnej rangi)'
+  infom: '&6Ranga druÅ¼yny: &b{0} &7(Potrzeba ${1} do nastÄ™pnej rangi)'
+  infomm: '&6Ranga druÅ¼yny: &b{0} &7(OsiÄ…gniÄ™to maksymalnÄ… rangÄ™)'
+  syntax: '&b{0}: &6{1} &7({2})'
+  perks:
+    header: '&6&lBonusy nastÄ™pnego poziomu:'
+    warps: '&7- &a+{0} &7Maks. PunktÃ³w Warp'
+    members: '&7- &a+{0} &7Maks. CzÅ‚onkÃ³w'
+    chests: '&7- &a+{0} &7Maks. Zablokowanych SkrzyÅ„'
+    bank: '&7- &aZwiÄ™kszony limit banku (&e${0}&a)'
+    admins: '&7- &a+{0} &7Maks. AdministratorÃ³w'
+    owners: '&7- &a+{0} &7Maks. WÅ‚aÅ›cicieli'
+delhome:
+  success: '&6Dom druÅ¼yny zostaÅ‚ usuniÄ™ty'
+  noHome: '&4Twoja druÅ¼yna nie ma ustawionego domu'
+disband:
+  success: '&6RozwiÄ…zaÅ‚eÅ› druÅ¼ynÄ™'
+  warning: '&4Wszystkie przedmioty w &bechest &4oraz pieniÄ…dze w &bbanku druÅ¼ynowym
+    &4zostanÄ… usuniÄ™te'
+  confirm: '&6Wpisz &b/team disband &6ponownie, aby potwierdziÄ‡'
+description:
+  success: '&6Zmieniono opis druÅ¼yny'
+  view: '&6Opis druÅ¼yny: &b{0}'
+  noDesc: '&6Brak ustawionego opisu druÅ¼yny'
+  noPerm: '&4Nie masz uprawnieÅ„ do edycji opisu'
+name:
+  success: '&6Zmieniono nazwÄ™ druÅ¼yny'
+  view: '&6Nazwa druÅ¼yny: &b{0}'
+  exists: '&4DruÅ¼yna o takiej nazwie juÅ¼ istnieje'
+  noPerm: '&4Nie masz uprawnieÅ„ do zmiany nazwy druÅ¼yny'
+invite:
+  success: '&6Gracz zostaÅ‚ zaproszony'
+  invite: '&6ZostaÅ‚eÅ› zaproszony do druÅ¼yny &b{0}&6. Wpisz &b/team join {0}&6, aby
+    doÅ‚Ä…czyÄ‡'
+  hover: '&6Kliknij, aby doÅ‚Ä…czyÄ‡ do &b{0}'
+  inTeam: '&6Ten gracz jest juÅ¼ w druÅ¼ynie'
+  banned: '&6Ten gracz jest zablokowany w Twojej druÅ¼ynie'
+  full: '&6Twoja druÅ¼yna osiÄ…gnÄ™Å‚a maksymalny rozmiar'
+  expired: '&4Zaproszenie od &b{0} &4wygasÅ‚o'
+join:
+  success: '&6DoÅ‚Ä…czyÅ‚eÅ› do druÅ¼yny'
+  notify: '&6Witamy &b{0} &6w druÅ¼ynie!'
+  notInvited: '&4Nie masz zaproszenia do tej druÅ¼yny'
+  banned: '&4JesteÅ› zablokowany w tej druÅ¼ynie'
+  full: '&4Ta druÅ¼yna jest peÅ‚na'
+open:
+  successopen: '&6Twoja druÅ¼yna jest teraz otwarta dla wszystkich'
+  successclose: '&6Twoja druÅ¼yna jest teraz tylko na zaproszenie'
+title:
+  change: '&6TwÃ³j tytuÅ‚ zostaÅ‚ zmieniony na &b{0}'
+  remove: '&6TwÃ³j tytuÅ‚ zostaÅ‚ usuniÄ™ty'
+  success: '&6TytuÅ‚ zostaÅ‚ zmieniony'
+  tooLong: '&4Ten tytuÅ‚ jest za dÅ‚ugi'
+  noFormat: '&4Nie masz uprawnieÅ„ do formatowania tytuÅ‚Ã³w'
+  noColor: '&4Nie masz uprawnieÅ„ do kolorowania tytuÅ‚Ã³w'
+  reset: '&6TwÃ³j tytuÅ‚ zostaÅ‚ zresetowany'
+  noPerm: '&4Nie masz uprawnieÅ„ do zmiany tytuÅ‚u druÅ¼ynowego'
+info:
+  needTeam: '&6Nie znaleziono druÅ¼yny ani gracza o tej nazwie'
+  name: '&6Nazwa: &b{0}'
+  description: '&6Opis: &b{0}'
+  open: '&6Otwarta: &b{0}'
+  level: '&6Poziom: &b{0}'
+  owner: '&6WÅ‚aÅ›ciciele: &b{0}'
+  admin: '&6Admini: &b{0}'
+  default: '&6CzÅ‚onkowie: &b{0}'
+  tag: '&6Tag: &b{0}'
+  anchor: '&6Kotwica: &b{0}'
+  fail: '&6Nie znaleziono druÅ¼yny ani gracza o tej nazwie'
+  score: '&6Punkty: &b{0}'
+  money: '&6Saldo: &b{0}'
+  ally: '&6Sojusznicy: &b{0}'
+  online: '&a'
+  offline: '&c'
+  onlinePlayer: <green>{0}</green>
+  offlinePlayer: <red>{0}</red>
+  playerListSpace: ' '
+  limits: '&6Limity: &7CzÅ‚onkowie &b{0}/{1} &7| &7Warpy &b{2}/{3}'
+kick:
+  success: '&6Gracz zostaÅ‚ wyrzucony z druÅ¼yny'
+  notify: '&6ZostaÅ‚eÅ› wyrzucony z druÅ¼yny &b{0}'
+  title: '&4ZostaÅ‚eÅ› wyrzucony ze swojej druÅ¼yny'
+  noPerm: '&6Nie masz uprawnieÅ„ do wyrzucenia tej osoby'
+ban:
+  success: '&6Gracz zostaÅ‚ zablokowany'
+  notify: '&6ZostaÅ‚eÅ› zablokowany w druÅ¼ynie &b{0}'
+  title: '&4ZostaÅ‚eÅ› zablokowany w swojej druÅ¼ynie'
+  noPerm: '&6Nie masz uprawnieÅ„ do zablokowania tej osoby'
+  already: '&6Ten gracz jest juÅ¼ zablokowany'
+unban:
+  success: '&6Gracz zostaÅ‚ odblokowany'
+  notify: '&6ZostaÅ‚eÅ› odblokowany w druÅ¼ynie &b{0}'
+  noPerm: '&6Nie masz uprawnieÅ„ do odblokowania tej osoby'
+  not: '&6Ten gracz nie jest zablokowany'
+promote:
+  success: '&6Gracz zostaÅ‚ awansowany'
+  noPerm: '&6Nie masz uprawnieÅ„ do awansowania tej osoby'
+  max: '&6Ta osoba ma juÅ¼ najwyÅ¼szÄ… moÅ¼liwÄ… rangÄ™!'
+  notify: '&6ZostaÅ‚eÅ› awansowany!'
+  maxAdmins: '&4Twoja druÅ¼yna ma juÅ¼ maksymalnÄ… liczbÄ™ adminÃ³w'
+  maxOwners: '&4Twoja druÅ¼yna ma juÅ¼ maksymalnÄ… liczbÄ™ wÅ‚aÅ›cicieli'
+demote:
+  success: '&6Gracz zostaÅ‚ zdegradowany'
+  noPerm: '&6Nie masz uprawnieÅ„ do degradacji tej osoby'
+  min: '&6Ta osoba ma juÅ¼ najniÅ¼szÄ… rangÄ™'
+  notify: '&6ZostaÅ‚eÅ› zdegradowany'
+  lastOwner: '&6Nie moÅ¼esz zdegradowaÄ‡ ostatniego wÅ‚aÅ›ciciela'
+  maxAdmins: '&4Twoja druÅ¼yna ma maksymalnÄ… iloÅ›Ä‡ administratorÃ³w,zdegraduj lub awanasuj
+    kogoÅ› w druÅ¼ynie'
+home:
+  success: '&6ZostaÅ‚eÅ› przeteleportowany do domu druÅ¼yny'
+  noHome: '&6Twoja druÅ¼yna nie ustawiÅ‚a domu'
+  world: '&4Nie moÅ¼na odnaleÅºÄ‡ Å›wiata domu druÅ¼yny'
+sethome:
+  success: '&6Dom druÅ¼yny zostaÅ‚ ustawiony'
+  noPerm: '&6Masz za niskÄ… rangÄ™, aby ustawiÄ‡ dom druÅ¼yny'
+anchor:
+  enabled: '&6WÅ‚Ä…czono odradzanie siÄ™ w domu druÅ¼yny'
+  disabled: '&6WyÅ‚Ä…czono odradzanie siÄ™ w domu druÅ¼yny'
+  noHome: '&6Musisz mieÄ‡ ustawiony dom i wÅ‚Ä…czonÄ… kotwicÄ™'
+setanchor:
+  enabled: '&6Kotwica druÅ¼ynowa wÅ‚Ä…czona'
+  disabled: '&6Kotwica druÅ¼ynowa wyÅ‚Ä…czona'
+  notifyEnable: '&6Kotwica druÅ¼ynowa zostaÅ‚a wÅ‚Ä…czona przez &b{0}'
+  notifyDisable: '&6Kotwica druÅ¼ynowa zostaÅ‚a wyÅ‚Ä…czona przez &b{0}'
+  noHome: '&4Najpierw musisz ustawiÄ‡ dom druÅ¼yny'
+  noPerm: '&4Nie masz uprawnieÅ„ do zmiany stanu kotwicy'
+  noBool: '&4Stan kotwicy moÅ¼e byÄ‡ tylko true (prawda) lub false (faÅ‚sz)'
+chat:
+  enabled: '&6Twoje wiadomoÅ›ci trafiajÄ… teraz na czat druÅ¼ynowy'
+  disabled: '&6Twoje wiadomoÅ›ci trafiajÄ… teraz na czat globalny'
+  syntax: '&b[DruÅ¼yna]&f{0}&f: {1}'
+color:
+  success: '&6Kolor druÅ¼yny zostaÅ‚ zmieniony'
+  fail: '&6To nie jest rozpoznawalny kolor czatu'
+  banned: '&4Ten kod koloru jest zablokowany'
+deposit:
+  tooLittle: '&4Nie moÅ¼esz wpÅ‚aciÄ‡ ujemnej kwoty'
+  fail: '&4WpÅ‚ata nie powiodÅ‚a siÄ™'
+  success: '&6PieniÄ…dze zostaÅ‚y wpÅ‚acone'
+  max: '&4To przekroczyÅ‚oby maksymalny balans Twojej druÅ¼yny'
+withdraw:
+  tooLittle: '&4Nie moÅ¼esz wypÅ‚aciÄ‡ ujemnej kwoty'
+  fail: '&4WypÅ‚ata nie powiodÅ‚a siÄ™'
+  success: '&6PieniÄ…dze zostaÅ‚y wypÅ‚acone'
+  notEnough: '&6Twoja druÅ¼yna nie ma tyle pieniÄ™dzy'
+ally:
+  already: '&4JesteÅ›cie juÅ¼ sojusznikami'
+  success: '&6Wasze druÅ¼yny sÄ… teraz sojusznikami'
+  ally: '&6Twoja druÅ¼yna jest teraz w sojuszu z &b{0}'
+  ally_title: '&6Sojusz z &b{0}'
+  requested: '&6ProÅ›ba o sojusz zostaÅ‚a wysÅ‚ana'
+  request: '&b{0} &6wysÅ‚aÅ‚ proÅ›bÄ™ o sojusz. UÅ¼yj &b/team ally {0}&6, aby zaakceptowaÄ‡'
+  self: '&4Nie moÅ¼esz zawrzeÄ‡ sojuszu z wÅ‚asnÄ… druÅ¼ynÄ…'
+  from: '&6Masz proÅ›by o sojusz od: &b{0}'
+  noRequests: '&4Nie masz Å¼adnych prÃ³Å›b o sojusz'
+  onJoin: '&6Masz nowe proÅ›by o sojusz, wpisz &b/team ally&6, aby je zobaczyÄ‡'
+  limit: '&4OsiÄ…gniÄ™to limit sojusznikÃ³w'
+  alreadyrequest: '&4WysÅ‚aÅ‚eÅ› juÅ¼ proÅ›bÄ™ o sojusz do tej druÅ¼yny'
+allychat:
+  disabled: '&6Twoje wiadomoÅ›ci nie trafiajÄ… juÅ¼ na czat sojuszu'
+  enabled: '&6Twoje wiadomoÅ›ci trafiajÄ… teraz na czat sojuszu'
+  syntax: '&d[Sojusz] {0}&f: {1}'
+neutral:
+  self: '&6To Twoja wÅ‚asna druÅ¼yna'
+  requestremove: '&6ProÅ›ba o sojusz zostaÅ‚a wycofana'
+  reject: '&4Twoja proÅ›ba o sojusz z &b{0} &4zostaÅ‚a odrzucona'
+  notAlly: '&4Nie jesteÅ› w sojuszu z tÄ… druÅ¼ynÄ…'
+  success: '&4Nie jesteÅ›cie juÅ¼ sojusznikami'
+  remove: '&4Sojusz z &b{0} &4zostaÅ‚ zerwany'
+  remove_title: '&4Sojusz z &b{0} &4zerwany'
+list:
+  noPage: '&6Nie znaleziono takiej strony'
+  header: '&7--- &bLista druÅ¼yn, strona {0} &7---'
+  body: '&6{0}: &b{1}'
+  footer: '&7--- &6wpisz &b/team list [strona] &6by zobaczyÄ‡ wiÄ™cej &7---'
+setowner:
+  use: '&6Nie moÅ¼esz awansowaÄ‡ tego gracza. UÅ¼yj &b/team setowner <gracz>&6, aby mianowaÄ‡
+    go wÅ‚aÅ›cicielem'
+  success: '&6Ten gracz jest teraz wÅ‚aÅ›cicielem'
+  notify: '&6JesteÅ› teraz wÅ‚aÅ›cicielem druÅ¼yny'
+  max: '&4Ten gracz jest juÅ¼ wÅ‚aÅ›cicielem'
+setwarp:
+  exist: '&4Taki warp juÅ¼ istnieje'
+  max: '&4Twoja druÅ¼yna osiÄ…gnÄ™Å‚a maksymalnÄ… liczbÄ™ warpÃ³w'
+  success: '&6Warp zostaÅ‚ utworzony'
+  char: '&4Nazwa warpu zawiera niedozwolone znaki'
+warp:
+  nowarp: '&4Taki warp nie istnieje'
+  invalidPassword: '&4NieprawidÅ‚owe hasÅ‚o do tego warpu'
+  success: '&6ZostaÅ‚eÅ› przeteleportowany'
+  world: '&4Nie moÅ¼na odnaleÅºÄ‡ lokalizacji tego warpu'
+warps:
+  syntax: '&6Warpy: &b{0}'
+  none: '&4Twoja druÅ¼yna nie ma ustawionych Å¼adnych warpÃ³w'
+delwarp:
+  success: '&4Warp zostaÅ‚ usuniÄ™ty'
+teleport:
+  fail: '&4Teleportacja nie powiodÅ‚a siÄ™'
+  wait: '&6Nie ruszaj siÄ™ przez &b{0} &6sekund, aby siÄ™ przeteleportowaÄ‡'
+  bypass: '&6DziÄ™ki swoim uprawnieniom omijasz czas oczekiwania na teleportacjÄ™!'
+  noTeleport: '&6Lokalizacja znajduje siÄ™ w Å›wiecie &b{0} &6na &b{1}, {2}, {3}'
+chest:
+  claim:
+    noChest: '&4Nie stoisz na skrzyni'
+    limit: '&4Twoja druÅ¼yna osiÄ…gnÄ™Å‚a limit zabezpieczonych skrzyÅ„'
+    claimed: '&4Ta skrzynia jest juÅ¼ zabezpieczona'
+    success: '&6ZabezpieczyÅ‚eÅ› tÄ™ skrzyniÄ™ dla swojej druÅ¼yny'
+  remove:
+    noChest: '&4Nie stoisz na skrzyni'
+    notClaimed: '&4Twoja druÅ¼yna nie posiada tej skrzyni'
+    success: '&4Twoja druÅ¼yna nie posiada juÅ¼ tej skrzyni'
+  all:
+    success: '&6Odbezpieczono wszystkie skrzynie'
+  claimed: '&4Ta skrzynia jest zabezpieczona przez &a{0}'
+  check:
+    self: '&6Twoja druÅ¼yna posiada tÄ™ skrzyniÄ™'
+    notClaimed: '&6Ta skrzynia nie jest zabezpieczona'
+    claimed: '&6Ta skrzynia jest zabezpieczona przez &a{0}'
+echest:
+  echest: Enderchest
+pvp:
+  enabled: '&6PvP zostaÅ‚o &bwÅ‚Ä…czone &6dla Twojej druÅ¼yny'
+  disabled: '&6PvP zostaÅ‚o &bwyÅ‚Ä…czone &6dla Twojej druÅ¼yny'
+rankup:
+  max: '&4Masz juÅ¼ maksymalnÄ… rangÄ™'
+  score: '&4Potrzebujesz &a{0} &4punktÃ³w, aby awansowaÄ‡'
+  money: '&4Potrzebujesz &a{0} &4pieniÄ™dzy w banku druÅ¼yny, aby awansowaÄ‡'
+  success: '&6Twoja druÅ¼yna awansowaÅ‚a na wyÅ¼szy poziom!'
+tag:
+  banned: '&4Ten tag jest zablokowany'
+  success: '&6Tag druÅ¼yny zostaÅ‚ zmieniony'
+  maxLength: '&4Ten tag jest za dÅ‚ugi'
+  noPerm: '&4Nie masz uprawnieÅ„ do zmiany tagu druÅ¼yny'
+admin:
+  cancel: '&4Komenda zostaÅ‚a anulowana przez inny plugin'
+  tag:
+    success: '&6Tag druÅ¼yny zostaÅ‚ pomyÅ›lnie zmieniony'
+  setrank:
+    success: '&6Ranga druÅ¼yny zostaÅ‚a ustawiona'
+    'no': '&4Ta ranga nie istnieje lub jest bÅ‚Ä™dnie skonfigurowana'
+  config:
+    reload: '&6AGX Clans zostaÅ‚ przeÅ‚adowany (JeÅ›li masz problemy, zrestartuj serwer)'
+  holo:
+    create:
+      success: '&6Hologram zostaÅ‚ utworzony'
+    remove:
+      noHolo: '&4Nie znaleziono hologramÃ³w'
+      success: '&6Hologram zostaÅ‚ usuniÄ™ty'
+  title:
+    success: '&6TytuÅ‚ gracza zostaÅ‚ zmieniony'
+    reset: '&6TytuÅ‚ gracza zostaÅ‚ zresetowany'
+  version: '&6Wersja pluginu: &b{0}'
+  versionstorage: '&6Metoda zapisu: &b{0}'
+  versionversion: '&6Wersja Minecraft: &b{0}'
+  versionlanguage: '&6Wybrany jÄ™zyk: &b{0}'
+  versiononline: '&6Tryb online: &b{0}'
+  versionplayers: '&6Liczba graczy: &b{0}'
+  versionplugins: '&6Integracje: &b{0}'
+  versionconflicts: '&6Potencjalne konflikty: &b{0}'
+  versionnoconflicts: nie wykryto
+  versionextensions: '&6Rozszerzenia: {0}'
+  versionnomanager: '&cManager nie zostaÅ‚ zaÅ‚adowany'
+  versionnoextensions: '&eBrak'
+  noTeam: '&4To nie jest druÅ¼yna'
+  home:
+    success: '&6ZostaÅ‚eÅ› przeteleportowany do domu tej druÅ¼yny'
+    noHome: '&4Ta druÅ¼yna nie ma ustawionego domu'
+  anchor:
+    enabled: '&6Wymuszono wÅ‚Ä…czenie kotwicy u gracza'
+    disabled: '&6Wymuszono wyÅ‚Ä…czenie kotwicy u gracza'
+  setanchor:
+    enabled: '&6Status kotwicy tej druÅ¼yny zostaÅ‚ wÅ‚Ä…czony'
+    disabled: '&6Status kotwicy tej druÅ¼yny zostaÅ‚ wyÅ‚Ä…czony'
+    noHome: '&4Ta druÅ¼yna musi najpierw ustawiÄ‡ dom'
+  name:
+    success: '&6Nazwa druÅ¼yny zostaÅ‚a zmieniona'
+  description:
+    success: '&6Opis druÅ¼yny zostaÅ‚ zmieniony'
+  open:
+    successopen: '&6Ta druÅ¼yna jest teraz otwarta'
+    successclose: '&6Ta druÅ¼yna jest teraz tylko na zaproszenie'
+  invite:
+    success: '&6Gracz zostaÅ‚ zaproszony do tej druÅ¼yny'
+  create:
+    success: '&6DruÅ¼yna zostaÅ‚a utworzona'
+  join:
+    banned: '&4Ten gracz jest zablokowany w tej druÅ¼ynie'
+    success: '&6Gracz doÅ‚Ä…czyÅ‚ do druÅ¼yny'
+    notify: '&6DoÅ‚Ä…czyÅ‚eÅ› do druÅ¼yny &b{0}'
+    full: '&4Ta druÅ¼yna jest peÅ‚na'
+  notInTeam: '&6Ten gracz nie moÅ¼e byÄ‡ w druÅ¼ynie, aby to zrobiÄ‡'
+  inTeam: '&4Ten gracz nie jest w Å¼adnej druÅ¼ynie'
+  leave:
+    success: '&6Gracz opuÅ›ciÅ‚ druÅ¼ynÄ™'
+    notify: '&6OpuÅ›ciÅ‚eÅ› tÄ™ druÅ¼ynÄ™'
+  demote:
+    notify: '&6ZostaÅ‚eÅ› zdegradowany'
+    success: '&6Gracz zostaÅ‚ zdegradowany'
+    min: '&4Tego gracza nie moÅ¼na juÅ¼ bardziej zdegradowaÄ‡'
+    maxAdmins: '&4Ta druÅ¼yna ma juÅ¼ maks. liczbÄ™ adminÃ³w'
+  promote:
+    max: '&6Ten gracz ma juÅ¼ najwyÅ¼szÄ… rangÄ™'
+    notify: '&6ZostaÅ‚eÅ› awansowany'
+    success: '&6Gracz zostaÅ‚ awansowany'
+    owner: '&6Konfiguracja pozwala na tylko jednego wÅ‚aÅ›ciciela. UÅ¼yj &b/teama setowner
+      <gracz>'
+    maxAdmins: '&4Ta druÅ¼yna ma juÅ¼ maks. liczbÄ™ adminÃ³w'
+    maxOwners: '&4Ta druÅ¼yna ma juÅ¼ maks. liczbÄ™ wÅ‚aÅ›cicieli'
+  setowner:
+    already: '&4Ten gracz jest juÅ¼ wÅ‚aÅ›cicielem'
+    nonotify: '&6Nie jesteÅ› juÅ¼ wÅ‚aÅ›cicielem druÅ¼yny'
+    success: '&6Gracz jest teraz nowym wÅ‚aÅ›cicielem druÅ¼yny'
+    notify: '&6JesteÅ› teraz wÅ‚aÅ›cicielem swojej druÅ¼yny'
+  warps:
+    none: '&4Ta druÅ¼yna nie ma ustawionych warpÃ³w'
+  setwarp:
+    success: '&6Warp zostaÅ‚ ustawiony'
+    max: '&6Ta druÅ¼yna osiÄ…gnÄ™Å‚a limit warpÃ³w'
+  purge:
+    confirm: '&6Wpisz komendÄ™ ponownie w ciÄ…gu 10s, aby potwierdziÄ‡. &4TEGO NIE DA
+      SIÄ˜ COFNÄ„Ä† - WSZYSTKIE PUNKTY ZOSTANÄ„ ZRESETOWANE'
+    success: '&6DruÅ¼yny zostaÅ‚y wyczyszczone'
+  score:
+    tooSmall: '&4Punkty muszÄ… byÄ‡ wiÄ™ksze niÅ¼ 0'
+    success: '&6Punkty druÅ¼yny zostaÅ‚y zmienione'
+  bal:
+    toSmall: '&4Saldo musi byÄ‡ wiÄ™ksze niÅ¼ 0'
+    success: '&6Saldo druÅ¼yny zostaÅ‚o zmienione'
+  update: '&4DostÄ™pna jest nowa wersja AGX Clans: https://www.spigotmc.org/resources/better-teams.17129/'
+  disband:
+    success: '&6DruÅ¼yna zostaÅ‚a pomyÅ›lnie rozwiÄ…zana'
+  color:
+    success: '&6Kolor druÅ¼yny zostaÅ‚ zmieniony'
+  chest:
+    claim:
+      success: '&6ZabezpieczyÅ‚eÅ› skrzyniÄ™ w imieniu druÅ¼yny'
+    remove:
+      success: '&6UsunÄ…Å‚eÅ› zabezpieczenie ze skrzyni'
+      notClaimed: '&4Å»adna druÅ¼yna nie zabezpieczyÅ‚a tej skrzyni'
+    all:
+      success: '&6Wszystkie zabezpieczenia tej druÅ¼yny zostaÅ‚y usuniÄ™te'
+    disable:
+      already: '&4Zabezpieczanie skrzyÅ„ jest juÅ¼ wyÅ‚Ä…czone'
+      success: '&6Zabezpieczanie skrzyÅ„ zostaÅ‚o wyÅ‚Ä…czone'
+    disabled:
+      bc: '&6&lWszystkie zabezpieczone skrzynie moÅ¼na teraz otwieraÄ‡'
+    enable:
+      already: '&4Zabezpieczanie skrzyÅ„ jest juÅ¼ wÅ‚Ä…czone'
+      success: '&6Zabezpieczanie skrzyÅ„ zostaÅ‚o wÅ‚Ä…czone'
+    enabled:
+      bc: '&6&lWszystkie zabezpieczone skrzynie sÄ… teraz zablokowane'
+  teleport:
+    noWorld: '&4Nie znaleziono Å›wiata'
+    success: '&6Wszyscy czÅ‚onkowie online tej druÅ¼yny zostali przeteleportowani'
+    player:
+      success: '&6Gracz zostaÅ‚ przeteleportowany'
+    all:
+      success: '&6Wszyscy czÅ‚onkowie online wszystkich druÅ¼yn zostali przeteleportowani'
+      home:
+        success: '&6Wszyscy czÅ‚onkowie online wszystkich druÅ¼yn posiadajÄ…cych dom
+          zostali przeteleportowani'
+  ally:
+    same: '&4Nie moÅ¼esz zawrzeÄ‡ sojuszu druÅ¼yny z samÄ… sobÄ…'
+    already: '&4Te druÅ¼yny sÄ… juÅ¼ sojusznikami'
+    success: '&6Te dwie druÅ¼yny sÄ… teraz sojusznikami'
+  neutral:
+    same: '&4Nie moÅ¼na wpisaÄ‡ dwa razy tej samej druÅ¼yny'
+    not: '&4Te druÅ¼yny nie sÄ… sojusznikami'
+    success: '&6Te druÅ¼yny nie sÄ… juÅ¼ sojusznikami'
+  import:
+    fail: '&4Import wiadomoÅ›ci nie powiÃ³dÅ‚ siÄ™, sprawdÅº konsolÄ™'
+    success: '&6WiadomoÅ›ci zostaÅ‚y pomyÅ›lnie zaimportowane'
+  meta:
+    get:
+      noMetaData: '&cTa druÅ¼yna nie posiada wpisÃ³w metadanych.'
+      allMetaData: '&aMetadane dla tej druÅ¼yny: &e{0}'
+      specificMetaData: '&aKlucz metadanych "&e{0}&a" ma wartoÅ›Ä‡: "&e{1}&a"'
+      noexist: '&cPodany klucz metadanych nie istnieje dla tej druÅ¼yny.'
+    set:
+      needsValue: '&cMusisz podaÄ‡ wartoÅ›Ä‡ dla klucza metadanych.'
+      success: '&aPomyÅ›lnie ustawiono klucz metadanych'
+    remove:
+      success: '&aPomyÅ›lnie usuniÄ™to klucz metadanych "&e{0}&a" z druÅ¼yny'
+nametag:
+  syntax: '&6&l{0}&r '
+holo:
+  leaderboard: '&6Ranking'
+  syntax: '&6{0}: &b{1}'
+  msyntax: '&6{0}: &b${1}'
+top:
+  leaderboard: '&6Ranking'
+  syntax: '&b{0}: &6{1} &7({2})'
+  divide: '&f...'
+baltop:
+  leaderboard: '&6Ranking Bogactwa'
+  syntax: '&b{0}: &6{1} &7({2})'
+  divide: '&f...'
+spy:
+  stop: '&6Nie szpiegujesz juÅ¼ wiadomoÅ›ci druÅ¼ynowych'
+  start: '&6Szpiegujesz teraz wiadomoÅ›ci druÅ¼ynowe'
+  team: '&7[Szpieg Team] [&b{0}&7]&f{1}&f: {2}'
+  ally: '&7[Szpieg Sojusz] [&d{0}&7]&f{1}&f: {2}'
+uclaim:
+  team: '&4Musisz byÄ‡ w druÅ¼ynie, aby utworzyÄ‡ claim'
+  member: '&4Nie moÅ¼esz opuÅ›ciÄ‡ claimu swojej druÅ¼yny'
+  kick: '&4Nie moÅ¼esz wyrzuciÄ‡ czÅ‚onkÃ³w wÅ‚asnej druÅ¼yny z Waszego claimu'
+  ban: '&4Nie moÅ¼esz zablokowaÄ‡ czÅ‚onkÃ³w wÅ‚asnej druÅ¼yny w Waszym claimie'
+  dissolve: '&4Twoja druÅ¼yna zostaÅ‚a rozwiÄ…zana, wiÄ™c claim wygasÅ‚'
+help:
+  header: '&6---- &bPomoc AGX Clans &6----'
+  footer: '&6---- &bStrona {0}/{1} - /{2} help <strona> &6----'
+  wrong: '&4CoÅ› poszÅ‚o nie tak, poinformuj administratora'
+  description: WyÅ›wietl lub zmieÅ„ opis swojej druÅ¼yny
+  ban: Blokuje gracza w Twojej druÅ¼ynie
+  home: Teleportuje do domu druÅ¼yny
+  help: WyÅ›wietla tÄ™ stronÄ™ pomocy
+  promote: Awansuje gracza w Twojej druÅ¼ynie
+  demote: Degraduje gracza w Twojej druÅ¼ynie
+  unban: Odblokowuje gracza w Twojej druÅ¼ynie
+  kick: Wyrzuca gracza z Twojej druÅ¼yny
+  leave: Opuszcza obecnÄ… druÅ¼ynÄ™
+  chat: WysyÅ‚a wiadomoÅ›Ä‡ tylko do czÅ‚onkÃ³w druÅ¼yny
+  name: WyÅ›wietla lub zmienia nazwÄ™ Twojej druÅ¼yny
+  sethome: Ustawia dom Twojej druÅ¼yny
+  create: Tworzy nowÄ… druÅ¼ynÄ™
+  invite: Zaprasza gracza do druÅ¼yny
+  disband: RozwiÄ…zuje obecnÄ… druÅ¼ynÄ™
+  open: PrzeÅ‚Ä…cza tryb otwartoÅ›ci druÅ¼yny
+  info: WyÅ›wietla informacje o graczu/druÅ¼ynie
+  color: Zmienia kolor druÅ¼yny
+  deposit: WpÅ‚aca pieniÄ…dze do banku druÅ¼yny
+  bal: WyÅ›wietla saldo druÅ¼yny
+  withdraw: WypÅ‚aca pieniÄ…dze z banku druÅ¼yny
+  title: Zmienia tytuÅ‚ gracza w druÅ¼ynie
+  top: WyÅ›wietla ranking najlepszych druÅ¼yn
+  rank: WyÅ›wietla rangÄ™ druÅ¼yny
+  join: DoÅ‚Ä…cza do okreÅ›lonej druÅ¼yny
+  delhome: Usuwa dom Twojej druÅ¼yny
+  ally: SÅ‚uÅ¼y do proszenia o sojusz
+  neutral: Usuwa sojusznikÃ³w lub odrzuca proÅ›by
+  allychat: WysyÅ‚a wiadomoÅ›Ä‡ tylko do sojusznikÃ³w
+  anchor: PrzeÅ‚Ä…cza odradzanie siÄ™ w domu druÅ¼yny
+  setanchor: Ustawia czy dom druÅ¼yny ma byÄ‡ punktem odrodzenia
+  setwarp: Ustawia warp dla teamu
+  warps: Pokazuje listÄ™ warpÃ³w w teamie
+  delwarp: Usuwa warpa teamowego
+  chest:
+    help: PrzeglÄ…daj tÄ… stronÄ™ pomocy
+    removeall: UsuÅ„ wszystkie zaclaimowane skrzynie (przydatne gdy zapomnisz o niektÃ³rych)
+    claim: Zaclaimuj skrzynie na ktÃ³rej stoisz
+    remove: Usuwa claima twojej druÅ¼yny ze skrzyni na ktÃ³rej stoisz
+  list: Pokazuje listÄ™ wszystkich teamÃ³w
+  warp: Teleportuje do warpa teamowego
+  removeall: Usuwa wszystkie zabezpieczone skrzynki
+  claim: Zabezpiecza skrzynkÄ™ na ktÃ³rej stoisz
+  remove: Odbezpiecza skrzynkÄ™ na ktÃ³rej stoisz
+  chatspy: Szpieguj wiadomoÅ›ci teamowe
+  purge: Resetuj punkty wszystkich teamÃ³w
+  version: Wersja pluginu
+  score: ''
+  reload: Reloadzik configu
+  holo: ''
+  setowner: Ustawia nowego zaÅ‚oÅ¼yciela teamu
+  echest: View your teams ender chest
+helpArg:
+  delhome: ''
+  echest: ''
+  color: <kod koloru>
+  allychat: '[wiadomoÅ›Ä‡]'
+  description: '[opis]'
+  setwarp: <nazwa> [hasÅ‚o]
+  title: '[gracz/ja] [tytuÅ‚]'
+  bal: ''
+  ban: <gracz>
+  promote: <gracz>
+  warps: ''
+  top: ''
+  ally: <druÅ¼yna>
+  rankup: ''
+  leave: ''
+  sethome: ''
+  create: <nazwa> [tag]
+  rank: '[druÅ¼yna]'
+  join: <druÅ¼yna>
+  tag: '[tag]'
+  disband: ''
+  info: '[druÅ¼yna/gracz]'
+  delwarp: <nazwa> [hasÅ‚o]
+  chest:
+    help: ''
+    removeall: ''
+    claim: ''
+    remove: ''
+  neutral: <druÅ¼yna>
+  pvp: ''
+  baltop: ''
+  list: '[strona]'
+  home: ''
+  help: ''
+  unban: <gracz>
+  demote: <gracz>
+  kick: <gracz>
+  chat: '[wiadomoÅ›Ä‡]'
+  name: <nazwa>
+  deposit: <kwota>
+  invite: <gracz>
+  open: ''
+  warp: <nazwa>
+  withdraw: <kwota>
+  anchor: ''
+  setanchor: <true/false>
+command:
+  create: stworz
+  leave: opusc
+  disband: rozwiaz
+  description: opis
+  invite: zapros
+  join: dolacz
+  name: nazwa
+  open: otwarta
+  info: info
+  kick: wyrzuc
+  promote: awansuj
+  demote: degraduj
+  home: dom
+  sethome: ustawdom
+  ban: zablokuj
+  unban: odblokuj
+  chat: czat
+  color: kolor
+  title: tytul
+  top: top
+  baltop: baltop
+  rank: ranga
+  delhome: usundom
+  ally: sojusz
+  neutral: neutralny
+  allychat: czatsojuszu
+  list: lista
+  warp: warp
+  setwarp: ustawwarp
+  delwarp: usunwarp
+  warps: warpy
+  echest: echest
+  rankup: awans
+  tag: tag
+  pvp: pvp
+  claim: claim
+  remove: usun
+  removeall: usunwszystkie
+  chest: skrzynia
+  reload: przeladuj
+  chatspy: szpieg
+  version: wersja
+  purge: czysc
+  setrank: ustawrange
+  add: dodaj
+  set: ustaw
+  score: punkty
+  enableclaims: wlaczclaimy
+  disableclaims: wylaczclaimy
+  anchor: kotwica
+  setanchor: ustawkotwice
+  check: sprawdz
+  debug: debug
+  teleport: teleportuj
+  importmessages: importujwiadomosci
+  money: pieniadze
+  meta: meta
+  get: pobierz
+  holo: holo
+  deposit: wplac
+  bal: saldo
+  withdraw: wyplac
+  setowner: zalozyciel
+  help: pomoc
+webhook:
+  unknownPlayer: nieznany gracz
+  create:
+    title: Nowa druÅ¼yna utworzona - {0}
+    description: DruÅ¼yna o nazwie **{0}** zostaÅ‚a utworzona przez **{1}**
+  disband:
+    title: DruÅ¼yna rozwiÄ…zana - {0}
+    description: DruÅ¼yna o nazwie **{0}** zostaÅ‚a rozwiÄ…zana przez **{1}**
+  leave:
+    title: CzÅ‚onek opuÅ›ciÅ‚ druÅ¼ynÄ™ - {0}
+    description: Gracz o nazwie **{0}** opuÅ›ciÅ‚ druÅ¼ynÄ™ **{1}**
+  rename:
+    title: Zmiana nazwy druÅ¼yny - {0}
+    description: DruÅ¼yna **{0}** zmieniÅ‚a nazwÄ™ na **{1}** (zmiana przez **{2}**)
+  chat:
+    title: 'WiadomoÅ›Ä‡ druÅ¼ynowa: {0} [{1}]'
+    description: '{0}'
+

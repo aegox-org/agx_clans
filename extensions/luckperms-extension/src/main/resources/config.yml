@@ -1,5 +1,5 @@
-# -------------------------------------------------- #
-#      BetterTeams LuckPerms Extension Config        #
+﻿# -------------------------------------------------- #
+#      AGX Clans LuckPerms Extension Config        #
 # -------------------------------------------------- #
 
 # Control which contexts are registered with LuckPerms.
@@ -20,3 +20,4 @@ contexts:
   bt_positionscore: true
   bt_positionbal: true
   bt_positionmembers: true
+

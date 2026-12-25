@@ -1,0 +1,604 @@
+﻿# All translations in this file are community made, this means there may be errors / missed translations, if you are able to improve upon any translation it would be greatly appreciated
+
+# Able to help with translations? Either improving a already existing language, or adding a whole new one. Join the discord server: https://discord.gg/JF9DNs3 
+# or message me on spigot: https://www.spigotmc.org/members/booksaw123.120955/
+
+# Any placeholders from placeholder API will work in this file
+
+# Credit for contributions to this file: Shelly, Kitohazu, Iamsad_VN, maiminhdung
+
+invalidArg: '&4Sai cÃ¢u lá»‡nh kÃ¬a'
+inTeam: '&4Báº¡n cáº§n pháº£i á»Ÿ trong team Ä‘á»ƒ lÃ m váº­y'
+internalError: '&4HÃ¬nh nhÆ° bá»‹ lá»—i rá»“i, hÃ£y report lá»—i nÃ y cho Admin hay Owner Ä‘i nÃ o!'
+notInTeam: '&4Báº¡n pháº£i rá»i khá»i team Ä‘á»ƒ lÃ m Ä‘iá»u nÃ y'
+needOwner: '&4Báº¡n pháº£i lÃ  Owner cá»§a Team Ä‘á»ƒ lÃ m Ä‘iá»u nÃ y'
+needAdmin: '&4Báº¡n pháº£i lÃ  Admin hoáº·c Owner cá»§a Team Ä‘á»ƒ lÃ m Ä‘iá»u nÃ y'
+needPlayer: '&4Báº¡n pháº£i lÃ  Player Ä‘á»ƒ lÃ m Ä‘iá»u nÃ y'
+noPlayer: '&4KhÃ´ng tÃ¬m tháº¥y ngÆ°á»i chÆ¡i'
+notTeam: '&6&4Team Ä‘Ã³ khÃ´ng tá»“n táº¡i, dÃ¹ng &b/team create <name>'
+needSameTeam: '&6Báº¡n khÃ´ng cÃ¹ng team vá»›i ngÆ°á»i chÆ¡i Ä‘Ã³'
+noPerm: '&4Æ , Máº¥t quyá»n cÃ´ng dÃ¢n kÃ¬a :>'
+prefixSyntax: '&7[{0}&7] &r{1}'
+bannedChar: '&4Ui chÃ , Ä‘á»«ng cÃ³ chá»­i thá» chá»©. VÄƒn minh nÃ o báº¡n Æ¡i!'
+noTeam: '&4Team Ä‘Ã³ khÃ´ng tá»“n táº¡i'
+loading: '&6Äang táº£i....'
+cooldown:
+  wait: '&4Báº¡n cáº§n Ä‘á»£i thÃªm {0} giÃ¢y Ä‘á»ƒ lÃ m váº­y!'
+cost:
+  tooPoor: '&4Xem láº¡i vÃ­ cá»§a báº¡n Ä‘i'
+  run: '&4&l-{0}'
+placeholder:
+  noTeam: ''
+  noDescription: ''
+  money: '{0}'
+  owner: Owner
+  admin: Admin
+  default: Default
+  name: '{0}'
+  tag: '{0}'
+  displayname: '{0}'
+  inteam: 'true'
+  notinteam: 'false'
+  noTitle: ''
+prefix:
+  owner: ' **'
+  admin: ' *'
+  default: ' '
+create:
+  exists: '&6Team Ä‘Ã³ Ä‘Ã£ tá»“n táº¡i rá»“i'
+  success: '&6Team cá»§a báº¡n Ä‘Ã£ Ä‘Æ°á»£c táº¡o'
+  banned: '&4TÃªn Team Ä‘Ã³ bá»‹ cáº¥m rá»“i, trÃ­ tÆ°á»Ÿng tÆ°á»£ng cá»§a báº¡n tháº­t lÃ  phongs phÃºs'
+  maxLength: '&4TÃªn dÃ i láº±ng nháº±ng quÃ¡, láº¥y tÃªn gÃ¬ Ä‘Ã³ ngáº¯n hÆ¡n Ä‘i.'
+leave:
+  success: '&6Báº¡n Ä‘Ã£ rá»i khá»i team'
+  lastOwner: '&6Báº¡n lÃ  Owner cuá»‘i cÃ¹ng cá»§a team, hoáº·c lÃ  báº¡n thÄƒng chá»©c ai Ä‘Ã³ hoáº·c
+    lÃ  báº¡n dÃ¹ng &b/team disband &6 Ä‘á»ƒ Giáº£i TÃ¡n Team'
+announce:
+  join: '&3{0} &7Ä‘Ã£ tham gia Ä‘á»™i {1}'
+  leave: '&3{0} &7Ä‘Ã£ rá»i khá»i Ä‘á»™i {1}'
+  disband: '&7Äá»™i {0} Ä‘Ã£ bá»‹ giáº£i tÃ¡n'
+rank:
+  noTeam: '&4KhÃ´ng tÃ¬m tháº¥y Team'
+  info: '&6Team position:'
+  infos: '&6Team rank: &b{0} &7({1} Äiá»ƒm Ä‘á»ƒ rankup)'
+  infom: '&6Team rank: &b{0} &7(${1} Cáº§n Ä‘á»ƒ rankup)'
+  infomm: '&6Team rank: &b{0} &7(Báº¡n max rank rá»“i)'
+  syntax: '&b{0}: &6{1} &7({2})'
+delhome:
+  success: '&6CÄƒn cá»© cá»§a team Ä‘Ã£ bá»‹ xoÃ¡'
+  noHome: '&4Team cá»§a báº¡n chÆ°a cÄƒn cá»©, hÃ£y dÃ¹ng /ta'
+disband:
+  success: '&6Team cá»§a báº¡n Ä‘Ã£ giáº£i tÃ¡n..... Táº¡m biá»‡t'
+  confirm: '&6DÃ¹ng &b/team disband &6thÃªm má»™t láº§n ná»¯a Ä‘á»ƒ cháº¯c cháº¯n ráº±ng, báº¡n muá»‘n
+    giáº£i tÃ¡n team nÃ y...'
+description:
+  success: '&6Báº¡n Ä‘Ã£ thay Ä‘á»•i mÃ´ táº£ cá»§a Team '
+  view: '&6MÃ´ táº£ cá»§a Team: {0}'
+  noDesc: '&6Báº¡n chÆ°a táº¡o mÃ´ táº£ cá»§a Team'
+  noPerm: '&4Báº¡n máº¥t quyá»n cÃ´ng dÃ¢-... Ã€ nháº§m nháº§m, báº¡n khÃ´ng cÃ³ quyá»n Ä‘á»•i miÃªu táº£
+    cá»§a Team'
+name:
+  success: '&6Báº¡n Ä‘Ã£ Ä‘á»•i tÃªn team'
+  view: '&6TÃªn Team: {0}'
+  exists: '&4Team Ä‘Ã³ Ä‘Ã£ tá»“n táº¡i'
+  noPerm: '&4Báº¡n khÃ´ng cÃ³ quyá»n Ä‘á»•i tÃªn Team, Ä‘i mÃ  há»i tháº±ng Owner hay Admin cá»§a
+    team Ã¡'
+invite:
+  success: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c má»i'
+  invite: '&6Báº¡n Ä‘Ã£ Ä‘Æ°á»£c má»i vÃ o team cá»§a {0} dÃ¹ng &b/team join <team> &6 Ä‘á»ƒ vÃ o team
+    Ä‘Ã³'
+  inTeam: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ cÃ³ Team'
+  banned: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ bay mÃ u khá»i team cá»§a báº¡n, vÃ  cÃ³ váº» nhÆ° khÃ´ng cÃ²n láº§n
+    2 Ä‘á»ƒ tham gia máº¥t rá»“i'
+  full: '&6Team Ä‘áº§y rá»“i, kick Ä‘á»©a nÃ o Ä‘Ã³ ra khá»i team Ä‘i rá»“i má»i vÃ o'
+  expired: '&4Team cá»§a &b{0} &4Ä‘Ã£ háº¿t háº¡n'
+  hover: '&6Báº¥m Ä‘á»ƒ vÃ o &b{0}'
+join:
+  success: '&6Báº¡n Ä‘Ã£ vÃ o team Ä‘Ã³'
+  notify: '&6ChÃ o má»«ng, &b{0} &6Ä‘áº¿n Team cá»§a chÃºng ta!'
+  notInvited: '&6&4Báº¡n Ä‘Ã£ Ä‘Æ°á»£c má»i Ä‘Ã¢u mÃ  vÃ´ cÃ¡i team Ä‘áº¥y'
+  banned: '&6&4Báº¡n bá»‹ pay mÃ u khá»i team Ä‘Ã³ rá»“i mÃ , quÃªn Ã  :>'
+  full: '&4Äáº¥t cháº­t ngÆ°á»i Ä‘Ã´ng, báº¡n khÃ´ng Ä‘Æ°á»£c vÃ o'
+open:
+  successopen: '&6Giá» ai cÅ©ng sáº½ vÃ o Ä‘Æ°á»£c team cá»§a báº¡n'
+  successclose: '&6Giá» team cá»§a báº¡n chá»‰ cÃ³ má»i má»›i Ä‘Æ°á»£c vÃ o'
+title:
+  change: '&6Danh hiá»‡u cá»§a báº¡n Ä‘Ã£ Ä‘á»•i thÃ nh &b{0}'
+  remove: '&6Danh hiá»‡u cá»§a báº¡n bá»‹ xoÃ¡'
+  success: '&6Äáº·t danh hiá»‡u thÃ nh cÃ´ng'
+  tooLong: '&4Danh hiá»‡u Ä‘Ã³ quÃ¡ dÃ i'
+  noFormat: '&4Báº¡n khÃ´ng cÃ³ quyá»n Ä‘á»ƒ chá»‰nh title'
+  noColor: '&4Báº¡n khÃ´ng cÃ³ quyá»n Ä‘á»ƒ chá»‰nh mÃ u cá»§a danh hiá»‡u'
+  reset: '&6Báº¡n Ä‘Ã£ reset danh hiá»‡u'
+  noPerm: '&4báº¡n khÃ´ng cÃ³ quyá»n Ä‘á»ƒ chá»‰nh danh hiá»‡u'
+info:
+  needTeam: '&6KhÃ´ng cÃ³ team hoáº·c tÃªn ngÆ°á»i chÆ¡i cÃ³ tÃªn Ä‘Ã³'
+  name: '&6Name: &b{0}'
+  description: '&6MÃ´ táº£: &b{0}'
+  open: '&6Cá»•ng: &b{0}'
+  level: '&6Cáº¥p cá»§a team: &b{0}'
+  owner: '&6Chá»§ team: &b{0}'
+  admin: '&6Quáº£n lÃ½ cá»§a team: &b{0}'
+  default: '&6ThÃ nh viÃªn: &b{0}'
+  tag: '&6Tháº»: &b{0}'
+  fail: '&6KhÃ´ng cÃ³ team hoáº·c tÃªn ngÆ°á»i chÆ¡i cÃ³ tÃªn Ä‘Ã³'
+  score: '&6Sá»‘ Ä‘iá»ƒm: &b{0}'
+  money: '&6Quá»¹ cá»§a team: &b{0}'
+  ally: '&6Äá»“ng minh: &b{0}'
+  online: '&a'
+  offline: '&c'
+kick:
+  success: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ bá»‹ kick'
+  notify: '&6Báº¡n Ä‘Ã£ bá»‹ kick khá»i team {0}'
+  title: '&4báº¡n Ä‘Ã£ bá»‹ kick khá»i team cá»§a báº¡n'
+  noPerm: '&6Báº¡n khÃ´ng cÃ³ quyá»n Ä‘á»ƒ kick'
+ban:
+  success: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ pay mÃ u khá»i team cá»§a báº¡n'
+  notify: '&6Báº¡n Ä‘Ã£ bá»‹ pay mÃ u khá»i team Ä‘Ã³ {0}'
+  title: '&4Báº¡n Ä‘Ã£ bá»‹ pay mÃ u khá»i team cá»§a báº¡n'
+  noPerm: '&6Báº¡n khÃ´ng cÃ³ quyá»n Ä‘á»ƒ ban ngÆ°á»i chÆ¡i'
+  already: '&6Báº¡n Ä‘Ã£ bá»‹ pay mÃ u tá»« trÆ°á»›c Ä‘Ã³ rá»“i cÃ²n Ä‘Ã¢u?'
+unban:
+  success: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ cÃ³ mÃ u trá»Ÿ láº¡i'
+  notify: '&6Báº¡n Ä‘Ã£ cÃ³ mÃ u trá»Ÿ láº¡i tá»« team {0}'
+  noPerm: '&6Báº¡n khÃ´ng cÃ³ quyá»n Ä‘á»ƒ unban'
+  not: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ cÃ²n mÃ u'
+promote:
+  success: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ lÃªn chá»©c'
+  noPerm: '&6Báº¡n khÃ´ng cÃ³ quyá»n lÃªn chá»©c ngÆ°á»i khÃ¡c'
+  max: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ lÃªn chá»©c cao nháº¥t rá»“i!'
+  notify: '&6Báº¡n Ä‘Ã£ Ä‘Æ°á»£c thÄƒng chá»©c, sÆ°á»›ng quÃ¡!'
+  maxAdmins: '&4Team báº¡n Ä‘áº§y Admin rá»“i, háº¡ cáº¥p ai Ä‘Ã³ hoáº·c rank up team báº¡n'
+  maxOwners: '&4Team báº¡n Ä‘áº§y Owner rá»“i, háº¡ cáº¥p ai Ä‘Ã³ hoáº·c rank up team báº¡n'
+demote:
+  success: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ bá»‹ háº¡ cáº¥p'
+  noPerm: '&6Báº¡n khÃ´ng thá»ƒ háº¡ cáº¥p ngÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Æ°á»£c'
+  min: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ fan MU dÆ°á»›i Ä‘Ã¡y xÃ£ há»™i rá»“i :/'
+  notify: '&6Ã”i khÃ´ng, báº¡n Ä‘Ã£ bá»‹ háº¡ cáº¥p'
+  lastOwner: '&6Báº¡n khÃ´ng thá»ƒ háº¡ cáº¥p Owner Ä‘Æ°á»£c, pháº£i háº¡ cáº¥p ai Ä‘Ã³ trÆ°á»›c'
+  maxAdmins: '&4Team Ä‘áº§y admin rá»“i, xoÃ¡ admin khÃ¡c hoáº·c nÃ¢ng cáº¥p team cá»§a báº¡n'
+home:
+  success: '&6Báº¡n Ä‘Æ°á»£c dá»‹ch chuyá»ƒn'
+  noHome: '&6Team cá»§a báº¡n chÆ°a cÃ³ cÄƒn cá»©, dÃ¹ng /team sethome Ä‘á»ƒ cÃ³ cÄƒn cá»© cho team'
+  world: '&4KhÃ´ng thá»ƒ tÃ¬m tháº¥y cÄƒn cá»© cá»§a team á»Ÿ trong cÃ¡i tháº¿ giá»›i nÃ y'
+sethome:
+  success: '&6Äáº·t cÄƒn cá»© thÃ nh cÃ´ng'
+  noPerm: '&6Báº¡n khÃ´ng Ä‘á»§ quyá»n Ä‘á»ƒ cÃ³ thá»ƒ Ä‘áº·t cÄƒn cá»© cho team mÃ¬nh'
+chat:
+  enabled: '&6Giá» báº¡n Ä‘ang chat vá»›i team cá»§a báº¡n'
+  disabled: '&6Giá» báº¡n Ä‘ang chat thÃ¬ ai cÅ©ng nghe Ä‘Æ°á»£c'
+  syntax: '&b[Team]&f{0}&f: {1}'
+color:
+  success: '&6Team báº¡n Ä‘Ã£ Ä‘á»•i mÃ u'
+  fail: '&6KhÃ´ng cÃ³ mÃ u nÃ y Ä‘Ã¢u'
+  banned: '&4Chá»‰ Ä‘Æ°á»£c dÃ¹ng mÃ u, khÃ´ng pháº£i kÃ­ tá»± Ä‘á»•i mÃ u'
+deposit:
+  tooLittle: '&4Báº¡n khÃ´ng cÃ³ Ä‘á»§ tiá»n Ä‘á»ƒ bá» vÃ o team'
+  fail: '&4Náº¡p tiá»n tháº¥t báº¡i'
+  success: '&6Náº¡p tiá»n thÃ nh cÃ´ng'
+  max: '&4Team giÃ u tháº¿, Ä‘áº§y tiá»n luÃ´n rá»“i'
+withdraw:
+  tooLittle: '&4Team nghÃ¨o tháº¿, khÃ´ng Ä‘á»§ rÃºt luÃ´n'
+  fail: '&4RÃºt tiá»n tháº¥t báº¡i'
+  success: '&6RÃºt tiá»n thÃ nh cÃ´ng'
+  notEnough: '&6Team khÃ´ng cÃ³ Ä‘á»§ tiá»n'
+ally:
+  already: '&4Báº¡n Ä‘Ã£ lÃ  Ä‘á»“ng minh vá»›i team Ä‘áº¥y rá»“i'
+  success: '&6Giá» báº¡n lÃ  Ä‘á»“ng minh cá»§a há»'
+  ally: '&6Giá» Team cá»§a báº¡n lÃ  Ä‘á»“ng minh cá»§a &b{0}'
+  requested: '&6CÃ³ má»™t lá»i Ä‘á» nghá»‹ Ä‘á»“ng minh'
+  request: '&b{0} &6Ä‘Ã£ gá»­i lá»i Ä‘á» nghá»‹ Ä‘á»“ng minh, dÃ¹ng &b/team ally <team> &6Ä‘á»ƒ cháº¥p
+    nháº­n'
+  self: '&4Team mÃ¬nh Ä‘á»“ng minh chÃ­nh team mÃ¬nh???'
+  from: '&6Báº¡n cÃ³ lá»i Ä‘á» nghá»‹ Ä‘á»“ng minh tá»« {0}'
+  noRequests: '&4Báº¡n khÃ´ng cÃ³ lá»i Ä‘á» nghá»‹ nÃ o'
+  onJoin: '&6Báº¡n cÃ³ lá»i Ä‘á» nghá»‹ Ä‘á»“ng minh má»›i, dÃ¹ng &b/team ally &6Ä‘á»ƒ xem nÃ³'
+  limit: '&4ThÃ­ch hoÃ  bÃ¬nh nhÆ°ng ráº¥t tiáº¿c Ä‘áº§y Ä‘á»“ng minh rá»“i'
+  alreadyrequest: '&4Báº¡n Ä‘Ã£ gá»­i lá»i Ä‘á» nghá»‹ Ä‘áº¿n team Ä‘Ã³ rá»“i'
+allychat:
+  disabled: '&6Giá» báº¡n khÃ´ng cÃ²n chat vá»›i Ä‘á»“ng minh'
+  enabled: '&6Giá» báº¡n Ä‘ang chat vá»›i Ä‘á»“ng minh'
+  syntax: '&d[{0}]&f{1}&f: {2}'
+neutral:
+  self: '&6ÄÃ³ lÃ  team cá»§a báº¡n mÃ ??'
+  requestremove: '&6Lá»i Ä‘á» nghá»‹ bá»‹ xoÃ¡'
+  reject: '&4Lá»i Ä‘á» nghá»‹ tá»« &b{0} &4Ä‘Ã£ bá»‹ tá»« chá»‘i'
+  notAlly: '&4Báº¡n khÃ´ng pháº£i Ä‘á»“ng minh vá»›i team Ä‘Ã³'
+  success: '&4Báº¡n khÃ´ng cÃ²n lÃ  Ä‘á»“ng minh vá»›i team Ä‘Ã³'
+  remove: '&4Báº¡n khÃ´ng cÃ²n lÃ  Ä‘á»“ng minh vá»›i team &b{0}'
+list:
+  noPage: '&6Lá»—i, khÃ´ng cÃ³ trang Ä‘Ã³'
+  header: '&7--- &b Danh SÃ¡ch Team {0} &7---'
+  body: '&6{0}: &b{1}'
+  footer: '&7--- &6dÃ¹ng &b/team list [Trang] &6Ä‘á»ƒ xem thÃªm &7---'
+setowner:
+  use: '&6KhÃ´ng thá»ƒ thÄƒng chá»©c ngÆ°á»i chÆ¡i Ä‘Ã³, dÃ¹ng &b/team setowner <player> &6Ä‘á»ƒ
+    thÄƒng chá»©c nÃ³ lÃªn Owner'
+  success: '&6Giá» ngÆ°á»i chÆ¡i Ä‘Ã³ lÃ  Owner cá»§a team'
+  notify: '&6Báº¡n lÃ  Owner cá»§a team báº¡n'
+  max: '&4NgÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ lÃ  Owner cá»§a team rá»“i'
+setwarp:
+  exist: '&4CÃ¡i /team warp Ä‘Ã³ Ä‘Ã£ tá»“n táº¡i'
+  max: '&4Team báº¡n /team setwarp nhiá»u quÃ¡, Ä‘áº§y rá»“i'
+  success: '&6/team warp Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c táº¡o'
+  char: '&4CÃ¡i /team warp Ä‘Ã³ tÃªn Ä‘á»™c láº¡ BÃ¬nh DÆ°Æ¡ng váº­y, ai cho :>'
+warp:
+  nowarp: '&4/team warp Ä‘Ã³ khÃ´ng tá»“n táº¡i'
+  invalidPassword: '&4Sai pass cá»§a /team warp Ä‘Ã³ rá»“i'
+  success: '&6Báº¡n Ä‘Ã£ Ä‘Æ°á»£c dá»‹ch chuyá»ƒn'
+  world: '&4KhÃ´ng thá»ƒ tÃ¬m tháº¥y ./team warp Ä‘Ã³'
+warps:
+  syntax: '&6Warps: &b{0}'
+  none: '&4Team cá»§a báº¡n chÆ°a /team setwarp má»™t cÃ¡i warp nÃ o cáº£'
+delwarp:
+  success: '&4CÃ¡i /team warp Ä‘Ã³ Ä‘Ã£ bá»‹ xoÃ¡'
+teleport:
+  fail: '&4Dá»‹ch chuyá»ƒn tháº¥t báº¡i'
+  wait: '&6Chá» thÃªm &b{0} &6giÃ¢y coi'
+chest:
+  claim:
+    noChest: '&4Báº¡n khÃ´ng cÃ³ Ä‘á»©ng trÃªn cÃ¡i chest nÃ o cáº£'
+    limit: '&4Team cá»§a báº¡n nhiá»u chest Ä‘Æ°á»£c claim quÃ¡'
+    claimed: '&4Chest Ä‘Ã³ bá»‹ claim rá»“i'
+    success: '&6Báº¡n Ä‘Ã£ claim cÃ¡i chest Ä‘Ã³'
+  remove:
+    noChest: '&4Báº¡n cÃ³ Ä‘á»©ng trÃªn cÃ¡i rÆ°Æ¡ng nÃ o bá»‹ claim Ä‘Ã¢u'
+    notClaimed: '&4Team cá»§a báº¡n chÆ°a claim cÃ¡i chest nÃ y'
+    success: '&4Team cá»§a báº¡n khÃ´ng cÃ²n claim cÃ¡i chest nÃ y ná»¯a'
+  all:
+    success: '&6Unclaim táº¥t cáº£ cÃ¡c chest'
+  claimed: '&4CÃ¡i chest Ä‘Ã³ bá»‹ claim bá»›i &a{0}'
+echest:
+  echest: Enderchest
+pvp:
+  enabled: '&6Team cá»§a báº¡n báº­t pvp'
+  disabled: '&6Team cá»§a báº¡n táº¯t pvp'
+rankup:
+  max: '&4Team báº¡n lÃ  chÃºa rá»“i, thÄƒng háº¡ng team gÃ¬ ná»¯a'
+  score: '&4Báº¡n cáº§n cÃ³ {0} Ä‘iá»ƒm Ä‘á»ƒ rankup team báº¡n'
+  money: '&4Báº¡n cáº§n cÃ³ {0} tiá»n trong team Ä‘á»ƒ rankup team cá»§a báº¡n'
+  success: '&6Xin chÃºc má»«ng! Team cá»§a báº¡n Ä‘Ã£ thÄƒng chá»©c thÃ nh cÃ´ng!'
+tag:
+  banned: '&4CÃ¡i tháº» tag Ä‘Ã³ cáº¥m rá»“i'
+  success: '&6Thay tháº» tag thÃ nh cÃ´ng'
+  maxLength: '&4CÃ¡i tháº» tag Ä‘Ã³ dÃ i quÃ¡'
+  noPerm: '&4Báº¡n khÃ´ng cÃ³ quyá»n Ä‘á»ƒ thay tháº» tag'
+admin:
+  cancel: '&4Lá»‡nh Ä‘Ã£ bá»‹ há»§y bá»Ÿi plugin khÃ¡c'
+  tag:
+    success: '&6Tag cá»§a nhÃ³m Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c thay Ä‘á»•i thÃ nh cÃ´ng'
+  setrank:
+    success: '&6Háº¡ng cá»§a nhÃ³m Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c Ä‘áº·t'
+    'no': '&4Háº¡ng Ä‘Ã³ khÃ´ng tá»“n táº¡i hoáº·c khÃ´ng Ä‘Æ°á»£c thiáº¿t láº­p Ä‘Ãºng'
+  config:
+    reload: '&6AGX Clans Ä‘Ã£ Ä‘Æ°á»£c táº£i láº¡i (Náº¿u báº¡n gáº·p váº¥n Ä‘á» khi sá»­ dá»¥ng lá»‡nh nÃ y,
+      hÃ£y khá»Ÿi Ä‘á»™ng láº¡i mÃ¡y chá»§)'
+  holo:
+    create:
+      success: '&6Hologram Ä‘Ã£ Ä‘Æ°á»£c táº¡o'
+    remove:
+      noHolo: '&4KhÃ´ng tÃ¬m tháº¥y hologram'
+      success: '&6Hologram Ä‘Ã£ bá»‹ xÃ³a'
+  title:
+    success: '&6TiÃªu Ä‘á» cá»§a ngÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c thay Ä‘á»•i'
+    reset: '&6TiÃªu Ä‘á» cá»§a ngÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c Ä‘áº·t láº¡i'
+  version: '&6PhiÃªn báº£n plugin hiá»‡n táº¡i: &b{0}'
+  versionstorage: '&6PhÆ°Æ¡ng phÃ¡p lÆ°u trá»¯: &b{0}'
+  versionversion: '&6PhiÃªn báº£n Minecraft: &b{0}'
+  versionlanguage: '&6NgÃ´n ngá»¯ Ä‘Ã£ chá»n: &b{0}'
+  versiononline: '&6Cháº¿ Ä‘á»™ trá»±c tuyáº¿n: &b{0}'
+  versionplayers: '&6Sá»‘ lÆ°á»£ng ngÆ°á»i chÆ¡i: &b{0}'
+  noTeam: '&4ÄÃ³ khÃ´ng pháº£i lÃ  má»™t nhÃ³m'
+  home:
+    success: '&6Báº¡n Ä‘Ã£ Ä‘Æ°á»£c dá»‹ch chuyá»ƒn Ä‘áº¿n nhÃ  cá»§a nhÃ³m Ä‘Ã³'
+    noHome: '&4NhÃ³m Ä‘Ã³ khÃ´ng cÃ³ nhÃ  nÃ o Ä‘Æ°á»£c Ä‘áº·t'
+  name:
+    success: '&6TÃªn nhÃ³m Ä‘Ã£ Ä‘Æ°á»£c thay Ä‘á»•i'
+  description:
+    success: '&6MÃ´ táº£ cá»§a nhÃ³m Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c thay Ä‘á»•i'
+    successopen: '&6Team Ä‘Ã³ Ä‘Ã£ má»Ÿ cá»•ng cho báº¥t kÃ¬ ai cÃ³ thá»ƒ vÃ o'
+    successclose: '&6Team Ä‘Ã³ Ä‘Ã£ Ä‘Ã³ng cá»•ng chá»‰ Ä‘Æ°á»£c má»i má»›i Ä‘Æ°á»£c vÃ o'
+  invite:
+    success: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c má»i vÃ o nhÃ³m Ä‘Ã³'
+  create:
+    success: '&6NhÃ³m Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c táº¡o'
+  join:
+    banned: '&4NgÆ°á»i chÆ¡i Ä‘Ã³ bá»‹ cáº¥m khá»i nhÃ³m Ä‘Ã³'
+    success: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ tham gia nhÃ³m'
+    notify: '&6Báº¡n Ä‘Ã£ tham gia nhÃ³m &b{0}'
+    full: '&4NhÃ³m Ä‘Ã³ Ä‘Ã£ Ä‘áº§y'
+  notInTeam: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ khÃ´ng thá»ƒ á»Ÿ trong má»™t nhÃ³m trÆ°á»›c khi lÃ m Ä‘iá»u Ä‘Ã³'
+  inTeam: '&4NgÆ°á»i chÆ¡i Ä‘Ã³ khÃ´ng á»Ÿ trong má»™t nhÃ³m'
+  leave:
+    success: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ rá»i khá»i nhÃ³m Ä‘Ã³'
+    notify: '&6Báº¡n Ä‘Ã£ rá»i khá»i nhÃ³m Ä‘Ã³'
+  demote:
+    notify: '&6Báº¡n Ä‘Ã£ bá»‹ háº¡ cáº¥p'
+    success: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ bá»‹ háº¡ cáº¥p'
+    min: '&4NgÆ°á»i chÆ¡i Ä‘Ã³ khÃ´ng thá»ƒ bá»‹ háº¡ cáº¥p thÃªm'
+    maxAdmins: '&4NhÃ³m Ä‘Ã³ Ä‘Ã£ cÃ³ sá»‘ lÆ°á»£ng quáº£n trá»‹ viÃªn tá»‘i Ä‘a, loáº¡i bá» má»™t quáº£n trá»‹
+      viÃªn trÆ°á»›c khi háº¡ cáº¥p ngÆ°á»i chÆ¡i nÃ y'
+  promote:
+    max: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ Ä‘áº¡t cáº¥p tá»‘i Ä‘a'
+    notify: '&6Báº¡n Ä‘Ã£ Ä‘Æ°á»£c thÄƒng cáº¥p'
+    success: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c thÄƒng cáº¥p'
+    owner: '&6ÄÃ£ cáº¥u hÃ¬nh ráº±ng nhÃ³m chá»‰ cÃ³ thá»ƒ cÃ³ má»™t chá»§ sá»Ÿ há»¯u, lÃ m &b/teama setowner
+      <player> &6Ä‘á»ƒ Ä‘áº·t ngÆ°á»i chÆ¡i lÃ m chá»§ sá»Ÿ há»¯u'
+    maxAdmins: '&4NhÃ³m Ä‘Ã³ Ä‘Ã£ cÃ³ sá»‘ lÆ°á»£ng quáº£n trá»‹ viÃªn tá»‘i Ä‘a, loáº¡i bá» má»™t trÆ°á»›c khi
+      thÄƒng cáº¥p ngÆ°á»i chÆ¡i Ä‘Ã³'
+    maxOwners: '&4NhÃ³m Ä‘Ã³ Ä‘Ã£ cÃ³ sá»‘ lÆ°á»£ng chá»§ sá»Ÿ há»¯u tá»‘i Ä‘a, loáº¡i bá» má»™t trÆ°á»›c khi
+      thÄƒng cáº¥p ngÆ°á»i chÆ¡i Ä‘Ã³'
+  setowner:
+    already: '&4NgÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ lÃ  chá»§ sá»Ÿ há»¯u'
+    nonotify: '&6Báº¡n khÃ´ng cÃ²n lÃ  chá»§ sá»Ÿ há»¯u cá»§a nhÃ³m'
+    success: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ lÃ  chá»§ sá»Ÿ há»¯u má»›i cá»§a nhÃ³m'
+    notify: '&6Báº¡n hiá»‡n lÃ  chá»§ sá»Ÿ há»¯u cá»§a nhÃ³m báº¡n'
+  warps:
+    none: '&4NhÃ³m Ä‘Ã³ khÃ´ng cÃ³ Ä‘iá»ƒm dá»‹ch chuyá»ƒn nÃ o'
+  setwarp:
+    success: '&6Äiá»ƒm dá»‹ch chuyá»ƒn Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c Ä‘áº·t'
+    max: '&6NhÃ³m Ä‘Ã³ Ä‘Ã£ Ä‘áº·t sá»‘ lÆ°á»£ng Ä‘iá»ƒm dá»‹ch chuyá»ƒn tá»‘i Ä‘a'
+  purge:
+    confirm: '&6Cháº¡y lá»‡nh Ä‘Ã³ trong 10 giÃ¢y tá»›i Ä‘á»ƒ xÃ¡c nháº­n, &4ÄIá»€U NÃ€Y KHÃ”NG THá»‚ HOÃ€N
+      TÃC VÃ€ Sáº¼ Äáº¶T Láº I ÄIá»‚M CHO Táº¤T Cáº¢ CÃC NHÃ“M'
+    success: '&6CÃ¡c nhÃ³m Ä‘Ã£ bá»‹ xÃ³a'
+  score:
+    tooSmall: '&4Äiá»ƒm pháº£i lá»›n hÆ¡n 0'
+    success: '&6Äiá»ƒm cá»§a nhÃ³m Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c thay Ä‘á»•i'
+  bal:
+    toSmall: '&4Sá»‘ dÆ° pháº£i lá»›n hÆ¡n 0'
+    success: '&6Sá»‘ dÆ° cá»§a nhÃ³m Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c thay Ä‘á»•i'
+  update: '&4CÃ³ phiÃªn báº£n má»›i cá»§a agx clans Ä‘Ã£ Ä‘Æ°á»£c phÃ¡t hÃ nh, cáº­p nháº­t táº¡i Ä‘Ã¢y:
+    https://www.spigotmc.org/resources/better-teams.17129/'
+  disband:
+    success: '&6NhÃ³m Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c giáº£i tÃ¡n thÃ nh cÃ´ng'
+  color:
+    success: '&6MÃ u cá»§a nhÃ³m Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c thay Ä‘á»•i'
+  chest:
+    claim:
+      success: '&6Báº¡n Ä‘Ã£ chiáº¿m rÆ°Æ¡ng Ä‘Ã³ thay máº·t cho nhÃ³m'
+    remove:
+      success: '&6Báº¡n Ä‘Ã£ gá»¡ bá» thÃ nh cÃ´ng claim tá»« rÆ°Æ¡ng Ä‘Ã³'
+      notClaimed: '&4KhÃ´ng cÃ³ nhÃ³m nÃ o chiáº¿m rÆ°Æ¡ng Ä‘Ã³'
+    all:
+      success: '&6ÄÃ£ gá»¡ bá» táº¥t cáº£ claim tá»« nhÃ³m Ä‘Ã³'
+    disable:
+      already: '&4claim rÆ°Æ¡ng Ä‘Ã£ bá»‹ vÃ´ hiá»‡u hÃ³a'
+      success: '&6claim rÆ°Æ¡ng Ä‘Ã£ Ä‘Æ°á»£c vÃ´ hiá»‡u hÃ³a'
+    disabled:
+      bc: '&6&lTáº¥t cáº£ cÃ¡c rÆ°Æ¡ng Ä‘Ã£ chiáº¿m cÃ³ thá»ƒ Ä‘Æ°á»£c má»Ÿ'
+    enable:
+      already: '&4claim rÆ°Æ¡ng Ä‘Ã£ Ä‘Æ°á»£c kÃ­ch hoáº¡t'
+      success: '&6claim rÆ°Æ¡ng Ä‘Ã£ Ä‘Æ°á»£c kÃ­ch hoáº¡t'
+    enabled:
+      bc: '&6&lTáº¥t cáº£ cÃ¡c rÆ°Æ¡ng Ä‘Ã£ chiáº¿m bá»‹ khÃ³a'
+  teleport:
+    noWorld: '&4KhÃ´ng tÃ¬m tháº¥y tháº¿ giá»›i Ä‘Æ°á»£c chá»‰ Ä‘á»‹nh'
+    success: '&6Táº¥t cáº£ thÃ nh viÃªn trá»±c tuyáº¿n cá»§a nhÃ³m Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c dá»‹ch chuyá»ƒn'
+    all:
+      success: '&6Táº¥t cáº£ thÃ nh viÃªn trá»±c tuyáº¿n cá»§a táº¥t cáº£ cÃ¡c Ä‘á»™i Ä‘Ã£ Ä‘Æ°á»£c di chuyá»ƒn'
+      home:
+        success: '&6Táº¥t cáº£ thÃ nh viÃªn trá»±c tuyáº¿n cá»§a táº¥t cáº£ cÃ¡c Ä‘á»™i cÃ³ nhÃ  Ä‘Ã£ Ä‘Æ°á»£c
+          di chuyá»ƒn'
+    player:
+      success: '&6NgÆ°á»i chÆ¡i Ä‘Ã³ Ä‘Ã£ Ä‘Æ°á»£c dá»‹ch chuyá»ƒn'
+  ally:
+    same: '&4Báº¡n khÃ´ng thá»ƒ biáº¿n má»™t Ä‘á»™i thÃ nh Ä‘á»“ng minh cá»§a chÃ­nh nÃ³'
+    already: '&4Nhá»¯ng Ä‘á»™i Ä‘Ã³ Ä‘Ã£ lÃ  Ä‘á»“ng minh'
+    success: '&6Hai Ä‘á»™i Ä‘Ã³ bÃ¢y giá» lÃ  Ä‘á»“ng minh'
+  neutral:
+    same: '&4Báº¡n khÃ´ng thá»ƒ vÃ o cÃ¹ng má»™t Ä‘á»™i hai láº§n'
+    not: '&4Nhá»¯ng Ä‘á»™i Ä‘Ã³ khÃ´ng pháº£i lÃ  Ä‘á»“ng minh'
+    success: '&6Nhá»¯ng Ä‘á»™i Ä‘Ã³ khÃ´ng cÃ²n lÃ  Ä‘á»“ng minh'
+nametag:
+  
+  syntax: '&6&l{0}&r '
+holo:
+  leaderboard: '&6Báº£ng xáº¿p háº¡ng'
+  syntax: '&6{0}: &b{1}'
+  msyntax: '&6{0}: &b${1}'
+top:
+  leaderboard: '&6Báº£ng xáº¿p háº¡ng Ä‘iá»ƒm cá»§a team'
+  syntax: '&b{0}: &6{1} &7({2})'
+  divide: '&f...'
+baltop:
+  leaderboard: '&6Báº£ng xáº¿p háº¡ng team giÃ u nháº¥t'
+  syntax: '&b{0}: &6{1} &7({2})'
+  divide: '&f...'
+spy:
+  stop: "&6Báº¡n khÃ´ng cÃ²n theo dÃµi tin nháº¯n nhÃ³m"
+  start: "&6Báº¡n hiá»‡n Ä‘ang theo dÃµi tin nháº¯n nhÃ³m"
+  team: "&7[&b{0}&7]&f{1}&f: {2}"
+  ally: "&7[&d{0}&7]&f{1}&f: {2}"
+uclaim:
+  team: "&4Báº¡n pháº£i á»Ÿ trong má»™t nhÃ³m Ä‘á»ƒ táº¡o má»™t claim"
+  member: "&4Báº¡n khÃ´ng thá»ƒ rá»i khá»i claim cá»§a nhÃ³m mÃ¬nh"
+  kick: "&4Báº¡n khÃ´ng thá»ƒ Ä‘uá»•i thÃ nh viÃªn cá»§a nhÃ³m mÃ¬nh khá»i claim cá»§a báº¡n"
+  ban: "&4Báº¡n khÃ´ng thá»ƒ cáº¥m thÃ nh viÃªn cá»§a nhÃ³m mÃ¬nh khá»i claim cá»§a báº¡n"
+  dissolve: "&4NhÃ³m cá»§a báº¡n Ä‘Ã£ bá»‹ giáº£i tÃ¡n nÃªn claim cá»§a báº¡n Ä‘Ã£ bá»‹ giáº£i thá»ƒ"
+help:
+  header: '&6---- &bá´…á´€É´Êœ sÃ¡á´„Êœ ÊŸá»‡É´Êœ á´›á´‡á´€á´ &6----'
+  footer: '&6---- &bTrang {0}/{1} - /{2} help <page> &6----'
+  description: Xem vÃ  thay Ä‘á»•i miÃªu táº£ Team báº¡n
+  ban: LÃ m pay mÃ u ngÆ°á»i chÆ¡i khá»i team báº¡n
+  home: Dá»‹ch chuyá»ƒn Ä‘áº¿n cÄƒn cá»© cá»§a Team
+  help: Xem hÆ°á»›ng dáº«n
+  promote: ThÄƒng chá»©c ngÆ°á»i chÆ¡i trong team
+  demote: Háº¡ cáº¥p ngÆ°á»i chÆ¡i trong team
+  unban: Gá»¡ cáº¥m cho ngÆ°á»i chÆ¡i Ä‘Ã³ vÃ  giÃºp há» cÃ³ mÃ u láº¡i
+  kick: ÄÃ¡ ngÆ°á»i chÆ¡i khá»i team báº¡n
+  leave: Rá»i khá»i Team
+  chat: Báº­t cháº¿ Ä‘á»™ Chat trong Team, dÃ¹ng láº¡i Ä‘á»ƒ táº¯t
+  name: Xem vÃ  Ä‘á»•i tÃªn Team cá»§a báº¡n
+  sethome: Äáº·t cÄƒn cá»© cho Team báº¡n
+  create: Táº¡o Team vá»›i tÃªn do báº¡n Ä‘áº·t
+  invite: Má»i ngÆ°á»i chÆ¡i vÃ o Team cá»§a báº¡n
+  disband: Giáº£i tÃ¡n Team cá»§a báº¡n
+  open: Báº­t/táº¯t cháº¿ Ä‘á»™ ai cÅ©ng vÃ o Ä‘Æ°á»£c Team cá»§a báº¡n
+  info: Xem thÃ´ng tin cá»§a NgÆ°á»i chÆ¡i / Team
+  color: Äá»•i mÃ u Team
+  deposit: Bá» tiá»n vÃ o Team cá»§a Báº¡n
+  bal: Xem Tiá»n cá»§a Team
+  withdraw: Láº¥y tiá»n tá»« Team
+  title: Äá»•i danh hiá»‡u ngÆ°á»i chÆ¡i TRONG team báº¡n
+  top: Xem Báº£ng xáº¿p háº¡ng CÃ¡c Team
+  rank: Xem rank cá»§a Team
+  join: Join Team cá»§a ai Ä‘Ã³
+  delhome: XoÃ¡ cÄƒn cá»© cá»§a Team báº¡n
+  ally: Gá»­i lá»i má»i Äá»“ng Minh Ä‘áº¿n team ngÆ°á»i khÃ¡c
+  neutral: Bá» Äá»“ng Minh vá»›i Team cá»§a ai Ä‘Ã³
+  allychat: Báº­t/táº¯t Chat Äá»“ng Minh
+  echest: Xem Ender Chest cá»§a Team báº¡n
+  setwarp: Äáº·t warp cho team cÃ¹ng vá»›i tÃªn warp
+  warps: Xem cÃ¡c warp cá»§a team
+  rankup: ThÄƒng chá»©c Team cá»§a báº¡n lÃªn táº§m cao má»›i
+  tag: Äáº·t tag cá»§a team báº¡n
+  delwarp: XoÃ¡ warp cá»§a team báº¡n
+  chest: ''
+  pvp: Báº­t PVP trong team
+  baltop: Xem cÃ¡c team Ä‘áº¡i gia, giá»›i thÆ°á»£ng lÆ°u
+  list: Xem cÃ¡c team trong server
+  warp: Warp Ä‘áº¿n Ä‘á»‹a Ä‘iá»ƒm cá»§a team báº¡n
+  removeall: XoÃ¡ táº¥t cáº£ cÃ¡c rÆ°Æ¡ng Ä‘Æ°á»£c chiáº¿m (KhÃ´ng nÃªn dÃ¹ng)
+  claim: Claim chest mÃ  báº¡n Ä‘ang Ä‘á»©ng (khÃ´ng nÃªn dÃ¹ng)
+  remove: XoÃ¡ team claim cá»§a báº¡n (khÃ´ng nÃªn dÃ¹ng)
+  teamadmin:
+    echest: Xem vÃ  chá»‰nh sá»­a ender chest cá»§a Ä‘á»™i Ä‘Ã³
+    color: Thay Ä‘á»•i mÃ u cá»§a Ä‘á»™i Ä‘Ã³
+    teleport: Dá»‹ch chuyá»ƒn má»¥c tiÃªu Ä‘Æ°á»£c chá»‰ Ä‘á»‹nh Ä‘áº¿n vá»‹ trÃ­ Ä‘Æ°á»£c chá»‰ Ä‘á»‹nh (hoáº·c vá»‹
+      trÃ­ cá»§a ngÆ°á»i dÃ¹ng lá»‡nh)
+    description: Thay Ä‘á»•i mÃ´ táº£ Ä‘á»™i Ä‘Æ°á»£c chá»‰ Ä‘á»‹nh
+    setwarp: Äáº·t má»™t warp cho Ä‘á»™i Ä‘Ã³
+    purge: Äáº·t láº¡i Ä‘iá»ƒm sá»‘ vÃ  tiá»n cho táº¥t cáº£ cÃ¡c Ä‘á»™i, náº¿u chá»‰ Ä‘á»‹nh má»™t giÃ¡ trá»‹ (VD
+      lÃ  tiá»n) thÃ¬ giÃ¡ trá»‹ Ä‘Ã³ sáº½ Ä‘Æ°á»£c Ä‘áº·t láº¡i
+    title: Thay Ä‘á»•i tiÃªu Ä‘á» cá»§a ngÆ°á»i chÆ¡i thÃ nh tiÃªu Ä‘á» Ä‘Æ°á»£c chá»‰ Ä‘á»‹nh
+    setrank: Äáº·t cáº¥p Ä‘á»™ cá»§a Ä‘á»™i Ä‘Æ°á»£c chá»‰ Ä‘á»‹nh
+    promote: ThÄƒng cáº¥p ngÆ°á»i chÆ¡i trong Ä‘á»™i cá»§a há»
+    score:
+      add: ThÃªm sá»‘ tiá»n Ä‘Æ°á»£c chá»‰ Ä‘á»‹nh vÃ o Ä‘iá»ƒm cá»§a ngÆ°á»i chÆ¡i Ä‘Ã³
+      help: Báº¡n Ä‘ang xem cÃ¡i nÃ y :)
+      set: Äáº·t Ä‘iá»ƒm cá»§a Ä‘á»™i Ä‘Æ°á»£c chá»‰ Ä‘á»‹nh
+      remove: XÃ³a sá»‘ Ä‘iá»ƒm Ä‘Æ°á»£c chá»‰ Ä‘á»‹nh khá»i Ä‘iá»ƒm cá»§a ngÆ°á»i chÆ¡i
+    reload: Táº£i láº¡i config cá»§a AGX Clans
+    setowner: Äáº·t ngÆ°á»i chÆ¡i trá»Ÿ thÃ nh Owner cá»§a team cá»§a há»
+    ally: Äáº·t hai Ä‘á»™i lÃ m Ä‘á»“ng minh cá»§a nhau
+    leave: Báº¯t ngÆ°á»i chÆ¡i pháº£i rá»i Ä‘á»™i
+    neutral: Äáº·t hai Ä‘á»™i khÃ´ng cÃ²n lÃ  Ä‘á»“ng minh
+    chatspy: Theo dÃµi tin nháº¯n cá»§a team
+    version: Kiá»ƒm tra phiÃªn báº£n Plugin
+    home: Dá»‹ch chuyá»ƒn Ä‘áº¿n nhÃ  cá»§a Ä‘á»™i khÃ¡c
+    help: Báº¡n Ä‘ang xem cÃ¡i nÃ y :)
+    demote: Háº¡ cáº¥p má»™t ngÆ°á»i chÆ¡i trong Ä‘á»™i cá»§a há»
+    create: Táº¡o má»™t Ä‘á»™i mÃ  khÃ´ng cÃ³ Owner
+    join: Báº¯t ngÆ°á»i chÆ¡i pháº£i vÃ o Ä‘á»™i
+    tag: Thay Ä‘á»•i tag cá»§a Ä‘á»™i Ä‘Æ°á»£c chá»‰ Ä‘á»‹nh
+    disband: Giáº£i tÃ¡n Ä‘á»™i Ä‘Æ°á»£c chá»‰ Ä‘á»‹nhÂ§c ÄIá»€U NÃ€Y KHÃ”NG THá»‚ KHÃ”I PHá»¤C!!!!!
+    delwarp: XÃ³a warp Ä‘Ã³ khá»i Ä‘á»™i cá»§a báº¡n
+    debug: Kiá»ƒm tra phiÃªn báº£n cá»§a plugin
+    name: Äáº·t tÃªn cho Ä‘á»™i Ä‘Æ°á»£c chá»‰ Ä‘á»‹nh
+    invite: Má»i ngÆ°á»i chÆ¡i Ä‘áº¿n Ä‘á»™i Ä‘Æ°á»£c chá»‰ Ä‘á»‹nh
+    open: Báº­t/Táº¯t tráº¡ng thÃ¡i tham gia cá»§a team
+    warp: Dá»‹ch chuyá»ƒn Ä‘áº¿n warp cá»§a team
+    chest: ''
+    money: ''
+command:
+  
+  create: create
+  leave: leave
+  disband: disband
+  description: description
+  invite: invite
+  join: join
+  name: name
+  open: open
+  info: info
+  kick: kick
+  promote: promote
+  demote: demote
+  home: home
+  sethome: sethome
+  ban: ban
+  unban: unban
+  chat: chat
+  color: color
+  title: title
+  top: top
+  baltop: baltop
+  rank: rank
+  delhome: delhome
+  ally: ally
+  neutral: neutral
+  allychat: allychat
+  list: list
+  warp: warp
+  setwarp: setwarp
+  delwarp: delwarp
+  warps: warps
+  echest: echest
+  rankup: rankup
+  tag: tag
+  pvp: pvp
+  claim: claim
+  remove: remove
+  removeall: removeall
+  chest: chest
+  reload: reload
+  chatspy: chatspy
+  version: version
+  purge: purge
+  setrank: setrank
+  add: add
+  set: set
+  score: score
+  enableclaims: enableclaims
+  disableclaims: disableclaims
+  teleport: teleport
+  money: money
+  deposit: deposit
+  bal: bal
+  withdraw: withdraw
+  debug: debug
+  help: help
+  holo: holo
+helpArg:
+  delhome: ''
+  echest: ''
+  color: <mÃ£ mÃ u>
+  allychat: '[tin nháº¯n]'
+  description: '[mÃ´ táº£]'
+  setwarp: <tÃªn> [máº­t kháº©u]
+  title: '[ngÆ°á»i chÆ¡i] [tiÃªu Ä‘á»]'
+  bal: ''
+  ban: <ngÆ°á»i chÆ¡i>
+  promote: <ngÆ°á»i chÆ¡i>
+  warps: ''
+  top: ''
+  ally: <nhÃ³m>
+  rankup: ''
+  leave: ''
+  sethome: ''
+  create: <tÃªn> [tag]
+  rank: '[nhÃ³m]'
+  join: <nhÃ³m>
+  tag: '[tag]'
+  disband: ''
+  info: '[nhÃ³m/ngÆ°á»i chÆ¡i]'
+  delwarp: <tÃªn> [máº­t kháº©u]
+  chest: ''
+  neutral: <nhÃ³m>
+  pvp: ''
+  baltop: ''
+  list: '[trang]'
+  home: ''
+  help: ''
+  unban: <ngÆ°á»i chÆ¡i>
+  demote: <ngÆ°á»i chÆ¡i>
+  kick: <ngÆ°á»i chÆ¡i>
+  chat: '[tin nháº¯n]'
+  name: <tÃªn>
+  deposit: <sá»‘ tiá»n>
+  invite: <ngÆ°á»i chÆ¡i>
+  open: ''
+  warp: <tÃªn>
+  withdraw: <sá»‘ tiá»n>
+

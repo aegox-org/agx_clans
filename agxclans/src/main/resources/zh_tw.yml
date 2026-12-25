@@ -1,0 +1,481 @@
+﻿# All translations in this file are community made, this means there may be errors / missed translations, if you are able to improve upon any translation it would be greatly appreciated
+
+# Able to help with translations? Either improving a already existing language, or adding a whole new one. Join the discord server: https://discord.gg/JF9DNs3 
+# or message me on spigot: https://www.spigotmc.org/members/booksaw123.120955/
+
+# Any placeholders from placeholder API will work in this file
+
+# Credit for contributions to this file: jahua50, èŠ±åœƒä¸­çš„äººå¶
+
+invalidArg: '&4ç„¡æ•ˆçš„åƒæ•¸ï¼Œå¹«åŠ©'
+inTeam: '&4æ‚¨å¿…é ˆåœ¨å…¬æœƒä¸­æ‰èƒ½åŸ·è¡Œæ­¤æ“ä½œ'
+notInTeam: '&4æ‚¨å¿…é ˆå…ˆé›¢é–‹å…¬æœƒ'
+needOwner: '&4æ‚¨å¿…é ˆæ˜¯å…¬æœƒçš„æ‰€æœ‰è€…æ‰èƒ½åŸ·è¡Œæ­¤æ“ä½œ'
+needAdmin: '&4æ‚¨å¿…é ˆæ˜¯ç®¡ç†å“¡æˆ–å…¬æœƒæ‰€æœ‰è€…æ‰èƒ½åŸ·è¡Œæ­¤æ“ä½œ'
+needPlayer: '&4æ‚¨å¿…é ˆæ˜¯ä¸€åçŽ©å®¶æ‰èƒ½åŸ·è¡Œæ­¤æ“ä½œ'
+noPlayer: '&4æ‰¾ä¸åˆ°æŒ‡å®šçš„çŽ©å®¶'
+notTeam: '&6&4é‚£æ”¯å…¬æœƒä¸å­˜åœ¨, è©¦è©¦ &b/team create <å·¥æœƒåç¨±>'
+needSameTeam: '&6æ‚¨èˆ‡è©²äººä¸åœ¨åŒä¸€å€‹å…¬æœƒä¸­'
+noPerm: '&4æ‚¨ç„¡æ¬ŠåŸ·è¡Œæ­¤æ“ä½œ'
+prefixSyntax: '&7[{0}&7] &r{1}'
+bannedChar: '&4æ‚¨å˜—è©¦ä½¿ç”¨çš„å­—ç¬¦è¢«ç¦æ­¢"'
+noTeam: '&4é‚£æ”¯å…¬æœƒä¸å­˜åœ¨'
+cooldown:
+  wait: '&4ä½ éœ€è¦ç­‰å¾…é¡å¤– {0} ç§’ä»¥å†æ¬¡åŸ·è¡Œ!'
+cost:
+  tooPoor: '&4äº¤æ˜“é‡‘å¹£ä¸è¶³'
+  run: '&4&l-{0}'
+placeholder:
+  noTeam: ''
+  noDescription: ''
+  money: '{0}'
+  owner: æœƒé•·
+  admin: ç®¡ç†è€…
+  default: æˆå“¡
+  name: '{0} '
+  tag: '{0}'
+  displayname: '{0}'
+prefix:
+  owner: ' **'
+  admin: ' *'
+  default: ' '
+create:
+  exists: '&6é‚£æ”¯å…¬æœƒå·²ç¶“å­˜åœ¨'
+  success: '&6æ‚¨çš„å…¬æœƒå·²å‰µå»º'
+  banned: '&4è©²å…¬æœƒåè¢«ç¦æ­¢'
+  maxLength: '&4é‚£å€‹å…¬æœƒåå¤ªé•·äº†'
+leave:
+  success: '&6ä½ é›¢é–‹äº†å…¬æœƒ'
+  lastOwner: '&6æ‚¨æ˜¯å…¬æœƒä¸­å”¯ä¸€çš„æ‰€æœ‰è€…ç´šåˆ¥ï¼Œææ‹”ä»–äºº æˆ–ä½¿ç”¨ &b/team disband &6ä¾†è§£æ•£å…¬æœƒ'
+announce:
+  join: '&3{0} &7åŠ å…¥äº† {1} åœ˜éšŠ'
+  leave: '&3{0} &7é›¢é–‹äº† {1} åœ˜éšŠ'
+  disband: '&7{0} åœ˜éšŠå·²è§£æ•£'
+rank:
+  noTeam: '&4æ‰¾ä¸åˆ°æ­¤å…¬æœƒ'
+  info: '&6å…¬æœƒå®šä½:'
+  infos: '&6å…¬æœƒç­‰ç´š: &b{0} &7({1} åˆ†ä»¥å‡ç´š)'
+  infom: '&6å…¬æœƒç­‰ç´š: &b{0} &7(${1} ä»¥å‡ç´š)'
+  syntax: '&b{0}: &6{1} &7({2})'
+delhome:
+  success: '&6æ‚¨çš„å…¬æœƒå‚³é»žå·²è¢«åˆªé™¤'
+  noHome: '&4æ‚¨çš„å…¬æœƒé‚„æ²’æœ‰å»ºç«‹å‚³é»ž'
+disband:
+  success: '&6ä½ è§£æ•£äº†å…¬æœƒ'
+  confirm: '&6å†æ¬¡ä½¿ç”¨ &b/team disband &6ä¾†ç¢ºèª'
+description:
+  success: '&6æ‚¨å·²æ›´æ”¹å…¬æœƒèªªæ˜Ž'
+  view: '&6å…¬æœƒæè¿°: {0}'
+  noDesc: '&6æœªè¨­ç½®å…¬æœƒæè¿°'
+  noPerm: '&4æ‚¨ç„¡æ¬Šç·¨è¼¯å…¬æœƒèªªæ˜Ž'
+name:
+  success: '&6æ‚¨å·²æ›´æ”¹å…¬æœƒåç¨±'
+  view: '&6å…¬æœƒåç¨±: {0}'
+  exists: '&4é‚£æ”¯å…¬æœƒå·²ç¶“å­˜åœ¨'
+  noPerm: '&4æ‚¨ç„¡æ¬Šæ›´æ”¹å…¬æœƒåç¨±'
+invite:
+  success: '&6è©²çŽ©å®¶å·²è¢«é‚€è«‹'
+  invite: '&6æ‚¨å·²å—é‚€åŠ å…¥å…¬æœƒ {0} ä½¿ç”¨ &b/team join <å…¬æœƒåç¨±> &6 ä¾†åŠ å…¥è©²å…¬æœƒ'
+  inTeam: '&6é‚£å€‹çŽ©å®¶å·²ç¶“åœ¨å…¬æœƒè£¡äº†'
+  banned: '&6è©²çŽ©å®¶å·²è¢«ä½ çš„å…¬æœƒç¦æ­¢'
+  full: '&6ä»¥é”åˆ°äººæ•¸ä¸Šé™, è«‹å‡ç´šå…¬æœƒ'
+  expired: '&4æ­¤é‚€è«‹ &b{0} å·²ç¶“éŽæœŸ'
+join:
+  success: '&6æ‚¨å·²åŠ å…¥è©²å…¬æœƒ'
+  notify: '&6æ­¡è¿Ž &b{0} &6åŠ å…¥æœ¬å…¬æœƒ!'
+  notInvited: '&6&4æ‚¨å°šæœªå—é‚€åŠ å…¥è©²å…¬æœƒ'
+  banned: '&6&4æ‚¨è¢«ç¦æ­¢åŠ å…¥è©²å…¬æœƒ'
+  full: '&4è©²å…¬æœƒå·²é”äººæ•¸ä¸Šé™'
+open:
+  successopen: '&6æ‚¨çš„å…¬æœƒç¾åœ¨å‘æ‰€æœ‰äººé–‹æ”¾'
+  successclose: '&6æ‚¨çš„å…¬æœƒç¾åœ¨å·²è¨­ç‚ºé‚€è«‹åˆ¶'
+title:
+  change: '&6æ‚¨çš„é ­éŠœå·²æ›´æ”¹ç‚º &b{0}'
+  success: '&6è©²é ­éŠœå·²æ›´æ”¹'
+  tooLong: '&4é‚£å€‹é ­éŠœå¤ªé•·äº†'
+  noFormat: '&4ä½ ç„¡æ¬Šæ›´æ”¹é ­éŠœæ ¼å¼'
+  noColor: '&4ä½ ç„¡æ¬Šæ›´æ”¹é ­éŠœé¡è‰²'
+  reset: '&6ä½ çš„é ­éŠœå·²é‡ç½®'
+info:
+  needTeam: '&6æ‰¾ä¸åˆ°ä»¥è©²åå­—å‘½åçš„å…¬æœƒæˆ–çŽ©å®¶'
+  name: '&6åç¨±: &b{0}'
+  description: '&6ç°¡ä»‹: &b{0}'
+  open: '&6å…¬é–‹åˆ¶: &b{0}'
+  level: '&6ç­‰ç´š: &b{0}'
+  owner: '&6æœƒé•·: &b{0}'
+  admin: '&6ç®¡ç†è€…: &b{0}'
+  default: '&6æˆå“¡: &b{0}'
+  tag: '&6æ¨™ç±¤: &b{0}'
+  fail: '&6æ‰¾ä¸åˆ°ä»¥è©²åå­—å‘½åçš„å…¬æœƒæˆ–çŽ©å®¶'
+  score: '&6å…¬æœƒåˆ†æ•¸: &b{0}'
+  money: '&6å…¬æœƒé‡‘å¹£: &b{0}'
+  ally: '&6è¯ç›Ÿ: &b{0}'
+kick:
+  success: '&6é‚£åæˆå“¡è¢«è¸¢äº†'
+  notify: '&6ä½ å·²è¢«è¸¢å‡ºä»¥ä¸‹å…¬æœƒ {0}'
+  noPerm: '&6æ‚¨ç„¡æ¬Šè¸¢é™¤è©²çŽ©å®¶'
+ban:
+  success: '&6è©²çŽ©å®¶å·²è¢«å°ç¦'
+  notify: '&6ä½ å·²è¢«ä»¥ä¸‹å…¬æœƒå°ç¦ {0}'
+  noPerm: '&6æ‚¨ç„¡æ¬Šå°ç¦è©²çŽ©å®¶'
+  already: '&6è©²çŽ©å®¶å·²è¢«å°ç¦'
+unban:
+  success: '&6è©²çŽ©å®¶å·²è¢«è§£é™¤å°ç¦'
+  notify: '&6ä½ å·²è¢«ä»¥ä¸‹å…¬æœƒè§£é™¤å°ç¦ {0}'
+  noPerm: '&6æ‚¨ç„¡æ¬Šè§£é™¤å°ç¦è©²çŽ©å®¶'
+  not: '&6è©²çŽ©å®¶æ²’æœ‰è¢«å°ç¦'
+promote:
+  success: '&6è©²çŽ©å®¶å·²æ™‰å‡'
+  noPerm: '&6æ‚¨ç„¡æ¬Šææ‹”è©²çŽ©å®¶'
+  max: '&6è©²çŽ©å®¶å·²æ˜¯æœ€é«˜ç®¡ç†è€…!'
+  notify: '&6ä½ å·²è¢«ææ‹”!'
+demote:
+  success: '&6è©²çŽ©å®¶å·²é™ç´š'
+  noPerm: '&6æ‚¨ç„¡æ¬Šé™ç´šè©²çŽ©å®¶'
+  min: '&6è©²çŽ©å®¶å·²æ˜¯æœ€ä½Žæ¬Šé™'
+  notify: '&6ä½ å·²è¢«é™ç´š'
+  lastOwner: '&6ä½ ç„¡æ³•é™ç´šæœ€å¾Œçš„å…¬æœƒæ“æœ‰è€…, ä½ å¿…é ˆå…ˆææ‹”ä»–äºº'
+home:
+  success: '&6å‚³é€æˆåŠŸ'
+  noHome: '&6ä½ çš„å…¬æœƒæ²’æœ‰è¨­ç½®å‚³é»ž'
+  world: '&4æ‰¾ä¸åˆ°ä½ çš„å…¬æœƒå‚³é»ž'
+sethome:
+  success: '&6å·²è¨­ç½®å…¬æœƒå‚³é»ž'
+  noPerm: '&6ä½ ç„¡æ¬Šè¨­ç½®å…¬æœƒå‚³é»ž'
+chat:
+  enabled: '&6ä½ çš„è¨Šæ¯å°‡ç™¼é€è‡³å…¬æœƒé »é“'
+  disabled: '&6ä½ çš„è¨Šæ¯å°‡ç™¼é€è‡³å…¬å…±é »é“'
+  syntax: '&6&b[å…¬æœƒ]&f{0}: {1}'
+color:
+  success: '&6æ‚¨çš„å…¬æœƒé¡è‰²å·²æ›´æ”¹'
+  fail: '&6é‚£ä¸æ˜¯å¯ä½¿ç”¨çš„èŠå¤©å®¤é¡è‰²'
+  banned: '&4æ‚¨åªèƒ½ä½¿ç”¨é¡è‰²ï¼Œä¸èƒ½ä½¿ç”¨æ ¼å¼ä»£ç¢¼'
+deposit:
+  tooLittle: '&4æ‚¨ä¸èƒ½å­˜å…¥è² æ•¸é‡‘é¡'
+  fail: '&4å­˜æ¬¾å¤±æ•—'
+  success: '&6å­˜æ¬¾æˆåŠŸ'
+withdraw:
+  tooLittle: '&4æ‚¨ä¸èƒ½æå–è² æ•¸é‡‘é¡'
+  fail: '&4æå–å¤±æ•—'
+  success: '&6æå–æˆåŠŸ'
+  notEnough: '&6æ‚¨çš„å…¬æœƒæ²’æœ‰è¶³å¤ çš„è³‡é‡‘'
+ally:
+  already: '&4ä½ å·²ç¶“æ˜¯ç›Ÿå‹'
+  success: '&6æ‚¨çš„å…¬æœƒç¾åœ¨æ˜¯ç›Ÿå‹'
+  ally: '&6æ‚¨çš„å…¬æœƒç¾åœ¨èˆ‡ä»¥ä¸‹å…¬æœƒçµç‚ºç›Ÿå‹ &b{0}'
+  requested: '&6ç›Ÿå‹è«‹æ±‚å·²ç™¼é€çµ¦è©²å…¬æœƒ'
+  request: '&b{0} &6å·²ç™¼é€ç›Ÿå‹è«‹æ±‚, ä½¿ç”¨ &b/team ally <team> &6ä¾†æŽ¥å—é‚€è«‹'
+  self: '&4æ‚¨ä¸èƒ½çµç›Ÿè‡ªå·±çš„å…¬æœƒ'
+  from: '&6ä¾†è‡ªå…¶ä»–å…¬æœƒçš„ç›Ÿå‹è«‹æ±‚: {0}'
+  noRequests: '&4æ‚¨æ²’æœ‰ä»»ä½•ç›Ÿå‹è«‹æ±‚'
+  onJoin: '&6æ‚¨æœ‰æ–°çš„ç›Ÿå‹è«‹æ±‚, ä½¿ç”¨ &b/team ally &6ä¾†æŸ¥çœ‹'
+  limit: '&4å·²é”åˆ°ç›Ÿå‹æ•¸é‡é™åˆ¶'
+allychat:
+  disabled: '&6æ‚¨çš„æ¶ˆæ¯å°‡ä¸å†ç™¼é€çµ¦ç›Ÿå‹'
+  enabled: '&6æ‚¨çš„æ¶ˆæ¯å°‡ç™¼é€çµ¦ç›Ÿå‹'
+  syntax: '&d[{0}]&f{1}: {2}'
+neutral:
+  self: '&6é‚£æ˜¯ä½ è‡ªå·±çš„å…¬æœƒ'
+  requestremove: '&6è©²ç›Ÿå‹è«‹æ±‚å·²è¢«åˆªé™¤'
+  reject: '&4ä½ ç™¼é€çµ¦ &b{0} &4çš„ç›Ÿå‹è«‹æ±‚å·²è¢«æ‹’çµ•'
+  notAlly: '&4æ‚¨æ²’æœ‰èˆ‡é‚£å€‹å…¬æœƒçµç›Ÿ'
+  success: '&4æ‚¨ä¸å†èˆ‡é‚£å€‹å…¬æœƒçµç›Ÿ'
+  remove: '&4æ‚¨ä¸å†èˆ‡ä»¥ä¸‹å…¬æœƒçµç›Ÿ &b{0}'
+list:
+  noPage: '&6æ‰¾ä¸åˆ°è©²é é¢'
+  header: '&7--- &bå…¬æœƒæ¸…å–® {0} &7---'
+  body: '&6{0}: &b{1}'
+  footer: '&7--- &6ä½¿ç”¨ &b/team list [page] &6ä¾†æŸ¥çœ‹æ›´å¤š &7---'
+setowner:
+  use: '&6æ‚¨ä¸èƒ½æ™‰å‡è©²çŽ©å®¶, ä½¿ç”¨ &b/team setowner <player> &6ä¾†ææ‹”è©²çŽ©å®¶è‡³æœƒé•·'
+  success: '&6è©²çŽ©å®¶ç¾åœ¨æ˜¯æœƒé•·'
+  notify: '&6ä½ ç¾åœ¨æ˜¯å…¬æœƒæœƒå ´'
+  max: '&4è©²çŽ©å®¶å·²æ˜¯æœƒé•·'
+setwarp:
+  exist: '&4è©²å‚³é»žå·²å­˜åœ¨'
+  max: '&4å·²é”å‚³é»žæ•¸é‡ä¸Šé™,è«‹å‡ç´šå…¬æœƒ'
+  success: '&6è©²å‚³é»žå·²å»ºç«‹'
+  char: '&4è©²å‚³é»žå­˜åœ¨ä¸å…è¨±çš„å–®å­—'
+warp:
+  nowarp: '&4è©²å‚³é»žä¸å­˜åœ¨'
+  invalidPassword: '&4å‚³é»žå¯†ç¢¼è¼¸å…¥éŒ¯èª¤'
+  success: '&6å·²æˆåŠŸå‚³é€'
+  world: '&4æ‰¾ä¸åˆ°è©²å‚³é»žçš„ä½ç½®'
+warps:
+  syntax: '&6å…¬æœƒå‚³é»ž: &b{0}'
+  none: '&4ä½ çš„å…¬æœƒæœªè¨­ä»»ä½•å‚³é»ž'
+delwarp:
+  success: '&4è©²å‚³é»žå·²è¢«åˆªé™¤'
+teleport:
+  fail: '&4å‚³é€å¤±æ•—'
+  wait: '&6éœ€ç­‰å¾… &b{0} &6ç§’'
+chest:
+  claim:
+    noChest: '&4ä½ æ²’æœ‰ç«™åœ¨ç®±å­ä¸Š'
+    limit: '&4å·²é”å…¬æœƒç®±å­æ•¸é‡ä¸Šé™'
+    claimed: '&4è©²ç®±å­å·²æ˜¯å…¬æœƒç®±å­'
+    success: '&6ä½ å·²è¨­ç½®è©²ç®±å­ç‚ºå…¬æœƒç®±å­'
+  remove:
+    noChest: '&4ä½ æ²’æœ‰ç«™åœ¨ç®±å­ä¸Š'
+    notClaimed: '&4ä½ çš„å…¬æœƒæ²’æœ‰è¨­ç½®è©²ç®±å­ç‚ºå…¬æœƒç®±å­'
+    success: '&4å·²åˆªé™¤è©²å…¬æœƒç®±å­'
+  all:
+    success: '&6å·²åˆªé™¤æ‰€æœ‰å…¬æœƒç®±å­'
+  claimed: '&4è©²ç®±å­ç‚ºä»¥ä¸‹å…¬æœƒæ‰€æœ‰ &a{0}'
+echest:
+  echest: çµ‚ç•Œç®±å­
+pvp:
+  enabled: '&6å…¬æœƒPvp å·²é–‹å•Ÿ'
+  disabled: '&6å…¬æœƒPvp å·²é—œé–‰'
+rankup:
+  max: '&4ä½ çš„å…¬æœƒå·²é”ç­‰ç´šä¸Šé™'
+  score: '&4ä½ éœ€è¦ {0} åˆ†å…¬æœƒåˆ†æ•¸ä»¥å‡ç´š'
+  money: '&4ä½ éœ€è¦ {0} äº¤æ˜“é‡‘å¹£ä»¥å‡ç´š, éœ€å­˜å…¥å…¬æœƒå­˜æ¬¾'
+  success: '&6ä½ çš„å…¬æœƒå·²å‡ç´š'
+tag:
+  banned: '&4è©²æ¨™ç±¤å·²è¢«ç¦æ­¢'
+  success: '&6ä½ çš„æ¨™ç±¤å·²æ›´æ”¹'
+  maxLength: '&4è©²æ¨™ç±¤å·²é”å­—æ•¸ä¸Šé™'
+  noPerm: '&4ä½ ç„¡æ¬Šæ›´æ”¹å…¬æœƒæ¨™ç±¤'
+admin:
+  tag:
+    success: '&6è©²å…¬æœƒæ¨™ç±¤å·²æ›´æ”¹'
+  setrank:
+    success: '&6That teams rank has been set'
+    'no': '&4That rank either does not exist or is not setup correctly'
+  config:
+    reload: '&6AGX Clans has been reloaded (If you are having problems when using
+      this command, restart the server)'
+  holo:
+    create:
+      success: '&6Hologram created'
+    remove:
+      noHolo: '&4No holograms found'
+      success: '&6Hologram deleted'
+  title:
+    success: '&6that players title has been changed'
+    reset: '&6That players title has been reset'
+  version: '&6Current plugin version: {0}'
+  noTeam: '&4That is not a team'
+  home:
+    success: '&6You have been teleported to that teams home'
+    noHome: '&4That team does not have a home set'
+  name:
+    success: '&6The team name has been changed'
+  description:
+    success: '&6That teams name has been changed'
+  open:
+    successopen: '&6That team is now open for everyone'
+    successclose: '&6That team is now invite only'
+  invite:
+    success: '&6That player has been invited to that team'
+  create:
+    success: '&6That team has been created'
+  join:
+    banned: '&4That player is banned from that team'
+    success: '&6That player has joined the team'
+    notify: '&6You have joined the team &b{0}'
+    full: '&4That team is full'
+  notInTeam: '&6That player cannot be in a team before doing that'
+  inTeam: '&4That player is not in a team'
+  leave:
+    success: '&6That player has left that team'
+    notify: '&6You have left that team'
+  demote:
+    notify: '&6You have been demoted'
+    success: '&6That player has been demoted'
+    min: '&4That player cannot be demoted any more'
+  promote:
+    max: '&6That player is already the maximum rank'
+    notify: '&6You have been promoted'
+    success: '&6That player has been promoted'
+    owner: '&6It is configured that teams can only have a single owner, do &b/teama
+      setowner <player> &6to set the player as the owner'
+  setowner:
+    already: '&4That player is already an owner'
+    nonotify: '&6You are no longer owner of the team'
+    success: '&6That player is the new team owner'
+    notify: '&6You are now the owner of your team'
+  warps:
+    none: '&4That team has not set any warps'
+  setwarp:
+    success: '&6That warp has been set'
+    max: '&6That team has already set the maximum number of warps'
+  purge:
+    confirm: '&6Run that command in the next 10 seconds to confirm, &4THIS CANNOT
+      BE UNDONE AND WILL RESET SCORES FOR ALL TEAMS'
+    success: '&6The teams have been purged'
+  score:
+    tooSmall: '&4The score must be greater than 0'
+    success: '&6That teams score has been changed'
+  update: '&4There is a new version of agx clans released update here: https://www.spigotmc.org/resources/better-teams.17129/'
+  disband:
+    success: '&6That team has been disbanded successfully'
+  color:
+    success: '&6That teams color has been changed'
+  chest:
+    claim:
+      success: '&6You have claimed that chest on behalf of the team'
+    remove:
+      success: '&6You have successfully removed the claim from that chest'
+      notClaimed: '&4No team has claimed that chest'
+    all:
+      success: '&6All claims removed from that team'
+    disable:
+      already: '&4Chest claims are already disabled'
+      success: '&6Chest claiming has been disabled'
+    disabled:
+      bc: '&6&lAll claimed chests are able to be opened'
+    enable:
+      already: '&4Chest claims are already enabled'
+      success: '&6Chest claiming has been enabled'
+    enabled:
+      bc: '&6&lAll claimed chests are locked'
+  teleport.noWorld: '&4æŒ‡å®šçš„ä¸–ç•Œæœªæ‰¾åˆ°'
+  teleport.all.success: '&6å·²å‚³é€æ‰€æœ‰éšŠä¼çš„æ‰€æœ‰åœ¨ç·šæˆå“¡'
+  teleport.all.home.success: '&6å·²å‚³é€æ‰€æœ‰éšŠä¼çš„æ‰€æœ‰åœ¨ç·šæˆå“¡æ“æœ‰å®¶çš„'
+nametag:
+  syntax: '&6&l{0}&r '
+holo:
+  leaderboard: '&6å…¬æœƒæŽ’è¡Œæ¦œ'
+  syntax: '&6{0}: &b{1}'
+  msyntax: '&6{0}: &b${1}'
+top:
+  leaderboard: '&6å…¬æœƒæŽ’è¡Œæ¦œ'
+  syntax: '&b{0}: &6{1} &7({2})'
+  divide: '&f...'
+baltop:
+  leaderboard: '&6å…¬æœƒè²¡å¯Œæ¦œ'
+  syntax: '&b{0}: &6{1} &7({2})'
+  divide: '&f...'
+spy:
+  stop: '&6You are no longer spying on team messages'
+  start: '&6You are now spying on team messages'
+  team: '&7[&b{0}&7]&f{1}&f: {2}'
+  ally: '&7[&d{0}&7]&f{1}&f: {2}'
+help:
+  description: æŸ¥çœ‹ä½ çš„å…¬æœƒç°¡ä»‹
+  ban: ç¦æ­¢è¸¢å‡ºå…¬æœƒçš„åœ˜å“¡ï¼ˆåœ˜å“¡åªèƒ½ç¦æ­¢ç”¨æˆ¶ï¼‰
+  home: å‚³é€åˆ°å…¬æœƒçš„ä½ç½®
+  help: æä¾›å€‹æ€§åŒ–çš„å¹«åŠ©é é¢ï¼Œè©²é é¢åƒ…çµ¦æœ‰è¨ªå•æ¬Šç”¨æˆ¶ä½¿ç”¨çš„æŒ‡ä»¤
+  promote: å°‡çŽ©å®¶æå‡åˆ°ä¸‹ä¸€å€‹ç­‰ç´š (æœ‰3å€‹éšŽç´š æ“æœ‰è€…/ç®¡ç†å“¡/æˆå“¡)
+  demote: å°‡ä¸€åçŽ©å®¶é™ç´š
+  unban: å…è¨±æŒ‡å®šçš„çŽ©å®¶é‡æ–°åŠ å…¥è©²å…¬æœƒ
+  kick: è¸¢å‡ºå…¬æœƒä¸­çš„æŒ‡å®šåœ˜å“¡ï¼ˆåœ˜å“¡åªèƒ½è¸¢å‡ºæ¯”è‡ªå·±ä½Žçš„æˆå“¡ç­‰ç´šï¼‰
+  leave: é›¢é–‹ç•¶å‰å…¬æœƒ
+  chat: å¦‚æžœå«è¨Šæ¯ï¼Œå°‡å‘å…¬æœƒèŠå¤©å®¤ç™¼é€ä¸€æ¢æ¶ˆæ¯ï¼Œå¦‚æžœä¸åŒ…æ‹¬è¨Šæ¯ï¼Œå‰‡çŽ©å®¶è¨Šæ¯å°‡è¢«ç§»è‡³å…¬æœƒèŠå¤©å®¤ï¼ˆæ‰€æœ‰å…¶ä»–è¨Šæ¯éƒ½å°‡ç§»è‡³å…¬æœƒèŠå¤©å®¤ï¼‰
+  name: æ›´æ”¹å…¬æœƒåç¨±
+  sethome: è¨­ç½®å…¬æœƒhomeé»žçš„ä½ç½®ï¼ˆé€šéŽ/ team homeå‚³é€ï¼‰
+  create: å‰µå»ºä¸€å€‹ä½ æ‰€å‘½åçš„æ–°å…¬æœƒ
+  invite: é‚€è«‹æŒ‡å®šçš„çŽ©å®¶åŠ å…¥å…¬æœƒ
+  disband: å¼·åˆ¶å…¬æœƒä¸­çš„æ‰€æœ‰æˆå“¡é›¢é–‹ä¸¦è§£æ•£ï¼ˆç„¡æ³•æ’¤æ¶ˆï¼‰
+  open: é‚€è«‹åˆ¶åŠé–‹æ”¾åˆ¶çš„åˆ‡æ›
+  info: æä¾›æœ‰é—œâ€œå…¬æœƒæˆ–æŒ‡å®šæˆå“¡â€æ‰€åœ¨çš„å…¬æœƒçš„è³‡è¨Š
+  color: æ”¹å…¬æœƒåçš„é¡è‰²
+  deposit: å°‡è³‡é‡‘å­˜å…¥å…¬æœƒçš„ç¶“è²»
+  bal: æŸ¥çœ‹å…¬æœƒçš„ç¶“è²»
+  withdraw: å¾žå…¬æœƒç¾æœ‰çš„ç¶“è²»ä¸­ææ¬¾ (åœ˜å“¡åªèƒ½æå‡ºä½ æ›¾ç¶“å­˜éŽçš„éŒ¢ ä½†æœƒé•·èƒ½å‹•ç”¨å…¬æœƒæ‰€æœ‰çš„éŒ¢)
+  title: åœ¨å…¬æœƒä¸­æ›´æ”¹è©²åœ˜å“¡çš„é ­éŠœ
+  top: æŸ¥çœ‹é ‚å°–å…¬æœƒ
+  rank: æŸ¥çœ‹å…¬æœƒæŽ’å
+  join: åŠ å…¥æŒ‡å®šçš„å…¬æœƒ
+  delhome: åˆªé™¤å…¬æœƒhomeé»ž
+  ally: è«‹æ±‚/æŽ¥å—èˆ‡å¦ä¸€å€‹å…¬æœƒçš„è¯ç›Ÿ
+  neutral: åˆªé™¤èˆ‡å¦ä¸€å€‹å…¬æœƒçš„è¯ç›Ÿ
+  allychat: ç™¼é€ä¸€æ¢æ¶ˆæ¯ï¼Œåªæœ‰å…¬æœƒç›Ÿå‹å¯ä»¥çœ‹åˆ°
+  echest: æ‰“é–‹æ‚¨å…¬æœƒçš„ä¸­ç•Œç®±
+  setwarp: ç‚ºæ‚¨çš„å…¬æœƒè¨­å®šä¸€å€‹æ–°çš„å‚³é»ž
+  warps: å‚³é€åˆ°æ‚¨çš„å…¬æœƒè¨­ç½®çš„å‚³é»ž
+  rankup: æ™‰å‡åˆ°ä¸‹ä¸€å€‹ç­‰ç´š
+  tag: æ›´æ”¹å…¬æœƒæ¨™ç±¤ (æœƒé¡¯ç¤ºåœ¨é ­ä¸Š)
+  delwarp: å¾žæ‚¨çš„å…¬æœƒä¸­åˆªé™¤ä¸€å€‹å‚³é»žï¼Œæœƒé•·ä¸éœ€è¦å¯†ç¢¼
+  chest: ''
+  pvp: åˆ‡æ›å…¬æœƒæˆå“¡ä¹‹é–“pvpå•Ÿç”¨
+  baltop: æŸ¥çœ‹æœ€å¯Œæœ‰çš„å…¬æœƒ
+  list: å…¬æœƒæ¸…å–®
+  warp: å‚³é€åˆ°æ‚¨çš„å…¬æœƒè¨­ç½®çš„å‚³é»ž
+  purge: é‡ç½®æ‰€æœ‰å…¬æœƒåˆ†æ•¸
+  setrank: Set the level of the team specified
+  score: ''
+  reload: Reload the AGX Clans configs
+  chatspy: Spy on messages sent to team chats
+  version: Check the plugin version
+  holo: ''
+  remove: Remove the leaderboard hologram closest to you
+  add: Add the specified amount to that players score
+  set: Set the specified teams score
+  removeall: ç§»é™¤æ‰€æœ‰å…¬æœƒç®±å­
+  claim: èªé ˜æ‚¨è…³ä¸‹çš„ç®±å­
+command:
+  create: create
+  leave: leave
+  disband: disband
+  description: description
+  invite: invite
+  join: join
+  name: name
+  open: open
+  info: info
+  kick: kick
+  promote: promote
+  demote: demote
+  home: home
+  sethome: sethome
+  ban: ban
+  unban: unban
+  chat: chat
+  color: color
+  title: title
+  top: top
+  baltop: baltop
+  rank: rank
+  delhome: delhome
+  ally: ally
+  neutral: neutral
+  allychat: allychat
+  list: list
+  warp: warp
+  setwarp: setwarp
+  delwarp: delwarp
+  warps: warps
+  echest: echest
+  rankup: rankup
+  tag: tag
+  pvp: pvp
+  claim: claim
+  remove: remove
+  removeall: removeall
+  chest: chest
+  reload: reload
+  chatspy: chatspy
+  version: version
+  purge: purge
+  setrank: setrank
+  add: add
+  set: set
+  score: score
+  enableclaims: enableclaims
+  disableclaims: disableclaims
+  holo: holo
+  deposit: deposit
+  bal: bal
+  withdraw: withdraw
+uclaim:
+  member: '&4You cannot leave your teams claim'
+  kick: '&4You cannot kick members of your own team from your claim'
+  ban: '&4You cannot ban members of your own team from your claim'
+  dissolve: '&4Your team has been disbanded so your claim has been dissolved'
+  team: '&4You must be in a team to create a claim'
+loading: '&6è®€å–ä¸­'
+rank.infomm: '&6å…¬æœƒ: &b{0} &7(ä½ å·²ç¶“æ˜¯æœ€é«˜ç­‰ç´šäº†)'
+title.remove: '&6ä½ çš„é ­éŠœå·²è¢«ç§»é™¤'
+title.noPerm: '&4ä½ æ²’æœ‰æ›´æ”¹å…¬æœƒé ­éŠœçš„æ¬Šé™'
+promote.maxAdmins: '&4ä½ å…¬æœƒçš„ç®¡ç†å“¡å·²ç¶“å¤ å¤šäº†,è«‹å…ˆç§»é™¤æŽ‰ä¸€äº›ç®¡ç†å“¡'
+promote.maxOwners: '&4ä½ å…¬æœƒçš„æœƒé•·å·²ç¶“å¤ å¤šäº†,è«‹å…ˆç§»é™¤æŽ‰ä¸€äº›æœƒé•·'
+demote.maxAdmins: '&4ä½ å…¬æœƒçš„ç®¡ç†å“¡å·²ç¶“å¤ å¤šäº†,è«‹å…ˆç§»é™¤æŽ‰ä¸€äº›ç®¡ç†å“¡'
+deposit.max: '&4æ•¸é¡å·²è¶…éŽä½ å…¬æœƒå…è¨±çš„ä¸Šé™'
+ally.alreadyrequest: '&4ä½ å·²å‘è©²å…¬æœƒæäº¤ç›Ÿå‹ç”³è«‹'
+admin.cancel: '&4æŒ‡ä»¤å·²è¢«å…¶ä»–æ’ä»¶å–æ¶ˆ'
+admin.demote.maxAdmins: '&4è©²å…¬æœƒçš„ç®¡ç†å“¡å·²ç¶“å¤ å¤šäº†,è«‹å…ˆç§»é™¤æŽ‰ä¸€äº›ç®¡ç†å“¡'
+admin.promote.maxAdmins: '&4è©²å…¬æœƒçš„ç®¡ç†å“¡å·²ç¶“å¤ å¤šäº†,è«‹å…ˆç§»é™¤æŽ‰ä¸€äº›ç®¡ç†å“¡'
+admin.promote.maxOwners: '&4è©²å…¬æœƒçš„æœƒé•·å·²ç¶“å¤ å¤šäº†,è«‹å…ˆç§»é™¤æŽ‰ä¸€äº›æœƒé•·'

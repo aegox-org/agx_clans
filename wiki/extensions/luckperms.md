@@ -1,16 +1,16 @@
----
+﻿---
 title: "LuckPerms Extension"
 description: "Grant permissions dynamically based on team rank, level, and status using LuckPerms contexts."
 author: "LpMind"
 image: "https://luckperms.net/logo.png"
-downloadUrl: "https://github.com/booksaw/BetterTeams/releases"
-sourceUrl: "https://github.com/booksaw/BetterTeams/tree/master/extensions/luckperms-extension"
+downloadUrl: "https://github.com/booksaw/AGX Clans/releases"
+sourceUrl: "https://github.com/booksaw/AGX Clans/tree/master/extensions/luckperms-extension"
 tags: ["Official", "Permissions", "Contexts"]
 ---
 
 # LuckPerms Extension
 
-This extension integrates **BetterTeams** with **[LuckPerms](https://luckperms.net/)** to provide dynamic **contexts**. This allows you to grant permissions to players based on their live team data, such as their rank, team level, or PVP status.
+This extension integrates **AGX Clans** with **[LuckPerms](https://luckperms.net/)** to provide dynamic **contexts**. This allows you to grant permissions to players based on their live team data, such as their rank, team level, or PVP status.
 
 ## Features
 - **Dynamic Contexts**: Filter permissions based on team properties.
@@ -32,9 +32,9 @@ When installed, this extension provides the following contexts (all keys start w
 | `bt_rank`            | The player's rank within their team.             | `owner`, `admin`, `default` |
 | `bt_teamchat`        | Current chat mode the player is using.           | `Team Chat`                 |
 | `bt_level`           | The current level of the player's team.          | `1`, `2`, `3`, ...          |
-| `bt_positionscore`   | The team's rank on the score leaderboard.        | `1`, `2`, `3`, …            |
-| `bt_positionbal`     | The team's rank on the balance leaderboard.      | `1`, `2`, `3`, …            |
-| `bt_positionmembers` | The team's rank on the member-count leaderboard. | `1`, `2`, `3`, …            |
+| `bt_positionscore`   | The team's rank on the score leaderboard.        | `1`, `2`, `3`, â€¦            |
+| `bt_positionbal`     | The team's rank on the balance leaderboard.      | `1`, `2`, `3`, â€¦            |
+| `bt_positionmembers` | The team's rank on the member-count leaderboard. | `1`, `2`, `3`, â€¦            |
 
 ---
 

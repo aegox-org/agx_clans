@@ -1,4 +1,4 @@
-name: Maven Build
+﻿name: Maven Build
 
 on:
   push:
@@ -42,7 +42,7 @@ jobs:
       - name: Upload JAR as artifact
         uses: actions/upload-artifact@v4
         with:
-          name: BetterTeams.jar
+          name: AGX-Clans.jar
           path: server/plugins/*.jar
 
       - name: Publish to GitHub Releases (on tag)
@@ -51,3 +51,4 @@ jobs:
         with:
           files: server/plugins/*.jar
           generate_release_notes: true
+

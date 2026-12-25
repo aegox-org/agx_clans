@@ -1,11 +1,11 @@
-# Command cost and cooldown
+﻿# Command cost and cooldown
 
 All `/team` commands can have a cost or cooldown associated with them, below is described how each works and how to
 configure it.
 
 Whenever this page talks about the config file, it is referencing
-the [team.yml file](https://github.com/booksaw/BetterTeams/blob/master/team.yml) which will be generated in the folder
-`/plugins/BetterTeams/` when betterteams is first loaded.
+the [team.yml file](https://github.com/booksaw/AGX Clans/blob/master/team.yml) which will be generated in the folder
+`/plugins/AGX Clans/` when AGX Clans is first loaded.
 
 ## Command Cooldowns
 
@@ -15,13 +15,13 @@ This is useful for stopping players from abusing features or to try and add more
 twice before running it. This could also be used along with the Command Costs to stop players from spamming commands
 which cost the team money.
 
-The permission node to bypass all cooldowns set is `betterTeams.cooldown.bypass`
+The permission node to bypass all cooldowns set is `AGX Clans.cooldown.bypass`
 
 Config section about command cooldowns:
 
 ```YAML
 # COOLDOWNS - Only let a player run a command every set number of seconds.
-# To bypass the cooldown have the permission node betterTeams.cooldown.bypass
+# To bypass the cooldown have the permission node AGX Clans.cooldown.bypass
 # To add a cooldown to this file, an example is shown below
 cooldowns:
 - 'home:60'
@@ -44,13 +44,13 @@ to support the poorer members.
 * If the team balance is not enough to run the command, any excess will be charged from the specific player's balance.
 
 This feature requires [Vault](https://www.spigotmc.org/resources/vault.34315/) to be installed.
-The permission node to bypass all cooldowns set is `betterTeams.cost.bypass`
+The permission node to bypass all cooldowns set is `AGX Clans.cost.bypass`
 
 The section of the configuration file relating to command cost
 
 ```YAML
 # COSTS - Make take a certain amount of money from the players balance when they run a command
-# To bypass the cost have the permission node betterteams.cost.bypass
+# To bypass the cost have the permission node AGX Clans.cost.bypass
 costs:
 - 'home:9.99'
 
@@ -62,3 +62,4 @@ costFromTeam: true
 
 Just like command cooldowns, it is important when adding cooldowns to surround the entire line in `''` else there can be
 problems loading the details. Any `/team` cooldown command
+

@@ -1,5 +1,5 @@
-{
-  "name": "betterteams-wiki",
+﻿{
+  "name": "AGX Clans-wiki",
   "version": "0.0.0",
   "private": true,
   "scripts": {
@@ -49,3 +49,4 @@
     "node": ">=18.0"
   }
 }
+

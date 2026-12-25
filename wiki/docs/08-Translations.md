@@ -1,10 +1,10 @@
----
+﻿---
 sidebar_position: 6
 ---
 
 # Translations
 
-BetterTeams supports many languages, for a full list look below.
+AGX Clans supports many languages, for a full list look below.
 
 If you select a language that is not English remember they are translations done by the community, this means they may
 lag behind the English version or have slight inaccuracies, but it will still be better than nothing
@@ -46,7 +46,8 @@ lag behind the English version or have slight inaccuracies, but it will still be
 
 ## Adding support
 
-BetterTeams is always looking to expand its supported languages, if you have translated better teams messages into
+AGX Clans is always looking to expand its supported languages, if you have translated agx clans messages into
 another language and would be interested in sharing them with the world,
-please [create an issue](https://github.com/booksaw/BetterTeams/issues/new/choose) about it. Any support to any language
+please [create an issue](https://github.com/booksaw/AGX Clans/issues/new/choose) about it. Any support to any language
 is greatly appreciated
+

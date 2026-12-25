@@ -1,4 +1,4 @@
-# UltimateClaims
+﻿# UltimateClaims
 
 [UltimateClaims Plugin page](https://songoda.com/marketplace/product/ultimateclaims-the-ultimate-claiming-plugin.65)
 
@@ -21,4 +21,5 @@ ultimateClaims:
    enabled: false
 ```
 
-Just set enabled to false and restart your server and BetterTeams will not interfere with UltimateClaims
+Just set enabled to false and restart your server and AGX Clans will not interfere with UltimateClaims
+

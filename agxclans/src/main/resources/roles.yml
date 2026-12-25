@@ -1,0 +1,49 @@
+﻿# roles.yml - DefiniciÃ³n de roles de equipo/clan por servidor
+# Cada servidor puede crear sus propios roles con permisos personalizados.
+# Los roles se pierden al salir del equipo y se reinician al unirse a otro.
+
+roles:
+  DEFAULT:
+    display-name: "Miembro"
+    hierarchy: 0
+    color: "DEFAULT"
+    permissions:
+      - AGX Clans.chat
+      - AGX Clans.warp
+      - AGX Clans.info
+
+  ADMIN:
+    display-name: "Administrador"
+    hierarchy: 10
+    color: "GOLD"
+    permissions:
+      - AGX Clans.invite
+      - AGX Clans.kick
+      - AGX Clans.promote
+      - AGX Clans.demote
+      - AGX Clans.chat
+      - AGX Clans.warp
+
+  OWNER:
+    display-name: "DueÃ±o"
+    hierarchy: 100
+    color: "RED"
+    permissions:
+      - "*"
+
+  MODERADOR:
+    display-name: "Moderador"
+    hierarchy: 5
+    color: "BLUE"
+    permissions:
+      - AGX Clans.chat
+      - AGX Clans.warp
+
+  VETERANO:
+    display-name: "Veterano"
+    hierarchy: 3
+    color: "GREEN"
+    permissions:
+      - AGX Clans.chat
+      - AGX Clans.warp
+

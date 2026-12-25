@@ -1,4 +1,4 @@
----
+﻿---
 sidebar_position: 2
 ---
 
@@ -6,7 +6,7 @@ sidebar_position: 2
 
 ## Command Selectors
 
-BetterTeams supports minecraft command selectors, these include `@a` and `@p` (the other selectors are technically
+AGX Clans supports minecraft command selectors, these include `@a` and `@p` (the other selectors are technically
 supported but not very useful), these can be used both in place of a player requirement and a team name (the action will
 be performed on the team that the player is in). This is useful when dealing with a teams score in particular
 
@@ -86,7 +86,7 @@ Admin commands can have the prefix [teamadmin] or [teama] both work exactly the 
 * `/teama chatspy` - Spy on messages sent to team chats
 * `/teama title <player> <title>` - Sets that players title
 * `/teama home <team>` - Teleport to a teams home
-* `/teama version` - View better teams plugin version
+* `/teama version` - View agx clans plugin version
 * `/teama name <team> <name>` - change the name of a team
 * `/teama description <team> <description>` - Change the description of a team
 * `/teama invite <team> <player>` - Send an invite for a team to that player
@@ -124,3 +124,4 @@ Admin commands can have the prefix [teamadmin] or [teama] both work exactly the 
 * `/teama holo remove` - Deletes the closest hologram to you (
   requires [DecentHolograms](https://www.spigotmc.org/resources/96927/)
   or [HolographicDisplays](https://dev.bukkit.org/projects/holographic-displays))
+

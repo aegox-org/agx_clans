@@ -1,0 +1,385 @@
+﻿# All translations in this file are community made, this means there may be errors / missed translations, if you are able to improve upon any translation it would be greatly appreciated
+
+# Able to help with translations? Either improving a already existing language, or adding a whole new one. Join the discord server: https://discord.gg/JF9DNs3 
+# or message me on spigot: https://www.spigotmc.org/members/booksaw123.120955/
+
+# Any placeholders from placeholder API will work in this file
+
+# Credit for contributions to this file: icloser
+
+invalidArg: '&4Argumentos InvÃ¡lidos, ajuda'
+inTeam: '&4VocÃª precisa estar em uma equipe para fazer isso'
+internalError: '&4Algo deu errado ao executar esse comando, por favor, informe aos donos do servidor'
+notInTeam: '&4VocÃª precisa sair da sua equipe antes de fazer isso'
+needOwner: '&4VocÃª precisa ser o dono da equipe para fazer isso'
+needAdmin: '&4VocÃª precisa ser um administrador ou dono da equipe para fazer isso'
+needPlayer: '&4VocÃª precisa ser um jogador para fazer isso'
+noPlayer: '&4Jogador especificado nÃ£o encontrado'
+notTeam: '&6&4Essa equipe nÃ£o existe, tente &b/team create <nome>'
+needSameTeam: '&6VocÃª nÃ£o estÃ¡ na mesma equipe que essa pessoa'
+noPerm: '&4VocÃª nÃ£o tem permissÃ£o para fazer isso'
+prefixSyntax: '&7[{0}&7] &r{1}'
+bannedChar: '&4Um caractere que vocÃª tentou usar Ã© proibido'
+noTeam: '&4Essa equipe nÃ£o existe'
+loading: '&6Carregando'
+cooldown.wait: '&4VocÃª precisa esperar mais {0} segundos antes de executar esse comando novamente!'
+cost.tooPoor: '&4VocÃª estÃ¡ sem dinheiro para executar esse comando'
+cost.run: '&4&l-{0}'
+placeholder.noTeam: ''
+placeholder.noDescription: ''
+placeholder.money: '{0}'
+placeholder.owner: Dono
+placeholder.admin: Administrador
+placeholder.default: Membro
+placeholder.name: '{0}'
+placeholder.tag: '{0}'
+placeholder.displayname: '{0}'
+placeholder.inteam: 'true'
+placeholder.notinteam: 'false'
+placeholder.noTitle: ''
+prefix.owner: ' **'
+prefix.admin: ' *'
+prefix.default: ' '
+create.exists: '&6Essa equipe jÃ¡ existe'
+create.success: '&6Sua equipe foi criada'
+create.banned: '&4Esse nome de equipe Ã© proibido'
+create.maxLength: '&4Esse nome de equipe Ã© muito longo'
+leave.success: '&6VocÃª saiu da equipe'
+leave.lastOwner: '&6VocÃª Ã© o Ãºnico dono dentro da equipe, promova alguÃ©m ou use &b/team disband &6para dissolver a equipe'
+announce.join: '&3{0} &7juntou-se Ã  equipa {1}'
+announce.leave: '&3{0} &7deixou a equipa {1}'
+announce.disband: '&7A equipa {0} foi dissolvida'
+rank.noTeam: '&4Equipe nÃ£o encontrada'
+rank.info: '&6PosiÃ§Ã£o na equipe:'
+rank.infos: '&6ClassificaÃ§Ã£o da equipe: &b{0} &7(pontuaÃ§Ã£o necessÃ¡ria para a prÃ³xima classificaÃ§Ã£o)'
+rank.infom: '&6ClassificaÃ§Ã£o da equipe: &b{0} &7(dinheiro necessÃ¡rio para a prÃ³xima classificaÃ§Ã£o)'
+rank.infomm: '&6ClassificaÃ§Ã£o da equipe: &b{0} &7(VocÃª estÃ¡ na classificaÃ§Ã£o mÃ¡xima)'
+rank.syntax: '&b{0}: &6{1} &7({2})'
+delhome.success: '&6A base da equipe foi deletada'
+delhome.noHome: '&4Sua equipe ainda nÃ£o definiu uma base'
+disband.success: '&6VocÃª dissolveu a equipe'
+disband.confirm: '&6Digite &b/team disband &6novamente para confirmar'
+description.success: '&6VocÃª alterou a descriÃ§Ã£o da equipe'
+description.view: '&6DescriÃ§Ã£o da equipe: {0}'
+description.noDesc: '&6Nenhuma descriÃ§Ã£o definida para a equipe'
+description.noPerm: '&4VocÃª nÃ£o tem permissÃ£o para editar a descriÃ§Ã£o'
+name.success: '&6VocÃª alterou o nome da equipe'
+name.view: '&6Nome da equipe: {0}'
+name.exists: '&4Essa equipe jÃ¡ existe'
+name.noPerm: '&4VocÃª nÃ£o tem permissÃ£o para mudar o nome da equipe'
+invite.success: '&6Esse jogador foi convidado'
+invite.invite: '&6VocÃª foi convidado para entrar na equipe {0}, use &b/team join <equipe> &6para entrar na equipe'
+invite.inTeam: '&6Esse jogador jÃ¡ estÃ¡ em uma equipe'
+invite.banned: '&6Esse jogador estÃ¡ banido da sua equipe'
+invite.full: '&6Sua equipe estÃ¡ com o nÃºmero mÃ¡ximo de membros, expulse alguÃ©m antes de convidar mais pessoas'
+invite.expired: '&4O convite de &b{0} &4expirou'
+join.success: '&6VocÃª entrou na equipe'
+join.notify: '&6Bem-vindo(a) &b{0} &6Ã  equipe!'
+join.notInvited: '&6&4VocÃª nÃ£o foi convidado(a) para essa equipe'
+join.banned: '&6&4VocÃª estÃ¡ banido(a) dessa equipe'
+join.full: '&4Essa equipe estÃ¡ cheia'
+open.successopen: '&6A sua equipe agora estÃ¡ aberta a todos'
+open.successclose: '&6A sua equipe agora estÃ¡ aberta apenas para convites'
+title.change: '&6Seu tÃ­tulo foi alterado para &b{0}'
+title.remove: '&6Seu tÃ­tulo foi removido'
+title.success: '&6O tÃ­tulo foi alterado'
+title.tooLong: '&4Esse tÃ­tulo Ã© muito longo'
+title.noFormat: '&4VocÃª nÃ£o tem permissÃ£o para formatar tÃ­tulos'
+title.noColor: '&4VocÃª nÃ£o tem permissÃ£o para colorir tÃ­tulos'
+title.reset: '&6Seu tÃ­tulo foi redefinido'
+title.noPerm: '&4VocÃª nÃ£o tem permissÃ£o para mudar o tÃ­tulo da equipe'
+info.needTeam: '&6Nenhuma equipe ou jogador encontrados com esse nome'
+info.name: '&6Nome: &b{0}'
+info.description: '&6DescriÃ§Ã£o: &b{0}'
+info.open: '&6Aberta: &b{0}'
+info.level: '&6NÃ­vel: &b{0}'
+info.owner: '&6Donos: &b{0}'
+info.admin: '&6Administradores: &b{0}'
+info.default: '&6Membros: &b{0}'
+info.tag: '&6Tag: &b{0}'
+info.fail: '&6Nenhuma equipe ou jogador encontrados com esse nome'
+info.score: '&6PontuaÃ§Ã£o: &b{0}'
+info.money: '&6Saldo: &b{0}'
+info.ally: '&6Aliados: &b{0}'
+kick.success: '&6Esse jogador foi expulso da equipe'
+kick.notify: '&6VocÃª foi expulso da equipe {0}'
+kick.title: '&4VocÃª foi expulso da sua equipe'
+kick.noPerm: '&6VocÃª nÃ£o tem permissÃ£o para expulsar essa pessoa'
+ban.success: '&6Esse jogador foi banido da equipe'
+ban.notify: '&6VocÃª foi banido da equipe {0}'
+ban.title: '&4VocÃª foi banido da sua equipe'
+ban.noPerm: '&6VocÃª nÃ£o tem permissÃ£o para banir essa pessoa'
+ban.already: '&6Esse jogador jÃ¡ estÃ¡ banido'
+unban.success: '&6Esse jogador foi desbanido'
+unban.notify: '&6VocÃª foi desbanido da equipe {0}'
+unban.noPerm: '&6VocÃª nÃ£o tem permissÃ£o para desbanir essa pessoa'
+unban.not: '&6Esse jogador nÃ£o estÃ¡ banido'
+promote.success: '&6Esse jogador foi promovido'
+promote.noPerm: '&6VocÃª nÃ£o tem permissÃ£o para promover essa pessoa'
+promote.max: '&6Essa pessoa jÃ¡ estÃ¡ na classificaÃ§Ã£o mÃ¡xima'
+promote.notify: '&6VocÃª foi promovido!'
+promote.maxAdmins: '&4Sua equipe jÃ¡ possui o nÃºmero mÃ¡ximo de administradores, rebaixe alguÃ©m ou melhore o nÃ­vel da equipe'
+promote.maxOwners: '&4Sua equipe jÃ¡ possui o nÃºmero mÃ¡ximo de donos, rebaixe alguÃ©m ou melhore o nÃ­vel da equipe'
+demote.success: '&6Esse jogador foi rebaixado'
+demote.noPerm: '&6VocÃª nÃ£o tem permissÃ£o para rebaixar essa pessoa'
+demote.min: '&6Essa pessoa jÃ¡ estÃ¡ na classificaÃ§Ã£o mais baixa'
+demote.notify: '&6VocÃª foi rebaixado'
+demote.lastOwner: '&6VocÃª nÃ£o pode rebaixar o Ãºltimo dono, promova alguÃ©m primeiro'
+demote.maxAdmins: '&4Sua equipe jÃ¡ possui o nÃºmero mÃ¡ximo de administradores, remova um administrador ou melhore o nÃ­vel da equipe'
+home.success: '&6VocÃª foi teleportado'
+home.noHome: '&6Sua equipe ainda nÃ£o definiu uma base'
+home.world: '&4A base da sua equipe nÃ£o pÃ´de ser encontrada'
+sethome.success: '&6A base da sua equipe foi definida'
+sethome.noPerm: '&6VocÃª nÃ£o tem uma classificaÃ§Ã£o alta o suficiente para definir a base da equipe'
+chat.enabled: '&6Suas mensagens agora estÃ£o sendo enviadas para o chat da equipe'
+chat.disabled: '&6Suas mensagens agora estÃ£o sendo enviadas para o chat global'
+color.success: '&6A cor da sua equipe foi alterada'
+color.fail: '&6Essa nÃ£o Ã© uma cor de chat reconhecida'
+color.banned: '&4VocÃª sÃ³ pode usar cores, nÃ£o cÃ³digos de formataÃ§Ã£o'
+deposit.tooLittle: '&4VocÃª nÃ£o pode depositar quantias negativas'
+deposit.fail: '&4Falha ao depositar'
+deposit.success: '&6Dinheiro depositado'
+deposit.max: '&4Isso excederia o saldo mÃ¡ximo permitido para a equipe'
+withdraw.tooLittle: '&4VocÃª nÃ£o pode sacar quantias negativas'
+withdraw.fail: '&4Falha ao sacar'
+withdraw.success: '&6Dinheiro sacado'
+withdraw.notEnough: '&6Sua equipe nÃ£o tem dinheiro suficiente'
+ally.already: '&4VocÃªs jÃ¡ sÃ£o aliados'
+ally.success: '&6Suas equipes sÃ£o agora aliadas'
+ally.ally: '&6Sua equipe Ã© agora aliada com &b{0}'
+ally.requested: '&6Um pedido de alianÃ§a foi enviado para essa equipe'
+ally.request: '&b{0} &6enviou um pedido de alianÃ§a, use &b/team ally <equipe> &6para aceitar'
+ally.self: '&4VocÃª nÃ£o pode se aliar Ã  sua prÃ³pria equipe'
+ally.from: '&6VocÃª tem pedidos de alianÃ§a de: {0}'
+ally.noRequests: '&4VocÃª nÃ£o tem nenhum pedido de alianÃ§a'
+ally.onJoin: '&6VocÃª tem novos pedidos de alianÃ§a, use &b/team ally &6para vÃª-los'
+ally.limit: '&4O limite de aliados foi atingido'
+ally.alreadyrequest: '&4VocÃª jÃ¡ pediu para ser aliado dessa equipe'
+allychat.disabled: '&6Suas mensagens nÃ£o estÃ£o mais sendo enviadas para o chat de aliados'
+allychat.enabled: '&6Suas mensagens agora estÃ£o sendo enviadas para o chat de aliados'
+allychat.syntax: '&d[{0}]&f{1}&f: {2}'
+neutral.self: '&6Essa Ã© a sua prÃ³pria equipe'
+neutral.requestremove: '&6Esse pedido de alianÃ§a foi removido'
+neutral.reject: '&4Seu pedido de alianÃ§a com &b{0} &4foi rejeitado'
+neutral.notAlly: '&4VocÃªs nÃ£o sÃ£o aliados dessa equipe'
+neutral.success: '&4VocÃªs nÃ£o sÃ£o mais aliados dessa equipe'
+neutral.remove: '&4VocÃªs nÃ£o sÃ£o mais aliados de &b{0}'
+list.noPage: '&6Essa pÃ¡gina nÃ£o foi encontrada'
+list.header: '&7--- &bLista de Equipes pÃ¡gina {0} &7---'
+list.body: '&6{0}: &b{1}'
+list.footer: '&7--- &6use &b/team list [pÃ¡gina] &6para ver mais &7---'
+setowner.use: '&6VocÃª nÃ£o pode promover esse jogador, use &b/team setowner <jogador> &6para promover esse jogador a dono'
+setowner.success: '&6Esse jogador Ã© agora o dono'
+setowner.notify: '&6VocÃª Ã© agora o dono da sua equipe'
+setowner.max: '&4Esse jogador jÃ¡ Ã© dono'
+setwarp.exist: '&4Essa marcaÃ§Ã£o jÃ¡ existe'
+setwarp.max: '&4Sua equipe jÃ¡ atingiu o nÃºmero mÃ¡ximo de marcaÃ§Ãµes'
+setwarp.success: '&6Essa marcaÃ§Ã£o foi criada'
+setwarp.char: '&4Esse nome de marcaÃ§Ã£o inclui caracteres proibidos'
+warp.nowarp: '&4Essa marcaÃ§Ã£o nÃ£o existe'
+warp.invalidPassword: '&4Senha invÃ¡lida para essa marcaÃ§Ã£o'
+warp.success: '&6VocÃª foi teleportado'
+warps.syntax: '&6MarcaÃ§Ãµes: &b{0}'
+warps.none: '&4Sua equipe nÃ£o tem nenhuma marcaÃ§Ã£o'
+warp.world: '&4O local dessa marcaÃ§Ã£o nÃ£o pÃ´de ser encontrado'
+delwarp.success: '&4Essa marcaÃ§Ã£o foi excluÃ­da'
+chat.syntax: '&b[Equipe]&f{0}&f: {1}'
+teleport.fail: '&4A teletransportaÃ§Ã£o falhou'
+teleport.wait: '&6Aguarde &b{0} &6segundos'
+chest.claim.noChest: '&4VocÃª nÃ£o estÃ¡ em cima de um baÃº'
+chest.claim.limit: '&4Sua equipe atingiu o nÃºmero mÃ¡ximo de baÃºs reivindicados'
+chest.claim.claimed: '&4Esse baÃº jÃ¡ foi reivindicado'
+chest.claim.success: '&6VocÃª reivindicou esse baÃº'
+chest.remove.noChest: '&4VocÃª nÃ£o estÃ¡ em cima de um baÃº'
+chest.remove.notClaimed: '&4Sua equipe nÃ£o reivindicou esse baÃº'
+chest.remove.success: '&4Sua equipe nÃ£o tem mais reivindicaÃ§Ã£o sobre esse baÃº'
+chest.all.success: '&6Todas as reivindicaÃ§Ãµes de baÃºs foram desfeitas'
+chest.claimed: '&4Esse baÃº foi reivindicado por &a{0}'
+
+echest.echest: 'Enderchest'
+
+pvp.enabled: '&6O PVP foi ativado para a sua equipe'
+pvp.disabled: '&6O PVP foi desativado para a sua equipe'
+
+rankup.max: '&4VocÃª jÃ¡ estÃ¡ na classificaÃ§Ã£o mÃ¡xima'
+rankup.score: '&4VocÃª precisa de {0} pontos para subir de classificaÃ§Ã£o'
+rankup.money: '&4VocÃª precisa de {0} dinheiro no saldo da equipe para subir de classificaÃ§Ã£o'
+rankup.success: '&6Sua equipe subiu de nÃ­vel'
+
+tag.banned: '&4Essa tag estÃ¡ proibida'
+tag.success: '&6Sua tag foi alterada com sucesso'
+tag.maxLength: '&4Essa tag Ã© muito longa'
+tag.noPerm: '&4VocÃª nÃ£o tem permissÃ£o para alterar a tag da equipe'
+admin.cancel: '&4O comando foi cancelado por outro plugin'
+admin.tag.success: '&6A tag da equipe foi alterada com sucesso'
+admin.setrank.success: '&6A classificaÃ§Ã£o da equipe foi definida com sucesso'
+admin.setrank.no: '&4Essa classificaÃ§Ã£o nÃ£o existe ou nÃ£o estÃ¡ configurada corretamente'
+
+admin.config.reload: '&6O AGX Clans foi recarregado (Se vocÃª estiver tendo problemas ao usar esse comando, reinicie o servidor)'
+admin.holo.create.success: '&6Holograma criado'
+admin.holo.remove.noHolo: '&4Nenhum holograma encontrado'
+admin.holo.remove.success: '&6Holograma excluÃ­do'
+admin.title.success: '&6O tÃ­tulo desse jogador foi alterado'
+admin.title.reset: '&6O tÃ­tulo desse jogador foi redefinido'
+admin.version: '&6VersÃ£o atual do plugin: &b{0}'
+admin.versionstorage: '&6MÃ©todo de armazenamento: &b{0}'
+admin.versionversion: '&6VersÃ£o do Minecraft: &b{0}'
+admin.versionlanguage: '&6Idioma selecionado: &b{0}'
+admin.noTeam: '&4Essa nÃ£o Ã© uma equipe'
+admin.home.success: '&6VocÃª foi teleportado para a base dessa equipe'
+admin.home.noHome: '&4Essa equipe nÃ£o definiu uma base'
+admin.name.success: '&6O nome da equipe foi alterado'
+admin.description.success: '&6O nome dessa equipe foi alterado'
+admin.open.successopen: '&6Essa equipe agora estÃ¡ aberta para todos'
+admin.open.successclose: '&6Essa equipe agora estÃ¡ fechada para convites apenas'
+admin.invite.success: '&6Esse jogador foi convidado para essa equipe'
+admin.create.success: '&6Essa equipe foi criada'
+admin.join.banned: '&4Esse jogador estÃ¡ banido dessa equipe'
+admin.join.success: '&6Esse jogador entrou para a equipe'
+admin.join.notify: '&6VocÃª entrou para a equipe &b{0}'
+admin.join.full: '&4Essa equipe estÃ¡ cheia'
+admin.notInTeam: '&6Esse jogador nÃ£o pode estar em uma equipe antes de fazer isso'
+admin.inTeam: '&4Esse jogador nÃ£o estÃ¡ em uma equipe'
+admin.leave.success: '&6Esse jogador saiu dessa equipe'
+admin.leave.notify: '&6VocÃª saiu dessa equipe'
+admin.demote.notify: '&6VocÃª foi rebaixado'
+admin.demote.success: '&6Esse jogador foi rebaixado'
+admin.demote.min: '&4Esse jogador nÃ£o pode ser rebaixado mais'
+admin.demote.maxAdmins: '&4Essa equipe jÃ¡ possui o nÃºmero mÃ¡ximo de administradores, remova um antes de rebaixar esse jogador'
+admin.promote.max: '&6Esse jogador jÃ¡ estÃ¡ na classificaÃ§Ã£o mÃ¡xima'
+admin.promote.notify: '&6VocÃª foi promovido'
+admin.promote.success: '&6Esse jogador foi promovido'
+admin.promote.owner: '&6EstÃ¡ configurado que as equipes podem ter apenas um dono, use &b/teama setowner <jogador> &6para definir o jogador como dono'
+admin.promote.maxAdmins: '&4Essa equipe jÃ¡ possui o nÃºmero mÃ¡ximo de administradores, remova um antes de promover esse jogador'
+admin.promote.maxOwners: '&4Essa equipe jÃ¡ possui o nÃºmero mÃ¡ximo de donos, remova um antes de promover esse jogador'
+admin.setowner.already: '&4Esse jogador jÃ¡ Ã© um dono'
+admin.setowner.nonotify: '&6VocÃª nÃ£o Ã© mais o dono da equipe'
+admin.setowner.success: '&6Esse jogador Ã© o novo dono da equipe'
+admin.setowner.notify: '&6VocÃª Ã© agora o dono da sua equipe'
+admin.warps.none: '&4Essa equipe nÃ£o definiu nenhuma marcaÃ§Ã£o'
+admin.setwarp.success: '&6Essa marcaÃ§Ã£o foi definida'
+admin.setwarp.max: '&6Essa equipe jÃ¡ atingiu o nÃºmero mÃ¡ximo de marcaÃ§Ãµes'
+admin.purge.confirm: '&6Execute esse comando nos prÃ³ximos 10 segundos para confirmar, &4ISSO NÃƒO PODE SER DESFEITO E REDEFINIRÃ AS PONTUAÃ‡Ã•ES DE TODAS AS EQUIPES'
+admin.purge.success: '&6As equipes foram redefinidas'
+admin.score.tooSmall: '&4A pontuaÃ§Ã£o deve ser maior que 0'
+admin.score.success: '&6A pontuaÃ§Ã£o dessa equipe foi alterada'
+admin.bal.toSmall: '&4O saldo deve ser maior que 0'
+admin.bal.success: '&6O saldo dessa equipe foi alterado'
+admin.update: '&4Existe uma nova versÃ£o do AGX Clans disponÃ­vel para atualizar aqui: https://www.spigotmc.org/resources/better-teams.17129/'
+admin.disband.success: '&6Essa equipe foi desfeita com sucesso'
+admin.color.success: '&6A cor dessa equipe foi alterada'
+admin.chest.claim.success: '&6VocÃª reivindicou esse baÃº em nome da equipe'
+admin.chest.remove.success: '&6VocÃª removeu com sucesso a reivindicaÃ§Ã£o desse baÃº'
+admin.chest.all.success: '&6Todas as reivindicaÃ§Ãµes foram removidas dessa equipe'
+admin.chest.remove.notClaimed: '&4Nenhuma equipe reivindicou esse baÃº'
+admin.chest.disable.already: '&4As reivindicaÃ§Ãµes de baÃºs jÃ¡ estÃ£o desativadas'
+admin.chest.disable.success: '&6As reivindicaÃ§Ãµes de baÃºs foram desativadas'
+admin.chest.disabled.bc: '&6&lTodos os baÃºs reivindicados podem ser abertos'
+admin.chest.enable.already: '&4As reivindicaÃ§Ãµes de baÃºs jÃ¡ estÃ£o ativadas'
+admin.chest.enable.success: '&6As reivindicaÃ§Ãµes de baÃºs foram ativadas'
+admin.chest.enabled.bc: '&6&lTodos os baÃºs reivindicados estÃ£o bloqueados'
+admin.teleport.success: '&6Todos os membros online dessa equipe foram teleportados'
+admin.teleport.noWorld: '&4Mundo especificado nÃ£o encontrado'
+admin.teleport.all.success: '&6Todos os membros online de todas as equipes foram teletransportados'
+admin.teleport.all.home.success: '&6Todos os membros online de todas as equipes com uma casa foram teletransportados'
+
+nametag.syntax: '&6&l{0}&r '
+holo.leaderboard: '&6ClassificaÃ§Ã£o'
+holo.syntax: '&6{0}: &b{1}'
+holo.msyntax: '&6{0}: &b${1}'
+top.leaderboard: '&6ClassificaÃ§Ã£o'
+top.syntax: '&b{0}: &6{1} &7({2})'
+top.divide: '&f...'
+baltop.leaderboard: '&6ClassificaÃ§Ã£o'
+baltop.syntax: '&b{0}: &6{1} &7({2})'
+baltop.divide: '&f...'
+spy.stop: '&6VocÃª nÃ£o estÃ¡ mais espionando as mensagens da equipe'
+spy.start: '&6VocÃª agora estÃ¡ espionando as mensagens da equipe'
+spy.team: '&7[&b{0}&7]&f{1}&f: {2}'
+spy.ally: '&7[&d{0}&7]&f{1}&f: {2}'
+
+uclaim.team: '&4VocÃª precisa estar em uma equipe para criar uma reivindicaÃ§Ã£o'
+uclaim.member: '&4VocÃª nÃ£o pode sair da reivindicaÃ§Ã£o da sua equipe'
+uclaim.kick: '&4VocÃª nÃ£o pode expulsar membros da sua equipe da reivindicaÃ§Ã£o'
+uclaim.ban: '&4VocÃª nÃ£o pode banir membros da sua equipe da reivindicaÃ§Ã£o'
+uclaim.dissolve: '&4Sua equipe foi desfeita, entÃ£o sua reivindicaÃ§Ã£o foi dissolvida'
+
+help.description: Ver e alterar a descriÃ§Ã£o da sua equipe
+help.ban: Bane o jogador especificado da sua equipe
+help.home: Teleporta vocÃª para a base da sua equipe
+help.help: Ver esta pÃ¡gina de ajuda
+help.promote: Promove o jogador especificado dentro da sua equipe
+help.demote: Rebaixa o jogador especificado dentro da sua equipe
+help.unban: Desbane o jogador especificado da sua equipe
+help.kick: Expulsa esse jogador da sua equipe
+help.leave: Sai da sua equipe atual
+help.chat: Envia uma mensagem apenas para sua equipe
+help.name: Ver e alterar o nome da sua equipe
+help.sethome: Define a base da sua equipe
+help.create: Cria uma equipe com o nome especificado
+help.invite: Convida o jogador especificado para a sua equipe
+help.disband: Desfaz a sua equipe atual
+help.open: Alterna se a equipe Ã© apenas por convite ou aberta
+help.info: Ver informaÃ§Ãµes sobre o jogador / equipe especificado(a)
+help.color: Altera a cor da sua equipe
+help.deposit: Deposita dinheiro no saldo da equipe
+help.bal: Ver o saldo da sua equipe
+help.withdraw: Retira dinheiro do saldo da equipe
+help.title: Altera o tÃ­tulo desse jogador dentro da equipe
+help.top: Ver as melhores equipes
+help.rank: Ver a classificaÃ§Ã£o de uma equipe
+help.join: Entrar na equipe especificada
+help.delhome: Deleta a base da sua equipe
+help.ally: Usado para solicitar uma alianÃ§a com outra equipe
+help.neutral: Remover alianÃ§as e rejeitar solicitaÃ§Ãµes de alianÃ§a
+help.allychat: Envia uma mensagem apenas para seus aliados
+
+command.create: create
+command.leave: leave
+command.disband: disband
+command.description: description
+command.invite: invite
+command.join: join
+command.name: name
+command.open: open
+command.info: info
+command.kick: kick
+command.promote: promote
+command.demote: demote
+command.home: home
+command.sethome: sethome
+command.ban: ban
+command.unban: unban
+command.chat: chat
+command.color: color
+command.title: title
+command.top: top
+command.baltop: baltop
+command.rank: rank
+command.delhome: delhome
+command.ally: ally
+command.neutral: neutral
+command.allychat: allychat
+command.list: list
+command.warp: warp
+command.setwarp: setwarp
+command.delwarp: delwarp
+command.warps: warps
+command.echest: echest
+command.rankup: rankup
+command.tag: tag
+command.pvp: pvp
+command.claim: claim
+command.remove: remove
+command.removeall: removeall
+command.chest: chest
+command.reload: reload
+command.chatspy: chatspy
+command.version: version
+command.purge: purge
+command.setrank: setrank
+command.add: add
+command.set: set
+command.score: score
+command.enableclaims: enableclaims
+command.disableclaims: disableclaims

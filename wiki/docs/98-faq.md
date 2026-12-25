@@ -1,4 +1,4 @@
----
+﻿---
 sidebar_position: 98
 ---
 
@@ -16,13 +16,13 @@ Further information on commands can be found on the [commands page](./Commands)
 
 ## How do I kick or ban offline players?
 
-BetterTeams allows offline players to be kicked and banned by default. This issue occurs often when you allow bedrock players to join your server, alternatively this can occur on some 'optimised' forks of paper such as pufferfish generally when the server is running in offline mode.
+AGX Clans allows offline players to be kicked and banned by default. This issue occurs often when you allow bedrock players to join your server, alternatively this can occur on some 'optimised' forks of paper such as pufferfish generally when the server is running in offline mode.
 
-This occurs because BetterTeams uses UUIDs to store player information and in certain circumstances these UUIDs do not seem to be accurately returning player data when using the server configurations described above.
+This occurs because AGX Clans uses UUIDs to store player information and in certain circumstances these UUIDs do not seem to be accurately returning player data when using the server configurations described above.
 
-If you are able to find any reproducible steps from a fresh install of your server software / plugins, please add it to [this github issue](https://github.com/booksaw/BetterTeams/issues/489) so I can notify the relevant developer about the issue.
+If you are able to find any reproducible steps from a fresh install of your server software / plugins, please add it to [this github issue](https://github.com/booksaw/AGX Clans/issues/489) so I can notify the relevant developer about the issue.
 
-NOTE: Using plugins like Geyser are not officially supported by BetterTeams and you will have to demonstrate any bugs you encounter while using that software are not caused by Geyser.
+NOTE: Using plugins like Geyser are not officially supported by AGX Clans and you will have to demonstrate any bugs you encounter while using that software are not caused by Geyser.
 
 ## How do I charge a player to use a command/How do I add a cooldown to a command?
 
@@ -35,11 +35,11 @@ You can enable/disable the team prefix within the `config.yml` file.
 To do this you change `prefix: true` to `prefix: false`
 This can be found near the top of the `config.yml` file
 
-## What placeholders are included with BetterTeams?
+## What placeholders are included with AGX Clans?
 
 See the dedicated wiki page for all information about [PlaceholderAPI](./dependencies/PlaceholderAPI)
 
-## How do I stop players running a specific betterteams command?
+## How do I stop players running a specific AGX Clans command?
 
 * **Option 1**: If you do not want anyone to be able to run them, disable the commands, see the [Team Permissions](./permissions/Team-Permissions) wiki page
 * **Option 2**: Revoke the permission node for the command using your permission manager, see the [Permission Nodes](./permissions/Permissions) wiki page
@@ -55,3 +55,4 @@ This is the same cause and solution as the [question above](#how-do-i-disable-th
 ## How do I increase the maximum number of players on a team?
 
 In the `config.yml` file, you can edit the value of `teamLimit` in the levels section of the config. For more information about how team limits and team levels work, see the [Team Levels](./configuration/Team-Levels) page of the wiki
+

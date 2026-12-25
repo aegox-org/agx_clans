@@ -1,16 +1,16 @@
----
+﻿---
 title: "Discord Extension"
 description: "Send messages to Discord using webhooks"
 author: "Ceymikey"
 image: "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/62fddf0fde45a8baedcc7ee5_847541504914fd33810e70a0ea73177e%20(2)-1.png"
-downloadUrl: "https://github.com/booksaw/BetterTeams/releases"
-sourceUrl: "https://github.com/booksaw/BetterTeams/tree/master/extensions/discord-extension"
+downloadUrl: "https://github.com/booksaw/AGX Clans/releases"
+sourceUrl: "https://github.com/booksaw/AGX Clans/tree/master/extensions/discord-extension"
 tags: ["Official", "External", "Integration"]
 ---
 
 # Discord Extension
 
-BetterTeams supports integration with discord via webhooks. When players perform teams commands, such as sending
+AGX Clans supports integration with discord via webhooks. When players perform teams commands, such as sending
 messages to team chat. These can be forwarded on to a discord channel.
 
 An example usage is so admins can monitor team chat messages without needing to be in the server. Or announcing to the

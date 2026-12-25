@@ -1,0 +1,535 @@
+﻿# All translations in this file are community made, this means there may be errors / missed translations, if you are able to improve upon any translation it would be greatly appreciated
+
+# Able to help with translations? Either improving a already existing language, or adding a whole new one. Join the discord server: https://discord.gg/JF9DNs3 
+# or message me on spigot: https://www.spigotmc.org/members/booksaw123.120955/
+
+# Any placeholders from placeholder API will work in this file
+
+# Credit for contributions to this file: Bercyy, Config
+
+invalidArg: '&4Ã‰rvÃ©nytelen argumentumok, segÃ­tsÃ©g'
+inTeam: '&4Csapatban kell lenned ahhoz, hogy ezt megtehesd'
+notInTeam: '&4ElÅ‘bb el kell hagynod a csapatodat, mielÅ‘tt ezt megtennÃ©d'
+needOwner: '&4Csapat tulajdonosÃ¡nak kell lenned ahhoz, hogy ezt megtehesd'
+needAdmin: '&4Adminnak vagy csapat tulajdonosnak kell lenned ahhoz, hogy ezt megtehesd'
+needPlayer: '&4JÃ¡tÃ©kosnak kell lenned ahhoz, hogy ezt megtehesd'
+noPlayer: '&4A megadott jÃ¡tÃ©kos nem talÃ¡lhatÃ³'
+notTeam: '&6&4Az a csapat nem lÃ©tezik, prÃ³bÃ¡ld meg a kÃ¶vetkezÅ‘t: &b/team create <nÃ©v>'
+needSameTeam: '&6Nem ugyanabban a csapatban vagy, mint az a szemÃ©ly'
+noPerm: '&4Nincs jogosultsÃ¡god ehhez'
+prefixSyntax: '&7[{0}&7] &r{1}'
+bannedChar: '&4Egy tiltott karaktert prÃ³bÃ¡ltÃ¡l hasznÃ¡lni'
+noTeam: '&4Az a csapat nem lÃ©tezik'
+loading: '&6BetÃ¶ltÃ©s'
+cooldown:
+  wait: '&4MÃ©g {0} mÃ¡sodpercet kell vÃ¡rnod, mielÅ‘tt Ãºjra futtathatod ezt!'
+cost:
+  tooPoor: '&4TÃºl szegÃ©ny vagy ahhoz, hogy vÃ©grehajthasd ezt a parancsot'
+  run: '&4&l-{0}'
+placeholder:
+  noTeam: '&7Nincs Csapat'
+  noDescription: ''
+  money: '{0}'
+  owner: Owner
+  admin: Admin
+  default: Default
+  name: '{0}'
+  tag: '{0}'
+  displayname: '{0}'
+  inteam: 'true'
+  notinteam: 'false'
+  noTitle: ''
+prefix:
+  owner: ' **'
+  admin: ' *'
+  default: ' '
+create:
+  exists: '&6Ez a csapat mÃ¡r lÃ©tezik'
+  banned: '&4Ez a csapatnÃ©v tiltott'
+  maxLength: '&4Ez a csapatnÃ©v tÃºl hosszÃº'
+  success: '&6LÃ©trehoztad a csapatot'
+leave:
+  success: '&6Elhagytad a csapatot'
+  lastOwner: '&6Te vagy az egyetlen tulajdonos a csapatban. LÃ©pj elÅ‘ valakit mÃ¡sikra,
+    vagy hasznÃ¡ld a &b/team disband &6parancsot a csapat feloszlatÃ¡sÃ¡hoz.'
+announce:
+  join: '&3{0} &7csatlakozott a {1} csapathoz'
+  leave: '&3{0} &7elhagyta a {1} csapatot'
+  disband: '&7A {0} csapat feloszlott'
+rank:
+  noTeam: '&4A csapat nem talÃ¡lhatÃ³'
+  info: '&6Csapat pozÃ­ciÃ³:'
+  infos: '&6Csapat rang: &b{0} &7({1} pont szÃ¼ksÃ©ges a kÃ¶vetkezÅ‘ ranglÃ©pÃ©shez)'
+  infom: '&6Csapat rang: &b{0} &7(${1} szÃ¼ksÃ©ges a kÃ¶vetkezÅ‘ ranglÃ©pÃ©shez)'
+  infomm: '&6Csapat rang: &b{0} &7(ElÃ©rted a legmagasabb rangot)'
+  syntax: '&b{0}: &6{1} &7({2})'
+delhome:
+  success: '&6A csapat otthona tÃ¶rÃ¶lve lett'
+  noHome: '&4A csapatnak nincs beÃ¡llÃ­tott otthona'
+disband:
+  success: '&6Feloszlattad a csapatot'
+  confirm: '&6Ãrd be Ãºjra a &b/team disband &6parancsot a megerÅ‘sÃ­tÃ©shez'
+description:
+  success: '&6MegvÃ¡ltoztattad a csapat leÃ­rÃ¡sÃ¡t'
+  view: '&6Csapat leÃ­rÃ¡sa: {0}'
+  noDesc: '&6Nincs beÃ¡llÃ­tva csapat leÃ­rÃ¡s'
+  noPerm: '&4Nincs jogosultsÃ¡god a leÃ­rÃ¡s szerkesztÃ©sÃ©hez'
+name:
+  success: '&6MegvÃ¡ltoztattad a csapat nevÃ©t'
+  view: '&6Csapat neve: {0}'
+  exists: '&4Ez a csapat mÃ¡r lÃ©tezik'
+  noPerm: '&4Nincs jogosultsÃ¡god a csapat nevÃ©nek megvÃ¡ltoztatÃ¡sÃ¡hoz'
+invite:
+  success: '&6Az adott jÃ¡tÃ©kost meghÃ­vtad a csapathoz'
+  invite: '&6MeghÃ­vtak, hogy csatlakozz a(z) {0} csapathoz. Ãrd be a &b/team join <csapat>
+    &6parancsot a csatlakozÃ¡shoz a csapathoz'
+  inTeam: '&6Az adott jÃ¡tÃ©kos mÃ¡r egy csapatban van'
+  banned: '&6Az adott jÃ¡tÃ©kos kitiltva van a csapatodbÃ³l'
+  full: '&6A csapat maximum elÃ©rte maxlÃ©tszÃ¡mot, tÃ¡volÃ­ts el valakit, mielÅ‘tt Ãºjabb
+    meghÃ­vÃ¡sokat kÃ¼ldesz'
+  expired: '&4Az &b{0} &6Ã¡ltal kÃ¼ldÃ¶tt meghÃ­vÃ³ lejÃ¡rt'
+  hover: '&6Kattints a csatlakozÃ¡shoz &b{0}'
+join:
+  success: '&6CsatlakoztÃ¡l a csapathoz'
+  notify: '&6ÃœdvÃ¶zÃ¶llek, &b{0} &6a csapatban!'
+  notInvited: '&6&4Nem kaptÃ¡l meghÃ­vÃ³t ahhoz a csapathoz'
+  banned: '&6&4Letiltva vagy ennek a csapatnak a tagjai kÃ¶zÃ¶tt'
+  full: '&4Az adott csapat megtelt'
+open:
+  successopen: '&6A csapatod mostantÃ³l nyitott mindenki szÃ¡mÃ¡ra'
+  successclose: '&6A csapatod mostantÃ³l meghÃ­vÃ¡s alapÃº'
+title:
+  change: '&6A cÃ­med megvÃ¡ltozott erre: &b{0}'
+  remove: '&6EltÃ¡volÃ­tottÃ¡k a cÃ­medet'
+  success: '&6A cÃ­m megvÃ¡ltozott'
+  tooLong: '&4A cÃ­m tÃºl hosszÃº'
+  noFormat: '&4Nincs jogosultsÃ¡god a cÃ­m formÃ¡zÃ¡sÃ¡hoz'
+  noColor: '&4Nincs jogosultsÃ¡god a cÃ­m szÃ­nezÃ©sÃ©hez'
+  reset: '&6A cÃ­med visszaÃ¡llÃ­tva'
+  noPerm: '&4Nincs jogosultsÃ¡god a csapat cÃ­mÃ©nek megvÃ¡ltoztatÃ¡sÃ¡hoz'
+info:
+  needTeam: '&6Nincs ilyen nevÅ± csapat vagy jÃ¡tÃ©kos'
+  name: '&6NÃ©v: &b{0}'
+  description: '&6LeÃ­rÃ¡s: &b{0}'
+  open: '&6open: &b{0}'
+  level: '&6Szint: &b{0}'
+  owner: '&6Tulajdonosok: &b{0}'
+  admin: '&6Staffok: &b{0}'
+  default: '&6Tagok: &b{0}'
+  tag: '&6CÃ­mke: &b{0}'
+  fail: '&6Nincs ilyen nevÅ± csapat vagy jÃ¡tÃ©kos'
+  score: '&6PontszÃ¡m: &b{0}'
+  money: '&6Egyenleg: &b{0}'
+  ally: '&6SzÃ¶vetsÃ©gesek: &b{0}'
+  online: '&a'
+  offline: '&c'
+kick:
+  success: '&6Az adott jÃ¡tÃ©kost kirÃºgtad'
+  notify: '&6KirÃºgtak a(z) {0} csapatbÃ³l'
+  title: '&4KirÃºgtak a csapatodbÃ³l'
+  noPerm: '&6Nincs jogosultsÃ¡god ahhoz, hogy kirÃºgd azt a szemÃ©lyt'
+ban:
+  success: '&6Az adott jÃ¡tÃ©kost kitiltottad'
+  notify: '&6Kitiltottak a(z) {0} csapatbÃ³l'
+  title: '&4Kitiltottak a csapatodbÃ³l'
+  noPerm: '&6Nincs jogosultsÃ¡god ahhoz, hogy kitiltsd azt a szemÃ©lyt'
+  already: '&6Az adott jÃ¡tÃ©kos mÃ¡r kitiltva van'
+unban:
+  success: '&6Az adott jÃ¡tÃ©kos kitiltÃ¡sa feloldva'
+  notify: '&6FeloldottÃ¡k a kitiltÃ¡sod a(z) {0} csapatbÃ³l'
+  noPerm: '&6Nincs jogosultsÃ¡god ahhoz, hogy felold a kitiltÃ¡st'
+  not: '&6Az adott jÃ¡tÃ©kos nincs kitiltva'
+promote:
+  success: '&6Az adott jÃ¡tÃ©kos elÅ‘lÃ©ptetve'
+  noPerm: '&6Nincs jogosultsÃ¡god ahhoz, hogy elÅ‘lÃ©ptesd azt a szemÃ©lyt'
+  max: '&6A szemÃ©ly mÃ¡r elÃ©rte a maximÃ¡lis elÅ‘lÃ©ptetÃ©st!'
+  notify: '&6ElÅ‘lÃ©ptettek tÃ©ged!'
+  maxAdmins: '&4A csapatodnak mÃ¡r a maximÃ¡lis adminisztrÃ¡tor szÃ¡ma van, lÃ©pj vissza
+    valakit vagy lÃ©pj a csapatod szintet'
+  maxOwners: '&4A csapatodnak mÃ¡r a maximÃ¡lis tulajdonos szÃ¡ma van, lÃ©pj vissza valakit
+    vagy lÃ©pj a csapatod szintet'
+demote:
+  success: '&6Az adott jÃ¡tÃ©kos visszaminÅ‘sÃ­tve'
+  noPerm: '&6Nincs jogosultsÃ¡god ahhoz, hogy visszaminÅ‘sÃ­tsd azt a szemÃ©lyt'
+  min: '&6A szemÃ©ly mÃ¡r a legalacsonyabb rangon van'
+  notify: '&6VisszaminÅ‘sÃ­tettek tÃ©ged'
+  lastOwner: '&6Nem tudod visszaminÅ‘sÃ­teni az utolsÃ³ tulajdonost, elÅ‘bb lÃ©pj valakit
+    elÅ‘'
+  maxAdmins: '&4A csapatodnak mÃ¡r a maximÃ¡lis adminisztrÃ¡tor szÃ¡ma van, tÃ¡volÃ­ts el
+    egy adminisztrÃ¡tort vagy lÃ©pj a csapatod szintet'
+home:
+  success: '&6TeleportÃ¡ltak'
+  noHome: '&6A csapatnak nincs beÃ¡llÃ­tott otthona'
+  world: '&4A csapat otthona nem talÃ¡lhatÃ³'
+sethome:
+  success: '&6A csapat otthona beÃ¡llÃ­tva'
+  noPerm: '&6Nincs jogosultsÃ¡god a csapat otthonÃ¡nak beÃ¡llÃ­tÃ¡sÃ¡hoz'
+chat:
+  enabled: '&6Az Ã¼zeneteid most a csapat csevegÃ©sben jelennek meg'
+  disabled: '&6Az Ã¼zeneteid most a globÃ¡lis csevegÃ©sben jelennek meg'
+  syntax: '&b[CsapattÃ¡rs]&f{0}&f: {1}'
+color:
+  success: '&6A csapat szÃ­ne megvÃ¡ltozott'
+  fail: '&6Ez nem egy felismert csevegÃ©si szÃ­n'
+  banned: '&4Csak szÃ­neket hasznÃ¡lhatsz, nem formÃ¡zÃ¡si kÃ³dokat'
+deposit:
+  tooLittle: '&4Nem tudsz negatÃ­v Ã¶sszeget befizetni'
+  fail: '&4A befizetÃ©s sikertelen'
+  success: '&6PÃ©nz befizetve'
+  max: '&4Az az Ã¶sszeg meghaladnÃ¡ a maximÃ¡lisan megengedett csapat egyenlegedet'
+withdraw:
+  tooLittle: '&4Nem tudsz negatÃ­v Ã¶sszeget kivenni'
+  fail: '&4A kivÃ©tel sikertelen'
+  success: '&6PÃ©nz kivÃ©ve'
+  notEnough: '&6A csapatodnak nincs elÃ©g pÃ©nze'
+ally:
+  already: '&4MÃ¡r szÃ¶vetsÃ©gesek vagytok'
+  success: '&6A csapatok mostantÃ³l szÃ¶vetsÃ©gben vannak'
+  ally: '&6A csapatod mostantÃ³l szÃ¶vetsÃ©gben van a kÃ¶vetkezÅ‘ csapattal: &b{0}'
+  requested: '&6SzÃ¶vetsÃ©gesi kÃ©relem elkÃ¼ldve ennek a csapatnak'
+  request: '&b{0} &6szÃ¶vetsÃ©gesi kÃ©relmet kÃ¼ldÃ¶tt, hasznÃ¡ld a(z) &b/team ally <csapat>
+    &6parancsot a elfogadÃ¡shoz'
+  self: '&4Nem tudod szÃ¶vetsÃ©gesÃ­teni a sajÃ¡t csapatodat'
+  from: '&6SzÃ¶vetsÃ©gesi kÃ©relmeket kaptÃ¡l a kÃ¶vetkezÅ‘ csapatoktÃ³l: {0}'
+  noRequests: '&4Nincs szÃ¶vetsÃ©gesi kÃ©relmed'
+  onJoin: '&6Ãšj szÃ¶vetsÃ©gesi kÃ©relmeket kaptÃ¡l, hasznÃ¡ld a(z) &b/team ally &6parancsot
+    a megtekintÃ©shez'
+  limit: '&4ElÃ©rtÃ©tek a szÃ¶vetsÃ©gesek maximÃ¡lis szÃ¡mÃ¡t'
+  alreadyrequest: '&4MÃ¡r kÃ©relmeztÃ©l szÃ¶vetsÃ©get ezzel a csapattal'
+allychat:
+  disabled: '&6Az Ã¼zeneteid mÃ¡r nem a szÃ¶vetsÃ©ges csevegÃ©sben jelennek meg'
+  enabled: '&6Az Ã¼zeneteid most a szÃ¶vetsÃ©ges csevegÃ©sben jelennek meg'
+  syntax: '&d[{0}]&f{1}&f: {2}'
+neutral:
+  self: '&6Az a sajÃ¡t csapatod'
+  requestremove: '&6Az szÃ¶vetsÃ©gesi kÃ©relem eltÃ¡volÃ­tva'
+  reject: '&4Az szÃ¶vetsÃ©gesi kÃ©relmedet a kÃ¶vetkezÅ‘ csapattÃ³l elutasÃ­tottÃ¡k: &b{0}'
+  notAlly: '&4Nem vagy szÃ¶vetsÃ©gben ezzel a csapattal'
+  success: '&4Nem vagy tovÃ¡bbra sem szÃ¶vetsÃ©gben ezzel a csapattal'
+  remove: '&4MÃ¡r nem vagy szÃ¶vetsÃ©gben &b{0} &4csapattal'
+list:
+  noPage: '&6Az oldal nem talÃ¡lhatÃ³'
+  header: '&7--- &bCsapatlista {0}. oldal &7---'
+  body: '&6{0}: &b{1}'
+  footer: '&7--- &6HasznÃ¡ld a(z) &b/team list [oldal] &6parancsot tovÃ¡bbiak megtekintÃ©sÃ©hez
+    &7---'
+setowner:
+  use: '&6Nem tudod elÅ‘lÃ©ptetni azt a jÃ¡tÃ©kost, hasznÃ¡ld a(z) &b/team setowner <jÃ¡tÃ©kos>
+    &6parancsot az elÅ‘lÃ©ptetÃ©sÃ©hez tulajdonosnak'
+  success: '&6Az a jÃ¡tÃ©kos mostantÃ³l tulajdonos'
+  notify: '&6Te vagy mostantÃ³l a csapat tulajdonosa'
+  max: '&4Az a jÃ¡tÃ©kos mÃ¡r tulajdonos'
+setwarp:
+  exist: '&4LÃ©tezik ilyen warp'
+  max: '&4ElÃ©rted a maximÃ¡lis ugrÃ¡spontot'
+  success: '&6LÃ©rtehoztad a warpot'
+  char: '&4A warp neve tiltott karaktereket tartalmaz'
+warp:
+  nowarp: '&4Warp nem lÃ©tezik'
+  invalidPassword: '&4Helytelen jelszÃ³ a warphoz'
+  success: '&6Teleport a warphoz'
+  world: '&4Nem talÃ¡lhatÃ³ a warp helyszÃ­ne'
+warps:
+  syntax: '&6UgrÃ¡spontok: &b{0}'
+  none: '&4A csapatodnak nincsenek beÃ¡llÃ­tott warpja'
+delwarp:
+  success: '&4A warp TÃ¶rÃ¶lve'
+teleport:
+  fail: '&4A teleportÃ¡lÃ¡s sikertelen volt'
+  wait: '&6VÃ¡rj &b{0} &6mÃ¡sodpercet'
+chest:
+  noChest: '&4Nem Ã¡llsz egy lÃ¡dÃ¡n sem'
+  limit: '&4A csapatod elÃ©rt a maximÃ¡lis szÃ¡mÃº lÃ¡dÃ¡hoz'
+  claimed: '&4Az a lÃ¡da mÃ¡r le lett foglalva'
+  success: '&6Lefoglaltad azt a lÃ¡dÃ¡t'
+  claim:
+    noChest: '&4You are not standing on a chest'
+    limit: '&4Your team has claimed the maximum number of chests'
+    claimed: '&4That chest has already been claimed'
+    success: '&6You have claimed that chest'
+  remove:
+    noChest: '&4You are not standing on a chest'
+    notClaimed: '&4Your team has not claimed that chest'
+    success: '&4Your team no longer has a claim to that chest'
+  all:
+    success: '&6Unclaimed all chests'
+remove:
+  noChest: '&4Nem Ã¡llsz egy lÃ¡dÃ¡n sem'
+  notClaimed: '&4A csapatod nem foglalta le azt a lÃ¡dÃ¡t'
+  success: '&4A csapatod mÃ¡r nem rendelkezik igÃ©nnyel arra a lÃ¡dÃ¡ra'
+all:
+  success: '&6Az Ã¶sszes lÃ¡da lefoglalÃ¡sa megszÅ±nt'
+  claimed: '&4Az a lÃ¡da le van foglalva a kÃ¶vetkezÅ‘ csapat Ã¡ltal: &a{0}'
+echest:
+  
+  echest: Enderchest
+pvp:
+  
+  enabled: '&6A PvP engedÃ©lyezve lett a csapatod szÃ¡mÃ¡ra'
+  disabled: '&6A PvP letiltva lett a csapatod szÃ¡mÃ¡ra'
+rankup:
+  
+  max: '&4MÃ¡r elÃ©rted a maximÃ¡lis rangot'
+  score: '&4{0} pont szÃ¼ksÃ©ges a ranglÃ©pÃ©shez'
+  money: '&4{0} pÃ©nz szÃ¼ksÃ©ges a csapat egyenlegÃ©ben a ranglÃ©pÃ©shez'
+  success: '&6A csapatod felemelkedett a ranglistÃ¡n'
+tag:
+  
+  banned: '&4Ez a cÃ­mke tiltott'
+  success: '&6Sikeresen megvÃ¡ltoztattad a csapat cÃ­mkÃ©jÃ©t'
+  maxLength: '&4Ez a cÃ­mke tÃºl hosszÃº'
+  noPerm: '&4Nincs jogosultsÃ¡god a csapat cÃ­mke megvÃ¡ltoztatÃ¡sÃ¡hoz'
+admin:
+  cancel: '&4A parancsot egy mÃ¡sik bÅ‘vÃ­tmÃ©ny tÃ¶rÃ¶lte'
+  tag:
+    success: '&6A csapat cÃ­mkÃ©je sikeresen megvÃ¡ltozott'
+  setrank:
+    success: '&6A csapat rangja be lett Ã¡llÃ­tva'
+    'false': '&4Ez a rang vagy nem lÃ©tezik, vagy nincs megfelelÅ‘en beÃ¡llÃ­tva'
+    'no': '&4That rank either does not exist or is not setup correctly'
+  config:
+    
+    reload: '&6A AGX Clans ÃºjratÃ¶ltÅ‘dÃ¶tt (Ha problÃ©mÃ¡id vannak ennek a parancsnak
+      a hasznÃ¡latÃ¡val, indÃ­tsd Ãºjra a szervert)'
+  holo:
+    create:
+      success: '&6A hologram lÃ©trejÃ¶tt'
+    remove:
+      noHolo: '&4Nem talÃ¡lhatÃ³ hologram'
+      success: '&6A hologram tÃ¶rÃ¶lve'
+  title:
+    success: '&6A jÃ¡tÃ©kos cÃ­me megvÃ¡ltozott'
+    reset: '&6A jÃ¡tÃ©kos cÃ­me visszaÃ¡llÃ­tÃ¡sra kerÃ¼lt'
+  version: '&6Jelenlegi plugin verziÃ³: &b{0}'
+  versionstorage: '&6TÃ¡rolÃ¡si mÃ³dszer: &b{0}'
+  versionversion: '&6Minecraft verziÃ³: &b{0}'
+  noTeam: '&4Ez nem egy csapat'
+  home:
+    success: '&6Ãt lettÃ©l teleportÃ¡lva a csapat otthonÃ¡ba'
+    noHome: '&4Ez a csapat nem Ã¡llÃ­tott be otthont'
+  name:
+    success: '&6A csapat neve megvÃ¡ltozott'
+  description:
+    success: '&6A csapat neve megvÃ¡ltozott'
+  open:
+    successopen: '&6A csapat mostantÃ³l nyitott mindenki szÃ¡mÃ¡ra'
+    successclose: '&6A csapat mostantÃ³l csak meghÃ­vÃ¡ssal lÃ¡togathatÃ³'
+  invite:
+    success: '&6Az adott jÃ¡tÃ©kos meghÃ­vÃ¡sra kerÃ¼lt a csapathoz'
+  create:
+    success: '&6A csapat lÃ©trejÃ¶tt'
+  join:
+    banned: '&4A jÃ¡tÃ©kos ki van tiltva a csapatbÃ³l'
+    success: '&6A jÃ¡tÃ©kos csatlakozott a csapathoz'
+    notify: '&6CsatlakoztÃ¡l a(z) &b{0}&6 csapathoz'
+    full: '&4A csapat megtelt'
+  notInTeam: '&6Az a jÃ¡tÃ©kos nem lehet csapatban, mielÅ‘tt ezt vÃ©grehajtanÃ¡'
+  inTeam: '&4Az a jÃ¡tÃ©kos nincs csapatban'
+  leave:
+    success: '&6Az a jÃ¡tÃ©kos kilÃ©pett a csapatbÃ³l'
+    notify: '&6KilÃ©ptÃ©l a csapatbÃ³l'
+  demote:
+    notify: '&6Lerontottak'
+    success: '&6Az a jÃ¡tÃ©kos lerontott'
+    min: '&4Ez a jÃ¡tÃ©kos mÃ¡r nem lehet tovÃ¡bb lerontva'
+    maxAdmins: '&4A csapat mÃ¡r elÃ©rte az adminisztrÃ¡torok maximÃ¡lis szÃ¡mÃ¡t, tÃ¡volÃ­ts
+      el egyet, mielÅ‘tt lerontod ezt a jÃ¡tÃ©kost'
+  promote:
+    max: '&6Ez a jÃ¡tÃ©kos mÃ¡r a maximÃ¡lis rangon van'
+    notify: '&6ElÅ‘lÃ©ptettelek'
+    success: '&6A jÃ¡tÃ©kos sikeresen elÅ‘lÃ©ptetve'
+    owner: '&6Be van Ã¡llÃ­tva, hogy a csapatoknak csak egy tulajdonosa lehet, Ã­rd be:
+      &b/teama setowner <jÃ¡tÃ©kos>, &6hogy beÃ¡llÃ­tsd a jÃ¡tÃ©kost tulajdonosnak'
+    maxAdmins: '&4A csapatnak mÃ¡r elÃ©rted a maximÃ¡lis adminisztrÃ¡torok szÃ¡mÃ¡t, tÃ¡volÃ­ts
+      el egyet, mielÅ‘tt elÅ‘lÃ©ptetnÃ©d ezt a jÃ¡tÃ©kost'
+    maxOwners: '&4A csapatnak mÃ¡r elÃ©rted a maximÃ¡lis tulajdonosok szÃ¡mÃ¡t, tÃ¡volÃ­ts
+      el egyet, mielÅ‘tt elÅ‘lÃ©ptetnÃ©d ezt a jÃ¡tÃ©kost'
+  setowner:
+    already: '&4Az a jÃ¡tÃ©kos mÃ¡r tulajdonos'
+    nonotify: '&6Nem vagy tovÃ¡bbra sem a csapat tulajdonosa'
+    success: '&6Az a jÃ¡tÃ©kos most a csapat tulajdonosa'
+    notify: '&6MostantÃ³l te vagy a csapat tulajdonosa'
+  warps:
+    none: '&4Az a csapat nem Ã¡llÃ­tott be egyetlen warpot sem'
+  setwarp:
+    success: '&6Az a warp be lett Ã¡llÃ­tva'
+    max: '&6Ez a csapat mÃ¡r elÃ©rte a maximÃ¡lis warpok szÃ¡mÃ¡t'
+  purge:
+    confirm: '&6Futtasd ezt a parancsot a kÃ¶vetkezÅ‘ 10 mÃ¡sodpercen belÃ¼l a megerÅ‘sÃ­tÃ©shez,
+      &4EZT NEM LEHET VISSZAVONNI Ã‰S MINDEN CSAPAT PONTJAIT VISSZAÃLLÃTJA'
+    success: '&6A csapatok ki lettek tÃ¶rÃ¶lve'
+  score:
+    tooSmall: '&4Az eredmÃ©nynek nagyobbnak kell lennie, mint 0'
+    success: '&6A csapat pontszÃ¡ma megvÃ¡ltozott'
+  bal:
+    toSmall: '&4Az egyenlegnek nagyobbnak kell lennie, mint 0'
+    success: '&6A csapat Egyenlege megvÃ¡ltozott'
+  update: '&4Ãšj verziÃ³ elÃ©rhetÅ‘  update elÃ©rhetÅ‘: https://www.spigotmc.org/resources/better-teams.17129/'
+  disband:
+    success: '&6A csapat sikeresen feloszlott'
+  color:
+    success: '&6A csapat szÃ­ne sikeresen megvÃ¡ltozott'
+  chest:
+    claim:
+      success: '&6Te vagy az a csapat, amelyik igÃ©nyt tartott erre a lÃ¡dÃ¡ra'
+    remove:
+      success: '&6Sikeresen eltÃ¡volÃ­tottad a csapat igÃ©nyÃ©t errÅ‘l a lÃ¡dÃ¡rÃ³l'
+      notClaimed: '&4Ezt a lÃ¡dÃ¡t mÃ©g egy csapat sem igÃ©nyelte'
+    all:
+      success: '&6Minden igÃ©ny tÃ¶rlÃ©se a csapattÃ³l'
+    disable:
+      already: '&4A lÃ¡daigÃ©nyek mÃ¡r letiltva vannak'
+      success: '&6A lÃ¡daigÃ©nyek letiltÃ¡sa sikeres volt'
+    disabled:
+      bc: '&6&lAz Ã¶sszes igÃ©nyelt lÃ¡da mostmÃ¡r megnyithatÃ³'
+    enable:
+      already: '&4A lÃ¡daigÃ©nyek mÃ¡r engedÃ©lyezve vannak'
+      success: '&6A lÃ¡daigÃ©nyek engedÃ©lyezÃ©se sikeres volt'
+    enabled:
+      bc: '&6&lAz Ã¶sszes igÃ©nyelt lÃ¡da le van zÃ¡rva'
+  teleport:
+    success: '&6Az adott csapat Ã¶sszes online tagja teleportÃ¡lva lett'
+    noWorld: '&4A megadott vilÃ¡g nem talÃ¡lhatÃ³'
+    all.success: '&6Az Ã¶sszes csapat Ã¶sszes online tagjÃ¡t teleportÃ¡ltÃ¡k'
+    all.home.success: '&6Az Ã¶sszes csapat Ã¶sszes online tagjÃ¡t, akiknek van otthonuk, teleportÃ¡ltÃ¡k'
+    player.success: '&6A jÃ¡tÃ©kos el lett teleportÃ¡ltatva'
+  versionlanguage: '&6KivÃ¡lasztott nyelv: &b{0}'
+  versiononline: '&6ElÃ©rhetÅ‘ mÃ³d: &b{ 0 }'
+  versionplayers: '&6JÃ¡tÃ©kosszÃ¡m: &b{ 0 }'
+  ally:
+    already: '&4Ezek a csapatok mÃ¡r szÃ¶vetsÃ©gben vannak.'
+    success: '&6Ezek a csapatok mostantÃ³l szÃ¶vetsÃ©gben vannak.'
+  neutral:
+    same: '&4Nem lÃ©phetsz be ugyanabba a csapatba kÃ©tszer.'
+    not: '&4Azok a csapatok nem szÃ¶vetsÃ©gesek.'
+    success: '&6Azok a csapatok mostantÃ³l nem szÃ¶vetsÃ©gesek.'
+nametag:
+  
+  syntax: '&6&l{0}&r '
+holo:
+  leaderboard: '&6Ranglista'
+  syntax: '&6{0}: &b{1}'
+  msyntax: '&6{0}: &b${1}'
+top:
+  leaderboard: '&6Leaderboard'
+  syntax: '&b{0}: &6{1} &7({2})'
+  divide: '&f...'
+baltop:
+  leaderboard: '&6Ranglista'
+  syntax: '&b{0}: &6{1} &7({2})'
+  divide: '&f...'
+spy:
+  stop: '&6MÃ¡r nem figyelsz csapat Ã¼zenetekre'
+  start: '&6MostantÃ³l figyeled a csapat Ã¼zeneteket'
+  team: '&7[&b{0}&7]&f{1}&f: {2}'
+  ally: '&7[&d{0}&7]&f{1}&f: {2}'
+uclaim:
+  
+  team: '&4Csapatban kell lenned, hogy igÃ©nyt nyÃºjthass be'
+  member: '&4Nem hagyhatod el a csapat igÃ©nyÃ©t'
+  kick: '&4Nem rÃºghatsz ki tagokat a sajÃ¡t csapatod igÃ©nyÃ©bÅ‘l'
+  ban: '&4Nem tilthatod el a sajÃ¡t csapatod tagjait az igÃ©nyedbÅ‘l'
+  dissolve: '&4A csapatod feloszlatÃ¡sra kerÃ¼lt, Ã­gy az igÃ©nyed is megszÅ±nt'
+help:
+  header: '&6---- &bAGX Clans SegÃ­tsÃ©g &6----'
+  footer: '&6---- &bOldal { 0 }/{1} - /{2} help <oldal> &6----'
+  description: Tekintsd meg Ã©s vÃ¡ltoztasd meg a csapatod leÃ­rÃ¡sÃ¡t
+  ban: A megadott jÃ¡tÃ©kost kitiltja a csapatodbÃ³l
+  home: A csapatod otthonÃ¡hoz teleportÃ¡l tÃ©ged
+  help: Tekintsd meg ezt az ÃºtmutatÃ³ oldalt
+  promote: A megadott jÃ¡tÃ©kost elÅ‘lÃ©pteti a csapatodon belÃ¼l
+  demote: A megadott jÃ¡tÃ©kost lefokozza a csapatodon belÃ¼l
+  unban: A megadott jÃ¡tÃ©kos kitiltÃ¡sÃ¡t feloldja a csapatodbÃ³l
+  kick: KirÃºgja azt a jÃ¡tÃ©kost a csapatodbÃ³l
+  leave: Elhagyod az aktuÃ¡lis csapatodat
+  chat: Csak a csapatodnak kÃ¼ldesz Ã¼zenetet
+  name: Tekintsd meg Ã©s vÃ¡ltoztasd meg a csapatod nevÃ©t
+  sethome: BeÃ¡llÃ­tja a csapatod otthonÃ¡t
+  create: LÃ©trehoz egy csapatot a megadott nÃ©vvel
+  invite: MeghÃ­vja a megadott jÃ¡tÃ©kost a csapatodba
+  disband: Feloszlatja az aktuÃ¡lis csapatodat
+  open: VÃ¡ltÃ¡s az invitÃ¡ciÃ³s rendszer be/ki Ã¡llapotÃ¡ra a csapatban
+  info: InformÃ¡ciÃ³k megtekintÃ©se a megadott jÃ¡tÃ©kos/csapatrÃ³l
+  color: VÃ¡ltoztasd meg a csapatod szÃ­nÃ©t
+  deposit: PÃ©nz befizetÃ©se a csapat egyenlegÃ©re
+  bal: Tekintsd meg a csapatod egyenlegÃ©t
+  withdraw: PÃ©nz kivÃ©tele a csapat egyenlegÃ©bÅ‘l
+  title: VÃ¡ltoztasd meg annak a jÃ¡tÃ©kosnak a cÃ­mÃ©t a csapatban
+  top: Tekintsd meg a legjobb csapatokat
+  rank: Tekintsd meg egy csapat rangjÃ¡t
+  join: Csatlakozz a megadott csapathoz
+  delhome: TÃ¶rÃ¶ld a csapatod otthonÃ¡t
+  ally: SzÃ¶vetsÃ©get kÃ©rsz egy mÃ¡sik csapattÃ³l
+  neutral: SzÃ¶vetsÃ©gesek eltÃ¡volÃ­tÃ¡sa Ã©s szÃ¶vetsÃ©gi kÃ©relmek elutasÃ­tÃ¡sa
+  allychat: Ãœzenet kÃ¼ldÃ©se csak szÃ¶vetsÃ©geseidnek
+  echest: Tekintsd meg a csapatod vÃ©gzet lÃ¡dÃ¡jÃ¡t
+  setwarp: ÃllÃ­ts be egy Ãºtvonalat a csapatod tÃ¶bbi tagjÃ¡nak
+  warps: Tekintsd meg a csapatod Ãºtvonalainak listÃ¡jÃ¡t
+  rankup: Rangod emelÃ©se a csapatban, hogy tÃ¶bb elÅ‘nyt kapj
+  tag: ÃllÃ­tsd be a csapatod jelÃ©t
+  delwarp: TÃ¶rÃ¶ld azt az Ãºtvonalat a csapatodbÃ³l
+  chest: ''
+  pvp: Kapcsold be/ki a csapatodnak a pvp-t
+  baltop: Tekintsd meg a leggazdagabb csapatokat
+  list: Tekintsd meg az Ã¶sszes csapatot a szerveren
+  warp: UgrÃ¡s egy helyre, amit a csapatod Ã¡llÃ­tott be
+command:
+  
+  create: create
+  leave: leave
+  disband: disband
+  description: description
+  invite: invite
+  join: join
+  name: name
+  open: open
+  info: info
+  kick: kick
+  promote: promote
+  demote: demote
+  home: home
+  sethome: sethome
+  ban: ban
+  unban: unban
+  chat: chat
+  color: color
+  title: title
+  top: top
+  baltop: baltop
+  rank: rank
+  delhome: delhome
+  ally: ally
+  neutral: neutral
+  allychat: allychat
+  list: list
+  warp: warp
+  setwarp: setwarp
+  delwarp: delwarp
+  warps: warps
+  echest: echest
+  rankup: rankup
+  tag: tag
+  pvp: pvp
+  claim: claim
+  remove: remove
+  removeall: removeall
+  chest: chest
+  reload: reload
+  chatspy: chatspy
+  version: version
+  purge: purge
+  setrank: setrank
+  add: add
+  set: set
+  score: score
+  enableclaims: enableclaims
+  disableclaims: disableclaims
+  teleport: teleport
+  money: money
+  deposit: deposit
+  bal: bal
+  withdraw: withdraw
+  holo: holo
+internalError: '&4Valami hiba tÃ¶rtÃ©nt a parancs vÃ©grehajtÃ¡sa kÃ¶zben. KÃ©rlek, jelentsd
+  ezt a szerver tulajdonosainak.'
+

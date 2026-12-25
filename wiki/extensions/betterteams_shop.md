@@ -1,5 +1,5 @@
----
-title: "BetterTeams Shop Extension"
+﻿---
+title: "AGX Clans Shop Extension"
 description: "BetterTeam Shop extension is similar like other type shop plugin!"
 author: "ProsameOG"
 image: "https://www.spigotmc.org/data/resource_icons/131/131531.jpg?1767701600"
@@ -15,7 +15,7 @@ Buy and sell items from a beautifully organized GUI with team balance integratio
 
 ## Features
 * **Multiple Shop Categories** - 7 pre-configured shops: Blocks, Ores, Redstone, Food, Spawners, Mob Drops & MythicMobs items
-* **Team Balance Integration** - Purchases use your BetterTeams balance automatically
+* **Team Balance Integration** - Purchases use your AGX Clans balance automatically
 * **Buy & Sell System** - Sell items back to the shop for money (configurable per-item)
 * **Quantity Selector** - Choose exactly how many items you want to buy
 * **WildStacker Support** - Buy spawners with stack amounts included

@@ -1,4 +1,4 @@
-name: ${extension.name}
+﻿name: ${extension.name}
 version: ${project.version}
 author: ${extension.author}
-main: com.booksaw.betterTeams.extensions.discord.DiscordExtension
+main: com.booksaw.AGX Clans.extensions.discord.DiscordExtension

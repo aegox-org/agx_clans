@@ -1,0 +1,586 @@
+﻿# All translations in this file are community made, this means there may be errors / missed translations, if you are able to improve upon any translation it would be greatly appreciated
+
+# Able to help with translations? Either improving a already existing language, or adding a whole new one. Join the discord server: https://discord.gg/JF9DNs3 
+# or message me on spigot: https://www.spigotmc.org/members/booksaw123.120955/
+
+# Any placeholders from placeholder API will work in this file
+
+# Credit for contributions to this file: Timiliris_420, Silvex, DoZys, Xeikos
+
+
+invalidArg: '&4Arguments invalides, aide'
+inTeam: '&4Vous devez Ãªtre dans une Ã©quipe pour faire cela'
+internalError: '&4Une erreur s''est produite lors de l''exÃ©cution de cette commande,
+  veuillez la signaler aux propriÃ©taires du serveur'
+notInTeam: '&4Vous devez quitter votre Ã©quipe avant de faire cela'
+needOwner: '&4Vous devez Ãªtre le propriÃ©taire de l''Ã©quipe pour faire cela'
+needAdmin: '&4Vous devez Ãªtre administrateur ou propriÃ©taire de l''Ã©quipe pour faire
+  cela'
+needPlayer: '&4Vous devez Ãªtre un joueur pour faire cela'
+noPlayer: '&4Joueur spÃ©cifiÃ© introuvable'
+notTeam: '&6&4Cette Ã©quipe n''existe pas, essayez &b/team create <nom>'
+needSameTeam: '&6Vous n''Ãªtes pas dans la mÃªme Ã©quipe que cette personne'
+noPerm: '&4Vous n''avez pas la permission de faire cela'
+prefixSyntax: '&7[{0}&7] &r{1}'
+bannedChar: '&4Le caractÃ¨re que vous avez essayÃ© d''utiliser est interdit'
+noTeam: '&4Cette Ã©quipe n''existe pas'
+loading: '&6Chargement'
+cooldown:
+  wait: '&4Vous devez attendre encore {0} secondes avant d''exÃ©cuter cela !'
+cost:
+  tooPoor: '&4Vous Ãªtes trop pauvre pour exÃ©cuter cette commande'
+  run: '&4&l-{0}'
+placeholder:
+  noTeam: ''
+  noDescription: ''
+  money: '{0}'''
+  owner: PropriÃ©taire
+  admin: Admin
+  default: Par dÃ©faut
+  name: '{0}'''
+  tag: '{0}'''
+  displayname: '{0}'''
+  inteam: true'
+  notinteam: false'
+  noTitle: ''''
+prefix:
+  owner: ' **'''
+  admin: ' *'
+  default: ' '
+create:
+  exists: '&6Cette Ã©quipe existe dÃ©jÃ '
+  success: '&6Votre Ã©quipe a Ã©tÃ© crÃ©Ã©e'
+  banned: '&4Ce nom d''Ã©quipe est interdit'
+  maxLength: '&4Ce nom d''Ã©quipe est trop long'
+  minLength: '&4Ce nom d''''Ã©quipe est trop court'
+leave:
+  success: '&6Vous avez quittÃ© l''Ã©quipe'
+  lastOwner: '&6Vous Ãªtes le seul propriÃ©taire dans l''Ã©quipe. Promouvez quelqu''un
+    d''autre ou utilisez &b/team disband &6pour dissoudre l''Ã©quipe'
+announce:
+  join: '&3{0} &7a rejoint l''Ã©quipe {1}'
+  leave: '&3{0} &7a quittÃ© l''Ã©quipe {1}'
+  disband: '&7L''Ã©quipe {0} a Ã©tÃ© dissoute'
+rank:
+  noTeam: '&4Ã‰quipe introuvable'
+  info: '&6Position de l''Ã©quipe :'''
+  infos: '&6Rang de l''Ã©quipe : &b{0} &7({1} points nÃ©cessaires pour passer au rang
+    suivant)'
+  infom: '&6Rang de l''Ã©quipe : &b{0} &7({1} $ nÃ©cessaires pour passer au rang suivant)'
+  infomm: '&6Rang de l''Ã©quipe : &b{0} &7(Vous Ãªtes dÃ©jÃ  au rang maximum)'
+  syntax: '&b{0} : &6{1} &7({2})'
+delhome:
+  success: '&6Le point de spawn de votre Ã©quipe a Ã©tÃ© supprimÃ©'
+  noHome: '&4Votre Ã©quipe n''a pas dÃ©fini de point de spawn'
+disband:
+  success: '&6Vous avez dissous l''Ã©quipe'
+  confirm: '&6Tapez &b/team disband &6Ã  nouveau pour confirmer'
+description:
+  success: '&6Vous avez modifiÃ© la description de l''Ã©quipe'
+  view: '&6Description de l''Ã©quipe : {0}'
+  noDesc: '&6Aucune description d''Ã©quipe dÃ©finie'
+  noPerm: '&4Vous n''avez pas la permission de modifier la description'
+name:
+  success: '&6Vous avez changÃ© le nom de l''Ã©quipe'
+  view: '&6Nom de l''Ã©quipe : {0}'
+  exists: '&4Cette Ã©quipe existe dÃ©jÃ '
+  noPerm: '&4Vous n''avez pas la permission de changer le nom de votre Ã©quipe'
+invite:
+  success: '&6Ce joueur a Ã©tÃ© invitÃ©'
+  invite: '&6Vous avez Ã©tÃ© invitÃ© Ã  rejoindre l''Ã©quipe {0}. Utilisez &b/team join
+    <nom de l''Ã©quipe> &6pour rejoindre l''Ã©quipe'
+  inTeam: '&6Ce joueur est dÃ©jÃ  dans une Ã©quipe'
+  banned: '&6Ce joueur est banni de votre Ã©quipe'
+  full: '&6Votre Ã©quipe est au maximum de sa capacitÃ©. Expulsez quelqu''un avant d''inviter
+    d''autres personnes'
+  expired: '&4L''invitation de &b{0} &4a expirÃ©'
+  hover: '&6Clique ici pour rejoindre &b{0}'
+join:
+  success: '&6Vous avez rejoint cette Ã©quipe'
+  notify: '&6Bienvenue &b{0} &6dans l''Ã©quipe !'
+  notInvited: '&6&4Vous n''avez pas Ã©tÃ© invitÃ© dans cette Ã©quipe'
+  banned: '&6&4Vous Ãªtes banni de cette Ã©quipe'
+  full: '&4Cette Ã©quipe est complÃ¨te'
+open:
+  successopen: '&6Votre Ã©quipe est maintenant ouverte Ã  tous'
+  successclose: '&6Votre Ã©quipe est maintenant en mode invitation seulement'
+title:
+  change: '&6Votre titre a Ã©tÃ© modifiÃ© en &b{0}'
+  remove: '&6Votre titre a Ã©tÃ© supprimÃ©'
+  success: '&6Ce titre a Ã©tÃ© modifiÃ©'
+  tooLong: '&4Ce titre est trop long'
+  noFormat: '&4Vous n''avez pas la permission de formater les titres'
+  noColor: '&4Vous n''avez pas la permission de mettre des couleurs dans les titres'
+  reset: '&6Votre titre a Ã©tÃ© rÃ©initialisÃ©'
+  noPerm: '&4Vous n''avez pas la permission de changer le titre de votre Ã©quipe'
+info:
+  needTeam: '&6Aucune Ã©quipe ou joueur trouvÃ© avec ce nom'
+  name: '&6Nom : &b{0}'
+  description: '&6Description : &b{0}'
+  open: '&6Ouvert : &b{0}'
+  level: '&6Niveau : &b{0}'
+  owner: '&6PropriÃ©taires : &b{0}'
+  admin: '&6Administrateurs : &b{0}'
+  default: '&6Membres : &b{0}'
+  tag: '&6Tag : &b{0}'
+  fail: '&6Aucune Ã©quipe ou joueur trouvÃ© avec ce nom'
+  score: '&6Score : &b{0}'
+  money: '&6Solde : &b{0}'
+  ally: '&6AlliÃ©s : &b{0}'
+  online: '&a'
+  offline: '&c'
+kick:
+  success: '&6Ce joueur a Ã©tÃ© expulsÃ©'
+  notify: '&6Vous avez Ã©tÃ© expulsÃ© de l''Ã©quipe {0}'
+  title: '&4Vous avez Ã©tÃ© expulsÃ© de votre Ã©quipe'
+  noPerm: '&6Vous n''avez pas la permission d''expulser cette personne'
+ban:
+  success: '&6Ce joueur a Ã©tÃ© banni'
+  notify: '&6Vous avez Ã©tÃ© banni de l''Ã©quipe {0}'
+  title: '&4Vous avez Ã©tÃ© banni de votre Ã©quipe'''
+  noPerm: '&6Vous n''avez pas la permission de bannir cette personne'
+  already: '&6Ce joueur est dÃ©jÃ  banni'
+unban:
+  success: '&6Ce joueur a Ã©tÃ© dÃ©banni'
+  notify: '&6Vous avez Ã©tÃ© dÃ©banni de l''Ã©quipe {0}'
+  noPerm: '&6Vous n''avez pas la permission de dÃ©bannir cette personne'
+  not: '&6Ce joueur n''est pas banni'
+promote:
+  success: '&6Ce joueur a Ã©tÃ© promu'
+  noPerm: '&6Vous n''avez pas la permission de promouvoir cette personne'
+  max: '&6Cette personne est dÃ©jÃ  promue au maximum !'
+  notify: '&6Vous avez Ã©tÃ© promu !'
+  maxAdmins: '&4Votre Ã©quipe a dÃ©jÃ  atteint le nombre maximum d''administrateurs,
+    rÃ©trogradez quelqu''un ou amÃ©liorez le niveau de votre Ã©quipe'
+  maxOwners: '&4Votre Ã©quipe a dÃ©jÃ  atteint le nombre maximum de propriÃ©taires, rÃ©trogradez
+    quelqu''un ou amÃ©liorez le niveau de votre Ã©quipe'
+demote:
+  success: '&6Ce joueur a Ã©tÃ© rÃ©trogradÃ©'
+  noPerm: '&6Vous n''avez pas la permission de rÃ©trograder cette personne'
+  min: '&6Cette personne est dÃ©jÃ  au rang le plus bas'
+  notify: '&6Vous avez Ã©tÃ© rÃ©trogradÃ©'
+  lastOwner: '&6Vous ne pouvez pas rÃ©trograder le dernier propriÃ©taire, promouvez
+    quelqu''un d''autre en premier'
+  maxAdmins: '&4Votre Ã©quipe a dÃ©jÃ  atteint le nombre maximum d''administrateurs,
+    supprimez un administrateur ou amÃ©liorez le niveau de votre Ã©quipe'
+home:
+  success: '&6Vous avez Ã©tÃ© tÃ©lÃ©portÃ©'
+  noHome: '&6Votre Ã©quipe n''a pas dÃ©fini de point de spawn'
+  world: '&4Impossible de trouver le point de spawn de votre Ã©quipe'
+sethome:
+  success: '&6Le point de spawn de votre Ã©quipe a Ã©tÃ© dÃ©fini'
+  noPerm: '&6Vous n''avez pas un grade suffisant pour dÃ©finir le point de spawn de
+    votre Ã©quipe'
+chat:
+  enabled: '&6Vos messages sont maintenant envoyÃ©s dans le chat de l''Ã©quipe'
+  disabled: '&6Vos messages sont maintenant envoyÃ©s dans le chat global'
+  syntax: '&b[Ã‰quipe]&f{0}&f: {1}'
+color:
+  success: '&6La couleur de votre Ã©quipe a Ã©tÃ© modifiÃ©e'
+  fail: '&6Cette couleur n''est pas reconnue'
+  banned: '&4Vous ne pouvez utiliser que des couleurs, pas des codes de formatage'
+deposit:
+  tooLittle: '&4Vous ne pouvez pas dÃ©poser des montants nÃ©gatifs'
+  fail: '&4Le dÃ©pÃ´t a Ã©chouÃ©'
+  success: '&6Argent dÃ©posÃ©'
+  max: '&4Cela dÃ©passerait le solde maximum autorisÃ© pour votre Ã©quipe'
+withdraw:
+  tooLittle: '&4Vous ne pouvez pas retirer des montants nÃ©gatifs'
+  fail: '&4Le retrait a Ã©chouÃ©'
+  success: '&6Argent retirÃ©'
+  notEnough: '&6Votre Ã©quipe n''a pas assez d''argent'
+ally:
+  already: '&4Vous Ãªtes dÃ©jÃ  alliÃ©s'
+  success: '&6Vos Ã©quipes sont maintenant alliÃ©es'
+  ally: '&6Votre Ã©quipe est maintenant alliÃ©e avec &b{0}'
+  requested: '&6Une demande d''alliance a Ã©tÃ© envoyÃ©e Ã  cette Ã©quipe'
+  request: '&b{0} &6a envoyÃ© une demande d''alliance, utilisez &b/team ally <team>
+    &6pour accepter'
+  self: '&4Vous ne pouvez pas vous allier avec votre propre Ã©quipe'
+  from: '&6Vous avez des demandes d''alliance de la part de : {0}'
+  noRequests: '&4Vous n''avez aucune demande d''alliance'
+  onJoin: '&6Vous avez de nouvelles demandes d''alliance, utilisez &b/team ally &6pour
+    les afficher'
+  limit: '&4La limite d''alliÃ©s a Ã©tÃ© atteinte'
+  alreadyrequest: '&4Vous avez dÃ©jÃ  demandÃ© Ã  Ãªtre alliÃ© avec cette Ã©quipe'
+  ally_title: '&6Votre Ã©quipe est maintenant alliÃ©e avec &b{0}'
+allychat:
+  disabled: '&6Vos messages ne sont plus envoyÃ©s dans le chat des alliÃ©s'
+  enabled: '&6Vos messages sont maintenant envoyÃ©s dans le chat des alliÃ©s'
+  syntax: '&d[{0}]&f{1}&f: {2}'
+neutral:
+  self: '&6C''est votre propre Ã©quipe'
+  requestremove: '&6Cette demande d''alliance a Ã©tÃ© supprimÃ©e'
+  reject: '&4Votre demande d''alliance avec &b{0} &4a Ã©tÃ© rejetÃ©e'
+  notAlly: '&4Vous n''Ãªtes pas alliÃ© avec cette Ã©quipe'
+  success: '&4Vous n''Ãªtes plus alliÃ© avec cette Ã©quipe'
+  remove: '&4Vous n''Ãªtes plus alliÃ© avec &b{0}'
+  remove_title: '&4Vous n''''Ãªtes plus alliÃ©e avec &b{0}'
+list:
+  noPage: '&6Cette page n''existe pas'
+  header: '&7--- &bListe des Ã©quipes page {0} &7---'
+  body: '&6{0} : &b{1}'
+  footer: '&7--- &6Utilisez &b/team list [page] &6pour afficher plus &7---'
+setowner:
+  use: '&6Vous ne pouvez pas promouvoir ce joueur, utilisez &b/team setowner <joueur>
+    &6pour promouvoir ce joueur en tant que propriÃ©taire'
+  success: '&6Ce joueur est maintenant propriÃ©taire'
+  notify: '&6Vous Ãªtes maintenant propriÃ©taire de votre Ã©quipe'
+  max: '&4Ce joueur est dÃ©jÃ  propriÃ©taire'
+setwarp:
+  exist: '&4Ce point de passage existe dÃ©jÃ '
+  max: '&4Votre Ã©quipe a dÃ©jÃ  atteint le nombre maximum de points de passage'
+  success: '&6Ce point de passage a Ã©tÃ© crÃ©Ã©'
+  char: '&4Ce nom de point de passage contient des caractÃ¨res interdits'
+warp:
+  nowarp: '&4Ce point de passage n''existe pas'
+  invalidPassword: '&4Mot de passe incorrect pour ce point de passage'
+  success: '&6Vous avez Ã©tÃ© tÃ©lÃ©portÃ©'
+  world: '&4Impossible de trouver l''emplacement de ce point de passage'
+  syntax: '&6Points de tÃ©lÃ©portation: &b{0}'
+  none: '&4Votre team n''a pas de points de tÃ©lÃ©portation dÃ©finis'
+warps:
+  syntax: '&6Points de passage : &b{0}'
+  none: '&4Votre Ã©quipe n''a aucun point de passage'
+delwarp:
+  success: '&4Ce point de passage a Ã©tÃ© supprimÃ©'
+teleport:
+  fail: '&4La tÃ©lÃ©portation a Ã©chouÃ©'
+  wait: '&6Attendez &b{0} &6secondes'
+chest:
+  claim:
+    noChest: '&4Vous n''Ãªtes pas sur un coffre'
+    limit: '&4Votre Ã©quipe a atteint le nombre maximum de coffres revendiquÃ©s'
+    claimed: '&4Ce coffre a dÃ©jÃ  Ã©tÃ© revendiquÃ©'
+    success: '&6Vous avez revendiquÃ© ce coffre'
+  remove:
+    noChest: '&4Vous n''Ãªtes pas sur un coffre'
+    notClaimed: '&4Votre Ã©quipe n''a pas revendiquÃ© ce coffre'
+    success: '&4Votre Ã©quipe n''a plus de revendication sur ce coffre'
+  all:
+    success: '&6Tous les coffres ont Ã©tÃ© non revendiquÃ©s'
+  claimed: '&4Ce coffre est revendiquÃ© par &a{0}'
+  check:
+    self: '&6Votre Ã©quipe a rÃ©clamÃ© ce coffre'
+    notClaimed: '&6Ce coffre n''''a pas Ã©tÃ© rÃ©clamÃ©'
+    claimed: '&6Ce coffre a Ã©tÃ© rÃ©clamÃ© par &a{0}'
+echest:
+  echest: EnderCoffre
+pvp:
+  enabled: '&6Le PvP a Ã©tÃ© activÃ© pour votre team'
+  disabled: '&6Le PvP a Ã©tÃ© dÃ©sactivÃ© pour votre team'
+rankup:
+  max: '&4Vous Ãªtes dÃ©jÃ  au rang maximum'
+  score: '&4Vous avez besoin de {0} points pour passer au rang supÃ©rieur'
+  money: '&4Vous avez besoin de {0} argent dans la balance de l''Ã©quipe pour passer
+    au rang supÃ©rieur'
+  success: '&6Votre Ã©quipe a montÃ© de niveau'
+tag:
+  banned: '&4Ce tag est interdit'
+  success: '&6Votre tag a Ã©tÃ© modifiÃ© avec succÃ¨s'
+  maxLength: '&4Ce tag est trop long'
+  noPerm: '&4Vous n''avez pas la permission de modifier le tag de l''Ã©quipe'
+admin:
+  cancel: '&4La commande a Ã©tÃ© annulÃ©e par un autre plugin'
+  tag:
+    success: '&6Le tag de cette Ã©quipe a Ã©tÃ© modifiÃ© avec succÃ¨s'
+  setrank:
+    success: '&6Le rang de cette Ã©quipe a Ã©tÃ© dÃ©fini'
+    'no': '&4Ce rang n''existe pas ou n''est pas configurÃ© correctement'
+  config:
+    reload: '&6AGX Clans a Ã©tÃ© rechargÃ© (Si vous rencontrez des problÃ¨mes lors de
+      l''utilisation de cette commande, redÃ©marrez le serveur)'
+  holo:
+    create:
+      success: '&6Hologramme crÃ©Ã©'
+    remove:
+      noHolo: '&4Aucun hologramme trouvÃ©'
+      success: '&6Hologramme supprimÃ©'
+  title:
+    success: '&6Le titre de ce joueur a Ã©tÃ© modifiÃ©'
+    reset: '&6Le titre de ce joueur a Ã©tÃ© rÃ©initialisÃ©'
+  version: '&6Version actuelle du plugin : &b{0}'
+  versionstorage: '&6MÃ©thode de stockage : &b{0}'
+  versionversion: '&6Version de Minecraft : &b{0}'
+  versionlanguage: '&6Langue sÃ©lectionnÃ©e : &b{0}'
+  noTeam: '&4Ce n''est pas une Ã©quipe'
+  home:
+    success: '&6Vous avez Ã©tÃ© tÃ©lÃ©portÃ© Ã  l''accueil de cette Ã©quipe'
+    noHome: "&4Cette Ã©quipe n'est pas dÃ©fini d'accueil"
+  name:
+    success: '&6Le nom de l''Ã©quipe a Ã©tÃ© modifiÃ©'
+  description:
+    success: '&6Le nom de cette Ã©quipe a Ã©tÃ© modifiÃ©'
+  open:
+    successopen: '&6Cette Ã©quipe est maintenant ouverte Ã  tous'
+    successclose: '&6Cette Ã©quipe est maintenant sur invitation seulement'
+  invite:
+    success: '&6Ce joueur a Ã©tÃ© invitÃ© dans cette Ã©quipe'
+  create:
+    success: '&6Cette Ã©quipe a Ã©tÃ© crÃ©Ã©e'
+  join:
+    banned: '&4Ce joueur est banni de cette Ã©quipe'
+    success: '&6Ce joueur a rejoint l''Ã©quipe'
+    notify: '&6Vous avez rejoint l''Ã©quipe &b{0}'
+    full: '&4Cette Ã©quipe est complÃ¨te'
+  notInTeam: '&6Ce joueur ne peut pas rejoindre une Ã©quipe avant cela'
+  inTeam: '&4Ce joueur n''appartient pas Ã  une Ã©quipe'
+  leave:
+    success: '&6Ce joueur a quittÃ© cette Ã©quipe'
+    notify: '&6Vous avez quittÃ© cette Ã©quipe'
+  demote:
+    notify: '&6Vous avez Ã©tÃ© rÃ©trogradÃ©'
+    success: '&6Ce joueur a Ã©tÃ© rÃ©trogradÃ©'
+    min: '&4Ce joueur ne peut plus Ãªtre rÃ©trogradÃ©'
+    maxAdmins: '&4Cette Ã©quipe a dÃ©jÃ  atteint le nombre maximal d''administrateurs,
+      supprimez-en un avant de rÃ©trograder ce joueur'
+  promote:
+    max: '&6Ce joueur est dÃ©jÃ  au rang maximum'
+    notify: '&6Vous avez Ã©tÃ© promu'
+    success: '&6Ce joueur a Ã©tÃ© promu'
+    owner: '&6Il est configurÃ© que les Ã©quipes ne peuvent avoir qu''un seul propriÃ©taire,
+      utilisez &b/teama setowner <joueur> &6pour dÃ©finir le joueur en tant que propriÃ©taire'
+    maxAdmins: '&4Cette Ã©quipe a dÃ©jÃ  atteint le nombre maximum d''administrateurs,
+      supprimez-en un avant de promouvoir ce joueur'
+    maxOwners: '&4Cette Ã©quipe a dÃ©jÃ  atteint le nombre maximum de propriÃ©taires,
+      supprimez-en un avant de promouvoir ce joueur'
+  setowner:
+    already: '&4Ce joueur est dÃ©jÃ  propriÃ©taire'
+    nonotify: '&6Vous n''Ãªtes plus propriÃ©taire de l''Ã©quipe'
+    success: '&6Ce joueur est le nouveau propriÃ©taire de l''Ã©quipe'
+    notify: '&6Vous Ãªtes maintenant propriÃ©taire de votre Ã©quipe'
+  warps:
+    none: '&4Cette Ã©quipe n''a dÃ©fini aucun point de tÃ©lÃ©portation'
+  purge:
+    confirm: '&6ExÃ©cutez cette commande dans les 10 prochaines secondes pour confirmer,
+      &4CETTE ACTION NE PEUT PAS ÃŠTRE ANNULÃ‰E ET RÃ‰INITIALISERA LES SCORES DE TOUTES
+      LES Ã‰QUIPES'
+    success: '&6Les Ã©quipes ont Ã©tÃ© rÃ©initialisÃ©es'
+  score:
+    tooSmall: '&4Le score doit Ãªtre supÃ©rieur Ã  0'
+    success: '&6Le score de cette Ã©quipe a Ã©tÃ© modifiÃ©'
+  bal:
+    toSmall: '&4Le solde doit Ãªtre supÃ©rieur Ã  0'
+    success: '&6Le solde de cette Ã©quipe a Ã©tÃ© modifiÃ©'
+  update: '&4Une nouvelle version de AGX Clans est disponible, mettez Ã  jour ici
+    : https://www.spigotmc.org/resources/better-teams.17129/'
+  disband:
+    success: '&6Cette Ã©quipe a Ã©tÃ© dissoute avec succÃ¨s'
+  color:
+    success: '&6La couleur de cette Ã©quipe a Ã©tÃ© modifiÃ©e'
+  chest:
+    claim:
+      success: '&6Vous avez revendiquÃ© ce coffre au nom de l''Ã©quipe'
+    remove:
+      success: '&6Vous avez supprimÃ© la revendication de ce coffre avec succÃ¨s'
+      notClaimed: '&4Aucune Ã©quipe n''a revendiquÃ© ce coffre'
+    all:
+      success: '&6Toutes les revendications ont Ã©tÃ© supprimÃ©es pour cette Ã©quipe'
+    disable:
+      already: '&4Les revendications de coffre sont dÃ©jÃ  dÃ©sactivÃ©es'
+      success: '&6La revendication de coffre a Ã©tÃ© dÃ©sactivÃ©e'
+    disabled:
+      bc: '&6&lTous les coffres revendiquÃ©s peuvent Ãªtre ouverts'
+    enable:
+      already: '&4Les revendications de coffre sont dÃ©jÃ  activÃ©es'
+      success: '&6La revendication de coffre a Ã©tÃ© activÃ©e'
+    enabled:
+      bc: '&6&lTous les coffres revendiquÃ©s sont verrouillÃ©s'
+  teleport:
+    success: '&6Tous les membres en ligne de cette Ã©quipe ont Ã©tÃ© tÃ©lÃ©portÃ©s'
+    noWorld: '&4Monde spÃ©cifiÃ© introuvable'
+    all:
+      success: '&6Tous les membres en ligne de toutes les Ã©quipes ont Ã©tÃ© tÃ©lÃ©portÃ©s'
+      home:
+        success: '&6Tous les membres en ligne de toutes les Ã©quipes avec une base
+          ont Ã©tÃ© tÃ©lÃ©portÃ©s'
+    player:
+      success: '&6Ce joueur a Ã©tÃ© tÃ©lÃ©portÃ©'
+  versiononline: '&6Mode En ligne: &b{0}'
+  versionplayers: '&6Nombre de joueurs: &b{0}'
+  setwarp:
+    success: '&6Ce warp a Ã©tÃ© dÃ©fini'
+    max: "&6Cette Ã©quipe a dÃ©jÃ  atteint le nombre maximum de warps"
+  ally:
+    same: '&4Vous ne pouvez pas faire dâ€™une Ã©quipe une alliÃ©e dâ€™elle-mÃªme'
+    already: '&4Ces Ã©quipes sont dÃ©jÃ  alliÃ©es'
+    success: '&6Ces deux Ã©quipes sont maintenant alliÃ©es'
+  neutral:
+    same: '&4You cannot enter the same team twice'
+    not: '&4Ces Ã©quipes ne sont pas alliÃ©es'
+    success: '&6Ces Ã©quipes ne sont plus alliÃ©es'
+  import:
+    fail: '&4L''''importation des messages a Ã©chouÃ©, vÃ©rifiez que la console ne contient
+      pas d''''erreurs'
+    success: '&6Les messages ont Ã©tÃ© importÃ©s avec succÃ¨s'
+nametag:
+  syntax: '&6&l{0}&r '
+holo:
+  leaderboard: '&6Classement'
+  syntax: '&6{0}: &b{1}'
+  msyntax: '&6{0}: &b{1} $'
+top:
+  leaderboard: '&6Classement'
+  syntax: '&b{0}: &6{1} &7({2})'
+  divide: '&f...'
+baltop:
+  leaderboard: '&6Classement'
+  syntax: '&b{0}: &6{1} &7({2})'
+  divide: '&f...'
+spy:
+  stop: '&6Vous n''espionnez plus les messages de l''Ã©quipe'
+  start: '&6Vous espionnez maintenant les messages de l''Ã©quipe'
+  team: '&7[&b{0}&7]&f{1}&f: {2}'
+  ally: '&7[&d{0}&7]&f{1}&f: {2}'
+uclaim:
+  team: '&4Vous devez faire partie d''une Ã©quipe pour crÃ©er une revendication'
+  member: '&4Vous ne pouvez pas quitter la revendication de votre Ã©quipe'
+  kick: '&4Vous ne pouvez pas expulser les membres de votre propre Ã©quipe de votre
+    revendication'
+  ban: '&4Vous ne pouvez pas bannir les membres de votre propre Ã©quipe de votre revendication'
+  dissolve: '&4Votre Ã©quipe a Ã©tÃ© dissoute, donc votre revendication a Ã©tÃ© supprimÃ©e'
+help:
+  description: Afficher et modifier la description de votre Ã©quipe
+  ban: Bannit le joueur spÃ©cifiÃ© de votre Ã©quipe
+  home: Vous tÃ©lÃ©porte Ã  la maison de votre Ã©quipe
+  help: Afficher cette page d'aide
+  promote: Promouvoir le joueur spÃ©cifiÃ© au sein de votre Ã©quipe
+  demote: RÃ©trograder le joueur spÃ©cifiÃ© au sein de votre Ã©quipe
+  unban: DÃ©bannit le joueur spÃ©cifiÃ© de votre Ã©quipe
+  kick: Exclure ce joueur de votre Ã©quipe
+  leave: Quitter votre Ã©quipe actuelle
+  chat: Envoyer un message uniquement Ã  votre Ã©quipe
+  name: Afficher et modifier le nom de votre Ã©quipe
+  sethome: DÃ©finir la maison de votre Ã©quipe
+  create: CrÃ©er une Ã©quipe avec le nom spÃ©cifiÃ©
+  invite: Inviter le joueur spÃ©cifiÃ© dans votre Ã©quipe
+  disband: Dissoudre votre Ã©quipe actuelle
+  open: Basculer si l'Ã©quipe est uniquement sur invitation
+  info: Afficher des informations sur le joueur / l'Ã©quipe spÃ©cifiÃ©(e)
+  color: Changer la couleur de votre Ã©quipe
+  deposit: DÃ©poser de l'argent dans le solde de l'Ã©quipe
+  bal: Voir le solde de votre Ã©quipe
+  withdraw: Retirer de l'argent du solde de l'Ã©quipe
+  title: Changer le titre de ce joueur au sein de l'Ã©quipe
+  top: Voir les meilleures Ã©quipes
+  rank: Voir le classement d'une Ã©quipe
+  join: Rejoindre l'Ã©quipe spÃ©cifiÃ©e
+  delhome: Supprimer la maison de votre Ã©quipe
+  ally: UtilisÃ© pour demander une alliance avec une autre Ã©quipe
+  neutral: Supprimer les alliÃ©s et rejeter les demandes d'alliance
+  allychat: Envoyer un message uniquement Ã  vos alliÃ©s
+
+
+
+  echest: Voir l'ender chest de votre team
+  setwarp: DÃ©finir un point de tÃ©lÃ©portation pour le reste de votre team
+  warps: Voir la liste des points de tÃ©lÃ©portation de votre team
+  rankup: Faire monter votre team en grade pour obtenir plus d'avantages
+  tag: DÃ©finir le tag de votre team
+  delwarp: Supprimer ce point de tÃ©lÃ©portation de votre team
+  pvp: Activer/DÃ©sactiver si le PvP est activÃ© pour votre team
+  baltop: Voir les teams les plus riches
+  list: Obtenir une liste de toutes les teams sur le serveur
+  warp: Se tÃ©lÃ©porter Ã  un emplacement dÃ©fini par votre team
+  header: '&6---- &bAide AGX Clans &6----'
+  footer: '&6---- &bPage {0}/{1} - /{2} help <page> &6----'
+command:
+  create: create
+  leave: leave
+  disband: disband
+  description: description
+  invite: invite
+  join: join
+  name: name
+  open: open
+  info: info
+  kick: kick
+  promote: promote
+  demote: demote
+  home: home
+  sethome: sethome
+  ban: ban
+  unban: unban
+  chat: chat
+  color: color
+  title: title
+  top: top
+  baltop: baltop
+  rank: rank
+  delhome: delhome
+  ally: ally
+  neutral: neutral
+  allychat: allychat
+  list: list
+  warp: warp
+  setwarp: setwarp
+  delwarp: delwarp
+  warps: warps
+  echest: echest
+  rankup: rankup
+  tag: tag
+  pvp: pvp
+  claim: claim
+  remove: remove
+  removeall: removeall
+  chest: chest
+  reload: reload
+  chatspy: chatspy
+  version: version
+  purge: purge
+  setrank: setrank
+  add: add
+  set: set
+  score: score
+  enableclaims: enableclaims
+  disableclaims: disableclaims
+  teleport: teleport
+  money: money
+  deposit: dÃ©poser
+  bal: solde
+  withdraw: retirer
+  check: check
+  debug: debug
+  importmessages: importmessages
+helpArg:
+  delhome: ''
+  echest: ''
+  color: <code couleur>
+  allychat: '[message]'
+  description: '[description]'
+  setwarp: <Nom> [Mot de passe]
+  title: '[Joueur/moi] [Titre]'
+  bal: ''
+  ban: <Joueur>
+  promote: <Joueur>
+  warps: ''
+  top: ''
+  ally: <team>
+  rankup: ''
+  leave: ''
+  sethome: ''
+  create: <name> [tag]
+  rank: '[Ã©quipe]'
+  join: <Ã©quipe>
+  tag: '[tag]'
+  disband: ''
+  info: '[Ã©quipe/Joueur]'
+  delwarp: <Nom> [Mot de passe]
+  chest: ''
+  neutral: <Ã©quipe>
+  pvp: ''
+  baltop: ''
+  list: '[page]'
+  home: ''
+  help: ''
+  unban: <Joueur>
+  demote: <Joueur>
+  kick: <Joueur>
+  chat: '[message]'
+  name: <Nom>
+  deposit: <QuantitÃ©>
+  invite: <Joueur>
+  open: ''
+  warp: <Nom>
+  withdraw: <QuantitÃ©>
+

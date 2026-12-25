@@ -1,27 +1,27 @@
-<?xml version="1.0" encoding="UTF-8"?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>org.aegox.plugins</groupId>
-    <artifactId>betterteams-parent</artifactId>
+    <artifactId>agxclans-parent</artifactId>
     <version>5.2.0</version>
     <packaging>pom</packaging>
 
-    <name>BetterTeams</name>
+    <name>AGX Clans</name>
     <description>Sistema de equipos/clanes para Minecraft - Paquete org.aegox.plugins</description>
-    <url>https://github.com/aegox/BetterTeams</url>
+    <url>https://github.com/aegox-org/agx_clans</url>
 
     <modules>
-        <module>BetterTeams</module>
+        <module>agxclans</module>
         <module>extensions</module>
     </modules>
 
     <scm>
-        <connection>scm:git:git://github.com/aegox/BetterTeams.git</connection>
-        <developerConnection>scm:git:ssh://github.com:aegox/BetterTeams.git</developerConnection>
-        <url>http://github.com/aegox/BetterTeams/tree/master</url>
+        <connection>scm:git:git://github.com/aegox/AGX Clans.git</connection>
+        <developerConnection>scm:git:ssh://github.com:aegox/AGX Clans.git</developerConnection>
+        <url>http://github.com/aegox/AGX Clans/tree/master</url>
     </scm>
 
     <developers>
@@ -157,7 +157,8 @@
         <repository>
             <id>github</id>
             <name>GitHub Apache Maven Packages</name>
-            <url>https://maven.pkg.github.com/aegox/BetterTeams</url>
+            <url>https://maven.pkg.github.com/aegox/AGX Clans</url>
         </repository>
     </distributionManagement>
 </project>
+

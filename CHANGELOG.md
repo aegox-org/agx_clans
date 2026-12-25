@@ -1,4 +1,4 @@
-# Changelog
+﻿# Changelog
 
 All notable changes to this project will be documented in this file against their release version.
 
@@ -72,7 +72,7 @@ so fast
 * Updated Polish Translations - Kuszaa
 * Updated Mexican Spanish Translations - CR4I5, hallaquin
 
-Thank you all for the contributions, you are helping make BetterTeams accessible to many more
+Thank you all for the contributions, you are helping make AGX Clans accessible to many more
 people!
 
 *I want to add my apologies for getting so far behind on submitted community translations*
@@ -130,14 +130,14 @@ in `config.yml`
   previously possible, there
   is a new `getMessageType()` field added to the events to trace which is used
 * Added API call to allow registering of custom admin commands, See the wiki page for info
-* Added a `PostBetterTeamsReloadEvent` so plugins can detect when BetterTeams has been reloaded.
+* Added a `PostAGX ClansReloadEvent` so plugins can detect when AGX Clans has been reloaded.
 
 ## 5.0.0
 
 This is a major release which includes several breaking changes for the API
 
-Introducing BetterTeams Extensions, Created by LpMind, these allow additional features to be added
-to BetterTeams
+Introducing AGX Clans Extensions, Created by LpMind, these allow additional features to be added
+to AGX Clans
 separate to the core plugin. Some existing features such as LuckPerms contexts, Discord integration
 and zKoth
 integration have already been moved to this new system, see the features section of the changelog
@@ -145,7 +145,7 @@ for more info.
 
 The minimum supported version of minecraft after this release is 1.21, support for all previous
 versions has been
-dropped. This was a difficult decision to make, but as less than 4% of BetterTeams users use older
+dropped. This was a difficult decision to make, but as less than 4% of AGX Clans users use older
 versions the decision
 was made to significantly simplify the development and testing process. Along with this change, the
 minimum supported
@@ -155,47 +155,47 @@ an impact.
 
 ### Features
 
-* Added an Extensions system to BetterTeams where individual extensions are now packaged in their
+* Added an Extensions system to AGX Clans where individual extensions are now packaged in their
   own file like
   Extensions - Credit lpMind
     * This includes a comprehensive new section of
-      the [wiki dedicated to browsing extensions](https://betterteams.booksaw.dev/extensions)
+      the [wiki dedicated to browsing extensions](https://AGX Clans.booksaw.dev/extensions)
     * To add an extension to your server, simply add the jar file to the
-      `./plugins/betterTeams/extensions` folder
+      `./plugins/AGX Clans/extensions` folder
 * Added a `noTeleport` config option, which when enabled will display coordinates in chat rather
   than teleporting the
-  player ([#662](https://github.com/booksaw/BetterTeams/issues/662))
+  player ([#662](https://github.com/booksaw/AGX Clans/issues/662))
 * Added Simplified Chinese - Credit
-  Minecraft0122 ([#907](https://github.com/booksaw/BetterTeams/issues/907))
+  Minecraft0122 ([#907](https://github.com/booksaw/AGX Clans/issues/907))
 
 ### Improvements
 
-* Added %betterteams_moneyshort% placeholder for money formatted
-  50.0k ([#590](https://github.com/booksaw/BetterTeams/issues/590))
-* Balance formatting changes: ([#395](https://github.com/booksaw/BetterTeams/issues/395))
+* Added %AGX Clans_moneyshort% placeholder for money formatted
+  50.0k ([#590](https://github.com/booksaw/AGX Clans/issues/590))
+* Balance formatting changes: ([#395](https://github.com/booksaw/AGX Clans/issues/395))
     * Added a config option `useShortMoney`, which when enabled will always use shorthand balances,
       i.e. 50.0k
     * Added a config option `moneyDecimalPlaces` to configure how many decimal places are displayed
       for money
-* Added some additional information to some BetterTeams messages (will not automatically update
+* Added some additional information to some AGX Clans messages (will not automatically update
   individual server files)
 * Added further warnings when disbanding a
-  team ([#901](https://github.com/booksaw/BetterTeams/issues/901))
-* Added 2 new placeholders, %betterteams_colorname% and %betterteams_anchor% - Credit Just Lime
+  team ([#901](https://github.com/booksaw/AGX Clans/issues/901))
+* Added 2 new placeholders, %AGX Clans_colorname% and %AGX Clans_anchor% - Credit Just Lime
 * Added support for Offline Players in placeholders - Credit Just Lime
 
 ### Bug Fixes
 
 * Fixed a missing usage of the SQL database connection
-  config ([#927](https://github.com/booksaw/BetterTeams/issues/927))- Credit lpMind
+  config ([#927](https://github.com/booksaw/AGX Clans/issues/927))- Credit lpMind
 * Removed a potential duplication glitch with team echests
 * Fixed a problem which caused the es_mx translation file to fail to
-  load ([#913](https://github.com/booksaw/BetterTeams/issues/913))
+  load ([#913](https://github.com/booksaw/AGX Clans/issues/913))
 * Fixed permission error with /teama delwarp
 * Fixed a possible NullPointerException with the getOfflinePlayer
-  method ([#993](https://github.com/booksaw/BetterTeams/issues/993))
+  method ([#993](https://github.com/booksaw/AGX Clans/issues/993))
 * Fixed an issue where players team names were not being updated in some cases in the TAB
-  menu ([#902](https://github.com/booksaw/BetterTeams/issues/902))
+  menu ([#902](https://github.com/booksaw/AGX Clans/issues/902))
 * Fixed an issue where chat formatting was not correctly being reset when a color code was found
 
 ### API Changes
@@ -204,26 +204,27 @@ an impact.
 * Added a way for the API to access and update a teams banned list - Credit Just Lime
 * Removed Deprecated methods and classes from the API
     * Removed PrePurgeEvent,
-      use [PurgeEvent](https://betterteams.booksaw.dev/apidocs/com/booksaw/betterTeams/customEvents/PurgeEvent.html)
+      use [PurgeEvent](https://AGX Clans.booksaw.dev/apidocs/com/booksaw/AGX Clans/customEvents/PurgeEvent.html)
       instead
     * Removed TeamPreMessageEvent,
       replace usages
-      with [TeamSendMessageEvent](https://betterteams.booksaw.dev/apidocs/com/booksaw/betterTeams/customEvents/TeamSendMessageEvent.html)
+      with [TeamSendMessageEvent](https://AGX Clans.booksaw.dev/apidocs/com/booksaw/AGX Clans/customEvents/TeamSendMessageEvent.html)
     * Removed TeamMessageEvent,
       replace usages
-      with [PostTeamSendMessageEvent](https://betterteams.booksaw.dev/apidocs/com/booksaw/betterTeams/customEvents/post/PostTeamSendMessageEvent.html)
+      with [PostTeamSendMessageEvent](https://AGX Clans.booksaw.dev/apidocs/com/booksaw/AGX Clans/customEvents/post/PostTeamSendMessageEvent.html)
     * Removed Team.getTeamList() as it no longer provides accurate results for all storage classes
     * Removed Team.getClamingTeam() due to the typo, please
       replace usages
-      with [Team.getClaimingTeam()](https://betterteams.booksaw.dev/apidocs/com/booksaw/betterTeams/Team.html#getClaimingTeam(org.bukkit.Location))
+      with [Team.getClaimingTeam()](https://AGX Clans.booksaw.dev/apidocs/com/booksaw/AGX Clans/Team.html#getClaimingTeam(org.bukkit.Location))
     * Removed Team.removeAlly(UUID),
       replace usages
-      with [Team.becomeNeutral(UUID, boolean)](https://betterteams.booksaw.dev/apidocs/com/booksaw/betterTeams/Team.html#becomeNeutral(java.util.UUID,boolean))
+      with [Team.becomeNeutral(UUID, boolean)](https://AGX Clans.booksaw.dev/apidocs/com/booksaw/AGX Clans/Team.html#becomeNeutral(java.util.UUID,boolean))
     * Removed Team.removeAlly(Team), replace usages
-      with [Team.becomeNeutral(Team, boolean)](https://betterteams.booksaw.dev/apidocs/com/booksaw/betterTeams/Team.html#becomeNeutral(com.booksaw.betterTeams.Team,boolean))
+      with [Team.becomeNeutral(Team, boolean)](https://AGX Clans.booksaw.dev/apidocs/com/booksaw/AGX Clans/Team.html#becomeNeutral(com.booksaw.AGX Clans.Team,boolean))
     * Removed Team.getRequests in favour
-      of [Team.getAllyRequests()](https://betterteams.booksaw.dev/apidocs/com/booksaw/betterTeams/Team.html#getAllyRequests())
+      of [Team.getAllyRequests()](https://AGX Clans.booksaw.dev/apidocs/com/booksaw/AGX Clans/Team.html#getAllyRequests())
     * Removed MessageManager.format(String, Object...) in favour
-      of [StringUtil.setPlaceholders(String, Object...)](https://betterteams.booksaw.dev/apidocs/com/booksaw/betterTeams/util/StringUtil.html#setPlaceholders(java.lang.String,java.lang.Object...))
+      of [StringUtil.setPlaceholders(String, Object...)](https://AGX Clans.booksaw.dev/apidocs/com/booksaw/AGX Clans/util/StringUtil.html#setPlaceholders(java.lang.String,java.lang.Object...))
 * Added automatically generated Javadocs
-  a [new section of the BetterTeams Wiki](https://betterteams.booksaw.dev/apidocs/index.html)
+  a [new section of the AGX Clans Wiki](https://AGX Clans.booksaw.dev/apidocs/index.html)
+

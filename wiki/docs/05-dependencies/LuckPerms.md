@@ -1,6 +1,6 @@
-# LuckPerms Integration
+﻿# LuckPerms Integration
 
-BetterTeams can hook into the [LuckPerms](https://luckperms.net/) permission plugin to provide dynamic **contexts**.  
+AGX Clans can hook into the [LuckPerms](https://luckperms.net/) permission plugin to provide dynamic **contexts**.  
 This is an extremely powerful feature that allows you to grant permissions to players based on their live team data.
 
 ---
@@ -14,7 +14,7 @@ For example, you could create a permission that only applies if a player is the 
 
 ## Available Contexts
 
-BetterTeams provides the following contexts (all keys start with `bt_`):
+AGX Clans provides the following contexts (all keys start with `bt_`):
 
 | Context Key                   | Description                                                                 | Example Value(s)                       |
 |-------------------------------|-----------------------------------------------------------------------------|----------------------------------------|
@@ -25,9 +25,9 @@ BetterTeams provides the following contexts (all keys start with `bt_`):
 | `bt_rank`                     | The player's rank within their team.                                        | From Language file (e.g., `owner`)     |
 | `bt_teamchat`                 | Current chat mode the player is using.                                      | From Language file (e.g., `Team Chat`) |
 | `bt_level`                    | The current level of the player's team.                                     | `1`, `2`, `3`, ...                     |
-| `bt_positionscore`            | The team's rank on the score leaderboard.                                   | `1`, `2`, `3`, …                       |
-| `bt_positionbal`              | The team's rank on the balance leaderboard.                                 | `1`, `2`, `3`, …                       |
-| `bt_positionmembers`          | The team's rank on the member-count leaderboard.                            | `1`, `2`, `3`, …                       |
+| `bt_positionscore`            | The team's rank on the score leaderboard.                                   | `1`, `2`, `3`, â€¦                       |
+| `bt_positionbal`              | The team's rank on the balance leaderboard.                                 | `1`, `2`, `3`, â€¦                       |
+| `bt_positionmembers`          | The team's rank on the member-count leaderboard.                            | `1`, `2`, `3`, â€¦                       |
 
 ---
 
@@ -47,3 +47,4 @@ Some context values are configurable in your language files. The values are sour
 
 If you customize these placeholder values, the contexts will use your new values.
 :::
+

@@ -1,4 +1,4 @@
----
+﻿---
 sidebar_position: 7
 ---
 
@@ -37,8 +37,8 @@ This is an exert of config.yml.
 # This is a list of commands which are run by the console before a purge occurs
 # A purge is where all teams scores are reset to 0
 # If this is left blank, no commands will be run before a purge occurs
-# You can use placeholders from placeholder API, though the player is set to be null (so things like %betterteams_team% will not work) 
-#    the main reason for the placeholders is so you can use %betterteams_score_{rank}% to refrence a player on the leaderboard
+# You can use placeholders from placeholder API, though the player is set to be null (so things like %AGX Clans_team% will not work) 
+#    the main reason for the placeholders is so you can use %AGX Clans_score_{rank}% to refrence a player on the leaderboard
 #
 # Possible values: [Any command valid on your server]
 purgeCommands:
@@ -62,7 +62,7 @@ autoPurge:
 spamThreshold: 60
 
 # MAKE SURE YOU READ SPAM THRESHOLD COMMENTS ABOVE
-# If something happens on your server you want to influence score is not listed below, make a request for it here: https://github.com/booksaw/BetterTeams/issues/new/choose
+# If something happens on your server you want to influence score is not listed below, make a request for it here: https://github.com/booksaw/AGX Clans/issues/new/choose
 
 # Score changes for when a player dies
 events:
@@ -80,3 +80,4 @@ events:
 # Possible values: [Any whole number]
 minScore: 0
 ```
+

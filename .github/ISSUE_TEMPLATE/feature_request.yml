@@ -1,4 +1,4 @@
-name: Feature request
+﻿name: Feature request
 description: Suggest an idea for this project
 title: "[FEATURE]"
 labels: [ "enhancement (uncategorised)" ]
@@ -8,11 +8,11 @@ body:
   - type: markdown
     attributes:
       value: |-
-        Thank you for taking the time to suggest ways to improve BetterTeams
+        Thank you for taking the time to suggest ways to improve AGX Clans
         
         Please keep in your consideration this plugin is mainly developed by a single person, there are other contributors (link below) too 
         This simply means features may take some time to be added particually if they are larger.
-        Plugin contributors: https://github.com/booksaw/BetterTeams/graphs/contributors
+        Plugin contributors: https://github.com/booksaw/AGX Clans/graphs/contributors
         
         Please note if your feature request is releated to another premium plugin there may be more difficulties in adding that feature, as I would need to gain access to the plugin
         
@@ -37,4 +37,5 @@ body:
       options:
         - label: I understand
           required: true
+
 

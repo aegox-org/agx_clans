@@ -1,4 +1,4 @@
-name: Validate Javadocs
+﻿name: Validate Javadocs
 
 on:
   push:
@@ -24,4 +24,5 @@ jobs:
           cache: 'maven'
 
       - name: Generate Javadocs
-        run: mvn -pl BetterTeams javadoc:javadoc -Pjavadocs
+        run: mvn -pl agxclans javadoc:javadoc -Pjavadocs
+

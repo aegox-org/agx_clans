@@ -1,10 +1,10 @@
----
+﻿---
 sidebar_position: 10
 ---
 
 # Extensions Translation support
 
-The extensions system includes support for all of the BetterTeams translation management system. This includes:
+The extensions system includes support for all of the AGX Clans translation management system. This includes:
 * Configuration of selected language, to allow for community translations
 * Automatic fallback to english if a translation is missing from other languages
 * Automatically adding new messages as they become available
@@ -13,7 +13,7 @@ The extensions system includes support for all of the BetterTeams translation ma
 
 ## Getting messages using the message manager system
 
-The default `getMessages()` function is provided by the BetterTeamsExtension class, which is the main class of your 
+The default `getMessages()` function is provided by the AGX ClansExtension class, which is the main class of your 
 extension. 
 
 ### Get
@@ -78,7 +78,7 @@ Result: `Steve joined team Warriors!`
 ## Adding new messages & Translations
 
 To add new messages, simply add the message to your extensions `messages.yml` file, in the same directory as the 
-`extensions.yml` file. BetterTeams will proceed to automatically detect the changes, and add them to the users files!
+`extensions.yml` file. AGX Clans will proceed to automatically detect the changes, and add them to the users files!
 
 To add additional translations just add a new file in your maven resources directory named after the language code (i.e. 
 de for German), the same directory as the `messages.yml` file, it comes with all the same management and processing of 

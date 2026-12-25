@@ -1,5 +1,5 @@
-name: ZKothExtension
+﻿name: ZKothExtension
 version: ${project.version}
 author: booksaw
-main: com.booksaw.betterTeams.extensions.zkoth.ZKothExtension
+main: com.booksaw.AGX Clans.extensions.zkoth.ZKothExtension
 plugin-depend: [ ZKoth ]

@@ -1,4 +1,4 @@
-This file is used to track the change log for each release version, first version where the change log is used: 3.0.7. This file is used so nothing is missed out of the change log on a new update. 
+﻿This file is used to track the change log for each release version, first version where the change log is used: 3.0.7. This file is used so nothing is missed out of the change log on a new update. 
 This will also be reviewed once an update is released to ensure that the plugin description page is updated. 
 
 3.0.7:
@@ -9,23 +9,23 @@ Added bStats to log anonymous data about plugin usage
 Added an option for teams to have money associated with them (using vault) 
 
 Improvements:
-Added a permission node for displaying team name: 'betterteams.teamName'
+Added a permission node for displaying team name: 'AGX Clans.teamName'
 It is now configurable if the team name is displayed as a prefix or a suffix.
 Added placeholders for score and balance
 
 Bug Fixes: 
-Fixed the commands /team promote and /team demote: (https://github.com/booksaw/BetterTeams/issues/3)
-Fixed problem with all scoreboards being overtaken by the plugin scoreboard: (https://github.com/booksaw/BetterTeams/issues/2)
+Fixed the commands /team promote and /team demote: (https://github.com/booksaw/AGX Clans/issues/3)
+Fixed problem with all scoreboards being overtaken by the plugin scoreboard: (https://github.com/booksaw/AGX Clans/issues/2)
 
 
 3.0.8
 Improvements:
 /teama reload works under more circumstances
-Team prefix can is editable in messages.yml (https://github.com/booksaw/BetterTeams/issues/6)
+Team prefix can is editable in messages.yml (https://github.com/booksaw/AGX Clans/issues/6)
 /team chat messages can now be logged to the console
 
 Bug Fixes: 
-Fixed team chat priority issue (https://github.com/booksaw/BetterTeams/issues/5)
+Fixed team chat priority issue (https://github.com/booksaw/AGX Clans/issues/5)
 
 3.0.9
 Features: 
@@ -41,7 +41,7 @@ Added /teama version to view the plugin version
 Added /teama home <team> to teleport to a teams home
 
 Improvements:
-Added a placeholder for team rank (%betterteams_rank%)
+Added a placeholder for team rank (%AGX Clans_rank%)
 Players rank in team is now displayed in team chat (via '*' for admins and '**' for owners). This can be changed or disabled in messages.yml
 Separated the permission nodes for /team unban, /team sethome and /team demote from other commands. 
 Added an option to disable toggeling team chat, this should be used if your chat manager is not detecting messages to team chats are cancelled from the main chat
@@ -55,7 +55,7 @@ Fixed a bug where tridents could still be used to damage team members.
 Bug Fixes:
 Fixed a problem where errors are logged to console when holographic displays is not on the server
 Fixed /team color permission problem 
-Fixed a problem with the placeholder %betterteams_rank%
+Fixed a problem with the placeholder %AGX Clans_rank%
 
 
 3.1.0
@@ -81,7 +81,7 @@ Added admin commands:
 
 Improvements:
 Commands and cooldowns only activate if the command is successful
-Added placeholder %betterteams_color% to use the team color
+Added placeholder %AGX Clans_color% to use the team color
 Improved help message if a command is invalid
 Team color displays when the team name is being displayed below the players name
 Command cost is now by default taken from the team balance (this can be changed in team.yml) 
@@ -117,10 +117,10 @@ Improvements:
 Improved BelowNameChangeEvent backend
 tab complete for /team color is now lower case
 Commands which require a team name are no longer case sensitive
-use %betterteams_teamscore_{rank}) to get the team name of the team with that rank
+use %AGX Clans_teamscore_{rank}) to get the team name of the team with that rank
 
 Bug Fixes: 
-Fixed a bug with formatted strings missing %s (https://github.com/booksaw/BetterTeams/issues/20)
+Fixed a bug with formatted strings missing %s (https://github.com/booksaw/AGX Clans/issues/20)
 
 3.1.3
 Features: 
@@ -128,8 +128,8 @@ Score will decrease a configurable amount on player death
 Admins will now be notified when a plugin update is released on spigot
 
 Bug Fixes: 
-Fixed bug where team nametag was not removed when a player left the team (https://github.com/booksaw/BetterTeams/issues/22)
-Fixed a bug where invites were not invalidated once a player joins a team (https://github.com/booksaw/BetterTeams/issues/23)
+Fixed bug where team nametag was not removed when a player left the team (https://github.com/booksaw/AGX Clans/issues/22)
+Fixed a bug where invites were not invalidated once a player joins a team (https://github.com/booksaw/AGX Clans/issues/23)
 
 3.1.4
 Improvements:
@@ -153,23 +153,23 @@ Fixed bug with chat colors not being correctly recognised
 Features:
 - Added chest claiming
 Added commands:
-- /team chest claim - Used to claim a given chest (betterteams.chest.claim) 
-- /team chest remove - Used to remove a claim from a chest (betterteams.chest.remove)
-- /team chest removeall - Used to remove all chest claims from that team (betterteams.chest.removeall)
+- /team chest claim - Used to claim a given chest (AGX Clans.chest.claim) 
+- /team chest remove - Used to remove a claim from a chest (AGX Clans.chest.remove)
+- /team chest removeall - Used to remove all chest claims from that team (AGX Clans.chest.removeall)
 Added admin commands:
-- /teama chest claim <team> - Used to claim a chest for the given team (betterteams.admin.chest.claim)
-- /teama chest remove - Used to remove the claim on the chest, regardless of team (betterteams.admin.chest.remove)
-- /teama chest removeall <team> - Used to remove all (betterteams.admin.chest.removeall)
+- /teama chest claim <team> - Used to claim a chest for the given team (AGX Clans.admin.chest.claim)
+- /teama chest remove - Used to remove the claim on the chest, regardless of team (AGX Clans.admin.chest.remove)
+- /teama chest removeall <team> - Used to remove all (AGX Clans.admin.chest.removeall)
 
 3.1.8:
 Features: 
-- Added new placeholder (%betterteams_teamscoreno_<rank>%) which can be used to display the score of the team at that position in the leaderboard
+- Added new placeholder (%AGX Clans_teamscoreno_<rank>%) which can be used to display the score of the team at that position in the leaderboard
 - Placeholders from placeholder API can now be used in messages.yml
 - Added admin commands to enable and disable chest claim for a period of time (/teama chest disableclaims, /teama chest enableclaims)
 
 Bug Fixes: 
-- /team neutral double message (https://github.com/booksaw/BetterTeams/issues/32)  
-- Fixed multiple typos within messages.yml (https://github.com/booksaw/BetterTeams/issues/31)
+- /team neutral double message (https://github.com/booksaw/AGX Clans/issues/32)  
+- Fixed multiple typos within messages.yml (https://github.com/booksaw/AGX Clans/issues/31)
 - Fixed problem where the placeholder (teamscore) was not working correctly
 - Fixed problem with /team top
 
@@ -198,23 +198,23 @@ Improvements:
 
 Bug Fixes:
 - Fixed bypass on adding color codes to team names
-- Fixed bug causing team balance to be displayed incorrectly (https://github.com/booksaw/BetterTeams/issues/37)
+- Fixed bug causing team balance to be displayed incorrectly (https://github.com/booksaw/AGX Clans/issues/37)
 
 3.1.15: 
 Features: 
-- Teams can levelup for money or score to get perks (https://github.com/booksaw/BetterTeams/issues/44)
-- Configurable aliases for /team and /teama command (for example /clan) (https://github.com/booksaw/BetterTeams/issues/42)
-- Players can be referenced by @a and @p (https://github.com/booksaw/BetterTeams/issues/41)
-- Added spam killing prevention to stop score farming (https://github.com/booksaw/BetterTeams/issues/43)
+- Teams can levelup for money or score to get perks (https://github.com/booksaw/AGX Clans/issues/44)
+- Configurable aliases for /team and /teama command (for example /clan) (https://github.com/booksaw/AGX Clans/issues/42)
+- Players can be referenced by @a and @p (https://github.com/booksaw/AGX Clans/issues/41)
+- Added spam killing prevention to stop score farming (https://github.com/booksaw/AGX Clans/issues/43)
 	
 Improvements:
-- Full Polish translation is now avaliable (https://github.com/booksaw/BetterTeams/issues/48)
-- Added a way to use player name instead of player display name in team/ally chat (https://github.com/booksaw/BetterTeams/issues/49)
-- Added placeholder support for chat prefixing (https://github.com/booksaw/BetterTeams/issues/45)
-- Teams can be referenced by a player within them instead of just in commands (https://github.com/booksaw/BetterTeams/issues/41)
+- Full Polish translation is now avaliable (https://github.com/booksaw/AGX Clans/issues/48)
+- Added a way to use player name instead of player display name in team/ally chat (https://github.com/booksaw/AGX Clans/issues/49)
+- Added placeholder support for chat prefixing (https://github.com/booksaw/AGX Clans/issues/45)
+- Teams can be referenced by a player within them instead of just in commands (https://github.com/booksaw/AGX Clans/issues/41)
 
 Bug Fixes: 
-- Baltop Holo sorts after score not balance (https://github.com/booksaw/BetterTeams/issues/46)
+- Baltop Holo sorts after score not balance (https://github.com/booksaw/AGX Clans/issues/46)
 
 3.1.17
 Improvements: 
@@ -247,7 +247,7 @@ Bug fixes:
 - Fixed Config version wrong (#61)
 - Fixed maxWarps cannot be set to -1 
 - Fixed Team names above 5 characters lose space (#62)
-- Fixed Deleting betterteams does not remove scoreboard teams correctly (#60)
+- Fixed Deleting AGX Clans does not remove scoreboard teams correctly (#60)
 - Fixed /teama not working  (#56)
 
 3.1.20:
@@ -270,7 +270,7 @@ Improvements:
 Bug Fixes: 
 - Fixed a bug with causing team warps to break (#83)
 - Fixed bug causing team levelup to take money not score (#84)
-- Fixed a bug causing console spam when betterteams is initally installed (#79)
+- Fixed a bug causing console spam when AGX Clans is initally installed (#79)
 - Fixed a bug causing errors if a plyaer is not in a team with /teama score (#85) 
 - Lowered the chat priority to help support PremiumChat (#75) 
 - Fixed a problem with tags overwriting team colors (#81) 
@@ -287,8 +287,8 @@ Features:
 
 Improvements: 
 - Added two new placeholders
-	- %betterteams_tag% - For the team tag 
-	- %betterteams_displayname% - For the display name of the team (#99)
+	- %AGX Clans_tag% - For the team tag 
+	- %AGX Clans_displayname% - For the display name of the team (#99)
 - Added the option to prefix chat with team tag (#99)
 - Added a maxMove option to the config for teleport warmup (#97)
 - Added language tracking to bstats (#106)
@@ -360,7 +360,7 @@ Features:
 - Added translations for Catlan (#186)
 
 Bug Fixes: 
-- Fixed bug causing betterteams to not start if there is problems with teamStorage (#184)
+- Fixed bug causing AGX Clans to not start if there is problems with teamStorage (#184)
 - Fixed bug causing money to be taken from player balance even if their team has a max bank (#180)
 - Fixed bug causing echest changes to not save (#181) 
 - Fixed bug causing teams to disband incorrectly (#178 #190 #182 #187 #176 #177)
@@ -412,7 +412,7 @@ Bug Fixes:
 4.1.1: 
 
 Features: 
-- Added 8 new placeholders (https://betterteams.booksaw.dev/docs/dependencies/PlaceholderAPI) (#227)
+- Added 8 new placeholders (https://AGX Clans.booksaw.dev/docs/dependencies/PlaceholderAPI) (#227)
 - Added an option to make teamLimit permisison based
 
 Improvements: 
@@ -447,7 +447,7 @@ Bug Fixes:
 
 4.2.0
 Features: 
-- Added placeholders `%betterteams_members_<team>%` and `%betterteams_members_<team>_online%` (#249)
+- Added placeholders `%AGX Clans_members_<team>%` and `%AGX Clans_members_<team>_online%` (#249)
 - Added German support (#256)
 Bug Fixes:
 - Fixed contradictory comments (#253)
@@ -473,9 +473,9 @@ Features:
 Improvements
 - Added a teleport to player option in /teama teleport (#269)
 - Improved the output of /teama version to include more information (#296)
-- Added placeholder %betterteams_inteam% to identify if a player is in a team (#290) 
+- Added placeholder %AGX Clans_inteam% to identify if a player is in a team (#290) 
 - Added consistency on prefixing ally chat and team chat (#268)
-- Added some missing Traditional Chinese messages (credit: 花圃中的人偶)
+- Added some missing Traditional Chinese messages (credit: èŠ±åœƒä¸­çš„äººå¶)
 
 Bug Fixes: 
 - Fixed bug with players getting kicked out of teams when running /teama create (#292)
@@ -496,7 +496,7 @@ TODO (any TODO which is not specifically code), mainly used for reminders to upd
 4.3.2:
 
 Improvements:
-- Added placeholder %betterteams_title% (#300)
+- Added placeholder %AGX Clans_title% (#300)
 - Added pie chart to bstats to check storage type (#297)
 
 Bug Fixes: 
@@ -551,7 +551,7 @@ Bug Fixes:
 Features:
 - Updated to 1.19
 - Added 4 new placeholders for online and offline member lists (#346)
-- Added permission node `betterteams.chest.bypass` to bypass chest claims (#313)
+- Added permission node `AGX Clans.chest.bypass` to bypass chest claims (#313)
 
 Improvements: 
 - /team warp <team> now shows all warps created by that team (#351)
@@ -569,7 +569,7 @@ Features:
 - Added /teama money <set/add/remove> <balance> command (#365)
 
 Bug Fixes: 
-- Fixed bug where BetterTeams causes a server crash if the database connection times out (#360)
+- Fixed bug where AGX Clans causes a server crash if the database connection times out (#360)
 - Fixed bug where invalid storage files cause /team top and /team baltop to throw errors (#363)
 - TNT explosions caused by players on your own team will not cause damage
 - Do not send blank messages for the /team info command (#370)
@@ -669,7 +669,7 @@ Features:
 - Reworked placeholder system
   - Credit booksaw, SavageAvocado, Aeliios
   - Closes the issues: (#463 #451 #473 #442 #438 #389 #343 #399 #474 #470 #477)
-  - Check the Wiki page for more information (https://betterteams.booksaw.dev/docs/dependencies/PlaceholderAPI)
+  - Check the Wiki page for more information (https://AGX Clans.booksaw.dev/docs/dependencies/PlaceholderAPI)
 
 Bug Fixes: 
 - Fixed IllegalStateException blocking players from leaving teams (#475 476)
@@ -690,7 +690,7 @@ Features:
 - Added Czech translations - Credit xTomikk
 
 Bug Fixes: 
-- Added the missing %betterteams_inTeam% placeholder that was missed in the rework (#480 #479) - Credit AELLIOS (discord)
+- Added the missing %AGX Clans_inTeam% placeholder that was missed in the rework (#480 #479) - Credit AELLIOS (discord)
 - Fixed issue with all level placeholders not working as expexpected (#485 #484) - Credit AELLIOS (discord)
 - Fixed a memory leak in the SQL storage type (#488 #486) - Credit Dev0Louis (GitHub)
 - Fixed some issues with the conversion between YAML and SQL (#481) - Credit AELLIOS (discord)
@@ -746,7 +746,7 @@ Bug fixes:
 
 Features:
 - Updated Ultimate claims version supported to v2.0.1 (#496) - NOTE: Older versions of ultimate claims are no longer supported
-- Added new Events to the BetterTeams API - Credit EarthCow (#524)
+- Added new Events to the AGX Clans API - Credit EarthCow (#524)
 - Added an option to announce team joining, leaving and disbanding - Credit EarthCow (#541, #539)
 - Added placeholders to get members at a specific rank - Credit EarthCow (#542, #537)
 - Added /teama ally and /teama neutral (#523)
@@ -860,7 +860,7 @@ Bug Fixes:
 - Fixed player going offline during an invite period throwing errors (#654)
 - Added better null handling for /team top (#660)
 - Fixed issue with /team setwarp not removing price from team (#669)
-- Fixed an issue where betterteams messages were not getting the plugin prefix (#685)
+- Fixed an issue where AGX Clans messages were not getting the plugin prefix (#685)
 
 4.12.0
 
@@ -904,7 +904,7 @@ Improvements:
 - Added configuration option for SQL parameters (#763)
 
 Bug Fixes:
-- Major optimisation of the chest management module of BetterTeams, this should provide a significant performance improvement (#768, #689) - Credit RVSkeLe
+- Major optimisation of the chest management module of AGX Clans, this should provide a significant performance improvement (#768, #689) - Credit RVSkeLe
 - Fixed a bug causing discord webhook messages to be sent twice (#757) - Credit svaningelgem
 - Fixed a NullPointerException in that could be triggered in the /team info command (#751, #749)- Credit Ceymikey
 - Updated support for UltimateClaims to support 3.0.0+ only (#766)
@@ -924,8 +924,8 @@ Bug Fixes:
 4.13.3:
 
 Improvements:
-- Added %betterteams_hashome%` placeholder (#693)
-- Added %betterteams_teamchat%` placeholder (#795)
+- Added %AGX Clans_hashome%` placeholder (#693)
+- Added %AGX Clans_teamchat%` placeholder (#795)
 - Allowed hex color codes to be used in helpCommandColor (#791)
 - Added further configuration options for respawn types to /team anchor (#798) - Credit @Pavo44
 
@@ -959,9 +959,9 @@ Bug Fixes:
 4.15.0:
 
 Features:
-- Added luckperms context support, See [the dedicated wiki page](https://betterteams.booksaw.dev/docs/dependencies/LuckPerms) (#867) - Credit IpMind
+- Added luckperms context support, See [the dedicated wiki page](https://AGX Clans.booksaw.dev/docs/dependencies/LuckPerms) (#867) - Credit IpMind
 - Added a metadata system, so admins can add metadata to a team using `/teama meta` (#855) - Credit IpMind
-- Added placeholders for the metadata system using the placeholder ``%betterteams_meta_<key>%` (#833) - Credit IpMind
+- Added placeholders for the metadata system using the placeholder ``%AGX Clans_meta_<key>%` (#833) - Credit IpMind
 
 Improvements:
 - Added a permission node so a player is automatically anchored when they join a team (#884) - Credit gaboss44
@@ -992,4 +992,5 @@ Features:
 Improvements:
 
 Bug Fixes: 
+
 
