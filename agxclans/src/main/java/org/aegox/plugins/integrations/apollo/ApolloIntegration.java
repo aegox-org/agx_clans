@@ -6,10 +6,6 @@ import org.bukkit.entity.Player;
 
 import java.util.*;
 
-/**
- * Integración con Lunar Client Apollo (Team View).
- * Muestra marcadores de compañeros arriba de la cabeza, minimapa y HUD de dirección.
- */
 public class ApolloIntegration {
 
     private final Main plugin;
@@ -29,8 +25,6 @@ public class ApolloIntegration {
         Team team = plugin.getTeamManager().getPlayerTeam(player.getUniqueId());
         if (team == null) return;
 
-        // Enviar datos de equipo a través del canal de plugin messaging de Lunar Client
-        // Los miembros del clan verán marcadores del jugador
         Set<UUID> members = new HashSet<>(team.getMembers());
         clanMemberCache.put(player.getUniqueId(), members);
 

@@ -10,20 +10,15 @@ import org.bukkit.event.player.PlayerMoveEvent;
 import org.bukkit.event.player.PlayerCommandPreprocessEvent;
 import org.bukkit.event.player.AsyncPlayerChatEvent;
 
-import java.util.HashMap;
-import java.util.Map;
-import java.util.UUID;
+import java.util.*;
+import java.util.concurrent.ConcurrentHashMap;
 
-/**
- * Sistema AFK (Away From Keyboard).
- * Detecta inactividad y marca a los jugadores como AFK automáticamente.
- */
-public class AfkManager implements org.bukkit.event.Listener {
+public class AfkManager implements Listener {
 
     private final Main plugin;
-    private final Map<UUID, Long> lastActivity = new java.util.HashMap<>();
-    private final Map<UUID, Boolean> isAfk = new java.util.HashMap<>();
-    private final Map<UUID, String> afkReason = new java.util.HashMap<>();
+    private final Map<UUID, Long> lastActivity = new ConcurrentHashMap<>();
+    private final Map<UUID, Boolean> isAfk = new ConcurrentHashMap<>();
+    private final Map<UUID, String> afkReason = new ConcurrentHashMap<>();
 
     private int afkTimeoutMinutes = 5;
 
@@ -31,7 +26,6 @@ public class AfkManager implements org.bukkit.event.Listener {
         this.plugin = plugin;
         this.afkTimeoutMinutes = plugin.getConfig().getInt("afk.timeoutMinutes", 5);
 
-        // Programar tarea periódica para verificar AFK
         Bukkit.getScheduler().runTaskTimer(plugin, this::checkAfk, 20L, 20L);
     }
 
@@ -84,20 +78,19 @@ public class AfkManager implements org.bukkit.event.Listener {
 
         UUID uuid = player.getUniqueId();
         if (isAfk.getOrDefault(uuid, false)) {
-            // El jugador se movió mientras estaba AFK, desactivar AFK
             removeAfk(player);
         }
         lastActivity.put(uuid, System.currentTimeMillis());
     }
 
     @EventHandler
-    public void onPlayerChat(org.bukkit.event.player.AsyncPlayerChatEvent event) {
+    public void onPlayerChat(AsyncPlayerChatEvent event) {
         Player player = event.getPlayer();
         if (player == null) return;
         lastActivity.put(player.getUniqueId(), System.currentTimeMillis());
         if (isAfk.getOrDefault(player.getUniqueId(), false)) {
             removeAfk(player);
-            event.setCancelled(true); // No enviar mensaje mientras está AFK
+            event.setCancelled(true);
             player.sendMessage("§aYa no estás AFK. Tu mensaje no se envió, escríbelo de nuevo.");
         }
     }

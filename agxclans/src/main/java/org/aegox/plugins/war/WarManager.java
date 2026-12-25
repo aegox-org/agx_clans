@@ -7,45 +7,30 @@ import org.bukkit.entity.Player;
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 
-/**
- * Gestor de guerras entre equipos.
- * Permite declarar guerras, acumular puntuación por muertes enemigas,
- * y declarar vencedores basándose en puntuación.
- */
 public class WarManager {
 
     private final Main plugin;
-
-    // teamId -> Set de teamIds enemigos
-    private final Map<String, Set<String>> wars = new ConcurrentHashMap<>();
-    // teamId -> score de guerra (puntos por muertes enemigas)
+    private final Map<UUID, Set<UUID>> wars = new ConcurrentHashMap<>();
     private final Map<String, Integer> warScores = new ConcurrentHashMap<>();
 
     public WarManager(Main plugin) {
         this.plugin = plugin;
     }
 
-    /**
-     * Declara guerra entre dos equipos.
-     * Retorna true si se declaró la guerra exitosamente.
-     */
-    public boolean declareWar(String teamAId, String teamBId) {
+    public boolean declareWar(UUID teamAId, UUID teamBId) {
         if (teamAId.equals(teamBId)) return false;
 
         wars.computeIfAbsent(teamAId, k -> new HashSet<>()).add(teamBId);
         wars.computeIfAbsent(teamBId, k -> new HashSet<>()).add(teamAId);
 
-        warScores.putIfAbsent(teamAId, 0);
-        warScores.putIfAbsent(teamBId, 0);
+        warScores.putIfAbsent(teamAId.toString(), 0);
+        warScores.putIfAbsent(teamBId.toString(), 0);
 
         plugin.getLogger().info("Guerra declarada: " + teamAId + " vs " + teamBId);
         return true;
     }
 
-    /**
-     * Termina la guerra entre dos equipos.
-     */
-    public boolean endWar(String teamAId, String teamBId) {
+    public boolean endWar(UUID teamAId, UUID teamBId) {
         Set<String> alliesA = wars.get(teamAId);
         Set<String> alliesB = wars.get(teamBId);
         if (alliesA == null || alliesB == null) return false;
@@ -59,10 +44,6 @@ public class WarManager {
         return true;
     }
 
-    /**
-     * Registra una muerte en guerra. El jugador killer mata a victim.
-     * Si están en guerra, suman puntos al equipo del killer.
-     */
     public void onKill(UUID killerUuid, UUID victimUuid) {
         if (killerUuid.equals(victimUuid)) return;
 
@@ -70,49 +51,41 @@ public class WarManager {
         Team victimTeam = plugin.getTeamManager().getPlayerTeam(victimUuid);
 
         if (killerTeam == null || victimTeam == null) return;
-        if (killerTeam.getId().equals(victimTeam.getId())) return; // mismo equipo
+        if (killerTeam.getId().equals(victimTeam.getId())) return;
 
-        // Verificar si están en guerra
         if (!isWar(killerTeam.getId(), victimTeam.getId())) return;
 
-        // Sumar puntuación al equipo asesino
-        String killerTeamId = killerTeam.getId();
+        String killerTeamId = killerTeam.getId().toString();
         warScores.put(killerTeamId, warScores.getOrDefault(killerTeamId, 0) + 1);
 
         plugin.getLogger().info("Puntuación de guerra: " + killerTeamId + " +1 (total: " + warScores.get(killerTeamId) + ")");
     }
 
-    /**
-     * Verifica si dos equipos están en guerra.
-     */
-    public boolean isWar(String teamAId, String teamBId) {
+    public boolean isWar(UUID teamAId, UUID teamBId) {
         if (teamAId.equals(teamBId)) return false;
         Set<String> allies = wars.get(teamAId);
         return allies != null && allies.contains(teamBId);
     }
 
-    /**
-     * Obtiene la puntuación de guerra de un equipo.
-     */
-    public int getWarScore(String teamId) {
-        return warScores.getOrDefault(teamId, 0);
+    public int getWarScore(UUID teamId) {
+        return warScores.getOrDefault(teamId.toString(), 0);
     }
 
-    /**
-     * Obtiene todos los enemigos de un equipo.
-     */
-    public Set<String> getEnemies(String teamId) {
-        return wars.getOrDefault(teamId, Collections.emptySet());
+    public Set<UUID> getEnemies(UUID teamId) {
+        Set<String> enemyIds = wars.get(teamId);
+        if (enemyIds == null) return Collections.emptySet();
+        Set<UUID> result = new HashSet<>();
+        for (String id : enemyIds) {
+            result.add(UUID.fromString(id));
+        }
+        return result;
     }
 
-    /**
-     * Obtiene el equipo ganador de una guerra (el con más puntuación).
-     */
-    public String getWinner(String teamAId, String teamBId) {
-        int scoreA = warScores.getOrDefault(teamAId, 0);
-        int scoreB = warScores.getOrDefault(teamBId, 0);
-        if (scoreA > scoreB) return teamAId;
-        if (scoreB > scoreA) return teamBId;
-        return null; // Empate
+    public String getWinner(UUID teamAId, UUID teamBId) {
+        int scoreA = warScores.getOrDefault(teamAId.toString(), 0);
+        int scoreB = warScores.getOrDefault(teamBId.toString(), 0);
+        if (scoreA > scoreB) return teamAId.toString();
+        if (scoreB > scoreA) return teamBId.toString();
+        return null;
     }
 }

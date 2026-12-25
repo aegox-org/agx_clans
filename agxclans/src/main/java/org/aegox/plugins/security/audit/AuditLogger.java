@@ -8,10 +8,6 @@ import java.time.*;
 import java.time.format.*;
 import java.util.*;
 
-/**
- * Logger de auditoría para acciones de clanes.
- * Registra quién creó, disolvió, promovió, etc.
- */
 public class AuditLogger {
 
     private final Main plugin;

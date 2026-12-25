@@ -5,10 +5,6 @@ import org.aegox.plugins.team.domain.Team;
 import me.clip.placeholderapi.expansion.PlaceholderExpansion;
 import org.bukkit.entity.Player;
 
-/**
- * Placeholders de PlaceholderAPI para AGX Clans.
- * Formato: %agx_clan_<placeholder>%
- */
 public class ClanPlaceholders extends PlaceholderExpansion {
 
     private final Main plugin;

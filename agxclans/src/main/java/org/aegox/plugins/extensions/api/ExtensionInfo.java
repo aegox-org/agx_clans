@@ -2,10 +2,6 @@ package org.aegox.plugins.extensions.api;
 
 import java.io.File;
 
-/**
- * Información metadata de una extensión cargada.
- * No contiene lógica, solo datos descriptivos del archivo JAR y la clase.
- */
 public class ExtensionInfo {
 
     private final String name;
@@ -19,8 +15,8 @@ public class ExtensionInfo {
         this.name = name;
         this.version = version;
         this.author = author;
-        this.jarFile = jarFile;
         this.description = "";
+        this.jarFile = jarFile;
         this.loaded = true;
     }
 
@@ -33,29 +29,12 @@ public class ExtensionInfo {
         this.loaded = true;
     }
 
-    public String getName() {
-        return name;
-    }
-
-    public String getVersion() {
-        return version;
-    }
-
-    public String getAuthor() {
-        return author;
-    }
-
-    public String getDescription() {
-        return description;
-    }
-
-    public File getJarFile() {
-        return jarFile;
-    }
-
-    public boolean isLoaded() {
-        return loaded;
-    }
+    public String getName() { return name; }
+    public String getVersion() { return version; }
+    public String getAuthor() { return author; }
+    public String getDescription() { return description; }
+    public File getJarFile() { return jarFile; }
+    public boolean isLoaded() { return loaded; }
 
     @Override
     public String toString() {

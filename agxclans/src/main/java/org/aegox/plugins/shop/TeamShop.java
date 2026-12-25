@@ -4,14 +4,6 @@ import org.aegox.plugins.core.Main;
 import org.aegox.plugins.team.domain.Team;
 import org.bukkit.entity.Player;
 
-import java.util.HashMap;
-import java.util.Map;
-
-/**
- * Sistema de tienda de equipos (team shop).
- * Permite a los equipos comprar mejoras, warps adicionales, niveles, etc.
- * usando el banco del equipo.
- */
 public class TeamShop {
 
     private final Main plugin;
@@ -20,13 +12,10 @@ public class TeamShop {
         this.plugin = plugin;
     }
 
-    /**
-     * Compra un nivel adicional para el equipo.
-     */
     public boolean buyLevel(Team team, Player buyer) {
         if (team == null || buyer == null) return false;
         int currentLevel = team.getLevel();
-        int cost = 5000 * currentLevel; // Costo base por nivel
+        int cost = 5000 * currentLevel;
 
         if (team.getBalance() < cost) {
             buyer.sendMessage("§cNo hay suficiente dinero en el banco del equipo. Necesitas: §b" + cost + "§c monedas.");
@@ -39,9 +28,6 @@ public class TeamShop {
         return true;
     }
 
-    /**
-     * Compra un warp adicional para el equipo.
-     */
     public boolean buyWarp(Team team, Player buyer) {
         if (team == null || buyer == null) return false;
         int cost = 5000;
@@ -56,9 +42,6 @@ public class TeamShop {
         return true;
     }
 
-    /**
-     * Compra un miembro adicional para el equipo.
-     */
     public boolean buyMemberSlot(Team team, Player buyer) {
         if (team == null || buyer == null) return false;
         int cost = 10000;
@@ -73,9 +56,6 @@ public class TeamShop {
         return true;
     }
 
-    /**
-     * Compra un ender chest adicional para el equipo.
-     */
     public boolean buyEchest(Team team, Player buyer) {
         if (team == null || buyer == null) return false;
         int cost = 25000;
@@ -90,37 +70,22 @@ public class TeamShop {
         return true;
     }
 
-    /**
-     * Obtiene el costo de subir de nivel.
-     */
     public int getLevelUpCost(int currentLevel) {
         return 5000 * currentLevel;
     }
 
-    /**
-     * Obtiene el costo de un warp adicional.
-     */
     public int getWarpCost() {
         return 5000;
     }
 
-    /**
-     * Obtiene el costo de un miembro adicional.
-     */
     public int getMemberSlotCost() {
         return 10000;
     }
 
-    /**
-     * Obtiene el costo de un ender chest adicional.
-     */
     public int getEchestCost() {
         return 25000;
     }
 
-    /**
-     * Muestra el menú de la tienda al jugador.
-     */
     public void showShop(Player player) {
         if (player == null) return;
 
@@ -138,12 +103,9 @@ public class TeamShop {
         player.sendMessage("§73. §aMiembro adicional - §b" + getMemberSlotCost() + " monedas");
         player.sendMessage("§74. §aEnder Chest adicional - §b" + getEchestCost() + " monedas");
         player.sendMessage("");
-        player.sendMessage("§7Usa: /team shop buy <numero>");
+        player.sendMessage("§7Usa: /team shop buy <número>");
     }
 
-    /**
-     * Procesa una compra en la tienda.
-     */
     public boolean buy(Team team, Player buyer, int itemId) {
         if (team == null || buyer == null) return false;
 

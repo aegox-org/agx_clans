@@ -1,4 +1,4 @@
-﻿# AGX Clans configuraciÃ³n principal
+﻿# BetterTeams configuración principal
 # Paquete: org.aegox.plugins.core
 
 # Idioma del plugin (en, es, etc.)
@@ -11,17 +11,17 @@ storageType: SQLITE
 database:
   host: localhost
   port: 3306
-  database: AGX Clans
+  database: agxclans
   user: root
   password: password
-  tablePrefix: AGX Clans_
+  tablePrefix: AGXClans_
 
-# Cifrado de datos sensibles (contraseÃ±as de warps, metadatos)
+# Cifrado de datos sensibles (contraseñas de warps, metadatos)
 encryptSensitiveData: true
 encryptionKey: "cambia_esta_clave_por_una_segura_32_chars"
 
 # Prefijo de mensajes
-prefixFormat: '&7[&6AGX Clans&7] '
+prefixFormat: '&7[&6BetterTeams&7] '
 
 # Nombre del equipo sobre la cabeza
 prefix: name
@@ -30,43 +30,46 @@ displayTeamName: prefix
 # Evitar team-kill entre miembros del mismo equipo
 disableCombat: true
 
-# LÃ­mite de aliados por equipo
+# Límite de aliados por equipo
 allyLimit: 5
 
-# Longitud mÃ¡xima del nombre del equipo
+# Longitud máxima del nombre del equipo
 maxTeamLength: 12
 minTeamLength: 2
 
-# EconomÃ­a (Vault si estÃ¡ instalado, sino interno)
+# Economía (Vault si está instalado, sino interno)
 useVault: true
 moneyDecimalPlaces: 2
 useShortMoney: false
 
-# Impuestos de equipo (team tax) - configurable
-teamTaxEnabled: false
+# Impuestos de equipo (team tax)
+teamTaxEnabled: true
 teamTaxPercentage: 5.0
 
-# LÃ­mites de balance por nivel (configurable)
+# Límites de balance por nivel
 maxBalanceLevel1: 10000.0
 maxBalanceLevel10: 100000.0
 
-# Niveles escalonados: nivel 1-x = 1, x-z = 2, etc.
+# Niveles escalonados
 levelTiers:
   - min: 1
     max: 10
     memberLimit: 5
     maxWarps: 2
     maxChests: 2
+    maxHomes: 1
   - min: 11
     max: 25
     memberLimit: 10
     maxWarps: 4
     maxChests: 4
+    maxHomes: 2
   - min: 26
     max: 50
     memberLimit: 20
     maxWarps: 8
     maxChests: 8
+    maxHomes: 3
 
 # Estados de guerra entre equipos
 enableWarSystem: true
@@ -79,47 +82,6 @@ anchor:
   priority: HIGH
 
 # Ender chest compartido
-echestEnabled: true
-
-# Claims de cofres
-chestClaimsEnabled: true
-allowAllyChests: true
-
-# Webhooks de Discord (vÃ­a extensiÃ³n)
-discordWebhookEnabled: false
-
-# Actualizaciones
-checkUpdates: true
-
-# Compatibilidad de versiones (1.19, 1.20, 1.21, 26.x)
-supportedVersions:
-  - "1.19.x"
-  - "1.20.x"
-  - "1.21.x"
-  - "26.x.x"
-
-# Colores soportados: legacy, hex, RGB
-colorFormat: legacy
-
-# Tab completion habilitado
-tabCompletion: true
-
-# M10 - Warps
-warps:
-  enabled: true
-  passwordEnabled: true
-  publicWarpAllowed: true
-  teleportDelay: 0
-  noMove: false
-
-# M12 - Claims de cofres
-chestClaims:
-  enabled: true
-  protectHoppers: true
-  protectPistons: true
-  allowAllyChestsDefault: true
-
-# M13 - Ender Chest compartido
 echest:
   sharedMode: true
   maxSlots: 54
@@ -127,3 +89,39 @@ echest:
   closeOnDisband: true
   adminCanView: true
 
+# Webhooks de Discord
+discord:
+  serverWebhookUrl: ""
+  enabled: false
+
+# Apollo (Lunar Client)
+apollo:
+  teamview:
+    enabled: false
+
+# Configuración AFK
+afk:
+  timeoutMinutes: 5
+
+# Comando
+command:
+  team: [ ]
+  teama:
+    - teama
+
+# Comandos alternativos
+command.team: [ ]
+command.teama:
+  - teama
+
+# Comandos alternativos
+command.team:
+  - team
+  - clan
+command.teama:
+  - teama
+  - aegoxclan
+  - agxclan
+
+# Tab completion
+tabCompletion: true

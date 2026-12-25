@@ -10,10 +10,6 @@ import java.util.Map;
 import java.util.UUID;
 import java.util.logging.Level;
 
-/**
- * Banco de equipo. Usa Vault si está disponible, si no usa sistema interno.
- * Impuestos (team tax) configurables y aplicados automáticamente.
- */
 public class TeamBank {
 
     private final Main plugin;
@@ -28,7 +24,7 @@ public class TeamBank {
 
     private void setupEconomy() {
         if (plugin.getConfig().getBoolean("useVault", true)) {
-            RegisteredServiceProvider<Economy> rsp = plugin.getServer().getServicesManager().getRegistration(Economy.class);
+            org.bukkit.plugin.RegisteredServiceProvider<Economy> rsp = plugin.getServer().getServicesManager().getRegistration(Economy.class);
             if (rsp != null) {
                 vaultEconomy = rsp.getProvider();
                 useVault = true;
@@ -41,9 +37,7 @@ public class TeamBank {
         }
     }
 
-    public boolean hasVault() {
-        return useVault;
-    }
+    public boolean hasVault() { return useVault; }
 
     public double getBalance(Team team) {
         if (useVault && vaultEconomy != null) {
@@ -63,29 +57,15 @@ public class TeamBank {
         team.setBalance(amount);
     }
 
-    /**
-     * Deposita dinero al banco del equipo. Si está habilitado el impuesto de equipo,
-     * un porcentaje se retiene automáticamente.
-     *
-     * @param team   el equipo
-     * @param amount cantidad a depositar
-     * @return true si el depósito se realizó con éxito
-     */
     public boolean deposit(Team team, double amount) {
         if (amount <= 0) return false;
-
         double amountToDeposit = amount;
         double taxAmount = 0.0;
 
-        // Aplicar impuesto de equipo si está habilitado
         if (plugin.getConfig().getBoolean("teamTaxEnabled", false)) {
             double percentage = plugin.getConfig().getDouble("teamTaxPercentage", 5.0);
             taxAmount = amount * (percentage / 100.0);
             amountToDeposit = amount - taxAmount;
-
-            if (taxAmount > 0) {
-                plugin.getLogger().info("Impuesto de equipo aplicado: " + taxAmount + " de " + amount);
-            }
         }
 
         double current = getBalance(team);
@@ -101,21 +81,12 @@ public class TeamBank {
         return true;
     }
 
-    /**
-     * Aplica impuesto de equipo (team tax) sobre una ganancia individual.
-     * Retorna la cantidad que va al banco del equipo.
-     */
-    public double applyTax(double amount, UUID playerUUID) {
-        if (!plugin.getConfig().getBoolean("teamTaxEnabled", false)) {
-            return 0.0;
-        }
+    public double applyTax(double amount) {
+        if (!plugin.getConfig().getBoolean("teamTaxEnabled", false)) return 0.0;
         double percentage = plugin.getConfig().getDouble("teamTaxPercentage", 5.0);
         return amount * (percentage / 100.0);
     }
 
-    /**
-     * Verifica límite de balance según nivel del equipo.
-     */
     public boolean exceedsLimit(Team team, double newBalance) {
         int level = team.getLevel();
         double maxBalance;
@@ -131,14 +102,8 @@ public class TeamBank {
         return newBalance > maxBalance;
     }
 
-    /**
-     * Calcula el impuesto que se aplicaría a una cantidad dada.
-     * Útil para mostrar al usuario cuánto se retendrá antes de hacer el depósito.
-     */
     public double calculateTax(double amount) {
-        if (!plugin.getConfig().getBoolean("teamTaxEnabled", false)) {
-            return 0.0;
-        }
+        if (!plugin.getConfig().getBoolean("teamTaxEnabled", false)) return 0.0;
         double percentage = plugin.getConfig().getDouble("teamTaxPercentage", 5.0);
         return amount * (percentage / 100.0);
     }

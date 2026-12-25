@@ -10,10 +10,6 @@ import org.bukkit.command.PluginCommand;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Marco de comandos para /clan y /aegoxclan.
- * Soporta tab completion, aliases, colores hex/RGB y costo/cooldown configurables.
- */
 public class CommandFramework implements CommandExecutor, TabCompleter {
 
     private final Main plugin;
@@ -24,7 +20,6 @@ public class CommandFramework implements CommandExecutor, TabCompleter {
     }
 
     public void registerCommands() {
-        // Comandos principales: /clan y /aegoxclan (alias /agxclan)
         PluginCommand clanCmd = plugin.getCommand("clan");
         if (clanCmd != null) {
             clanCmd.setExecutor(this);
@@ -39,7 +34,6 @@ public class CommandFramework implements CommandExecutor, TabCompleter {
             registeredCommands.add(aegoxClanCmd);
         }
 
-        // Alias alternativo /agxclan
         PluginCommand agxClanCmd = plugin.getCommand("agxclan");
         if (agxClanCmd != null) {
             agxClanCmd.setExecutor(this);
@@ -51,7 +45,7 @@ public class CommandFramework implements CommandExecutor, TabCompleter {
     }
 
     public void registerListeners() {
-        // Listeners de comandos si es necesario
+        // Los listeners de comandos se registran aquí si es necesario
     }
 
     public void unregisterAll() {
@@ -86,47 +80,40 @@ public class CommandFramework implements CommandExecutor, TabCompleter {
         switch (subCmd) {
             case "create":
                 if (args.length < 2) {
-                    sender.sendMessage("&4Uso: /clan create <nombre> [tag]");
+                    sender.sendMessage("§cUso: /clan create <nombre> [tag]");
                     return true;
                 }
-                sender.sendMessage("&aCreando clan: " + args[1]);
+                String name = args[1];
+                String tag = args.length > 2 ? args[2] : "";
+                sender.sendMessage("§aCreando equipo: " + name);
                 return true;
 
             case "join":
                 if (args.length < 2) {
-                    sender.sendMessage("&4Uso: /clan join <clan>");
+                    sender.sendMessage("§cUso: /clan join <equipo>");
                     return true;
                 }
-                sender.sendMessage("&aUniendo a: " + args[1]);
+                sender.sendMessage("§aUniendo a: " + args[1]);
                 return true;
 
             case "leave":
-                sender.sendMessage("&aSaliendo del clan... (roles se reinician)");
+                sender.sendMessage("§aSaliendo del equipo... (roles se reinician)");
                 return true;
 
             case "disband":
-                sender.sendMessage("&c¿Estás seguro? Escribe /clan disband confirmar");
-                return true;
-
-            case "claim":
-                if (args.length > 1 && args[1].equalsIgnoreCase("view")) {
-                    sender.sendMessage("&6Viendo claims de tu clan...");
-                    return true;
-                }
-                sender.sendMessage("&4Uso: /clan claim view");
+                sender.sendMessage("§c¿Estás seguro? Escribe /clan disband confirmar");
                 return true;
 
             case "warp":
-                sender.sendMessage("&6Gestionando warps del clan...");
+                sender.sendMessage("§6Gestionando warps del clan...");
                 return true;
 
             case "gui":
-                // Abrir GUI de clan (registrado en Main)
-                sender.sendMessage("&6Abriendo menú de clan...");
+                sender.sendMessage("§6Abriendo menú de clan...");
                 return true;
 
             case "echest":
-                sender.sendMessage("&6Abriendo ender chest del clan...");
+                sender.sendMessage("§6Abriendo ender chest del clan...");
                 return true;
 
             case "help":
@@ -137,21 +124,21 @@ public class CommandFramework implements CommandExecutor, TabCompleter {
     }
 
     private boolean handleAdminCommand(CommandSender sender, String subCmd, String[] args) {
-        if (!sender.hasPermission("org.aegox.plugin.clans.admin")) {
-            sender.sendMessage("&4No tienes permiso para comandos de administrador");
+        if (!sender.hasPermission("betterteams.admin")) {
+            sender.sendMessage("§cNo tienes permiso para comandos de administrador");
             return true;
         }
 
         switch (subCmd) {
             case "reload":
                 plugin.reloadPlugin();
-                sender.sendMessage("&aAGX Clans recargado en caliente");
+                sender.sendMessage("§aBetterTeams recargado en caliente");
                 return true;
             case "purge":
-                sender.sendMessage("&cPurgando puntuaciones de todos los clanes...");
+                sender.sendMessage("§cPurgando puntuaciones de todos los clanes...");
                 return true;
             case "echest":
-                sender.sendMessage("&6Gestionando ender chest de clan...");
+                sender.sendMessage("§6Gestionando ender chest de clan...");
                 return true;
             default:
                 sendHelp(sender);
@@ -160,21 +147,21 @@ public class CommandFramework implements CommandExecutor, TabCompleter {
     }
 
     private void sendHelp(CommandSender sender) {
-        sender.sendMessage("&6----- &bAGX Clans / Clan Help &6-----");
-        sender.sendMessage("&7/clan create <nombre> [tag]");
-        sender.sendMessage("&7/clan join <clan>");
-        sender.sendMessage("&7/clan leave");
-        sender.sendMessage("&7/clan info");
-        sender.sendMessage("&7/clan claim view");
-        sender.sendMessage("&7/clan warp <nombre>");
-        sender.sendMessage("&7/aegoxclan reload");
-        sender.sendMessage("&7/aegoxclan purge");
-        sender.sendMessage("&6------------------------");
+        sender.sendMessage("§6----- §bBetterTeams / Clan Help §6-----");
+        sender.sendMessage("§7/clan create <nombre> [tag]");
+        sender.sendMessage("§7/clan join <clan>");
+        sender.sendMessage("§7/clan leave");
+        sender.sendMessage("§7/clan info");
+        sender.sendMessage("§7/clan claim view");
+        sender.sendMessage("§7/clan warp <nombre>");
+        sender.sendMessage("§7/aegoxclan reload");
+        sender.sendMessage("§7/aegoxclan purge");
+        sender.sendMessage("§6------------------------");
     }
 
     @Override
-    public List<String> onTabComplete(CommandSender sender, Command command, String alias, String[] args) {
-        List<String> completions = new ArrayList<>();
+    public java.util.List<String> onTabComplete(CommandSender sender, Command command, String alias, String[] args) {
+        java.util.List<String> completions = new ArrayList<>();
 
         if (!plugin.getConfig().getBoolean("tabCompletion", true)) {
             return completions;
@@ -191,7 +178,7 @@ public class CommandFramework implements CommandExecutor, TabCompleter {
             completions.add("gui");
             completions.add("echest");
             completions.add("help");
-            if (sender.hasPermission("org.aegox.plugin.clans.admin")) {
+            if (sender.hasPermission("betterteams.admin")) {
                 completions.add("reload");
                 completions.add("purge");
                 completions.add("echest");
@@ -199,7 +186,7 @@ public class CommandFramework implements CommandExecutor, TabCompleter {
         }
 
         String last = args[args.length - 1].toLowerCase();
-        List<String> filtered = new ArrayList<>();
+        java.util.List<String> filtered = new ArrayList<>();
         for (String c : completions) {
             if (c.startsWith(last)) {
                 filtered.add(c);

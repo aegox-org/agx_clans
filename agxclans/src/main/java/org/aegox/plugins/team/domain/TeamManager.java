@@ -9,8 +9,8 @@ import java.sql.Connection;
 import java.sql.SQLException;
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
-import java.util.logging.Level;
 import java.util.function.Supplier;
+import java.util.logging.Level;
 
 /**
  * Gestor central de equipos.
@@ -48,17 +48,12 @@ public class TeamManager {
      * Ejecuta una operación dentro de una transacción atómica.
      * Si la operación lanza una excepción, se revierten los cambios en memoria.
      * Para almacenamiento SQL, se usa transacción real de JDBC.
-     *
-     * @param operation la operación a ejecutar atómicamente
-     * @return el resultado de la operación
-     * @throws Exception si la operación falla
      */
     public <T> T ejecutarEnTransaccion(Supplier<T> operation) throws Exception {
         Connection conn = null;
         boolean autoCommitOriginal = true;
 
         try {
-            // Si usamos almacenamiento SQL, iniciar transacción
             if (storage != null) {
                 conn = storage.getConnection();
                 autoCommitOriginal = conn.getAutoCommit();
@@ -67,14 +62,12 @@ public class TeamManager {
 
             T result = operation.get();
 
-            // Confirmar transacción
             if (conn != null) {
                 conn.commit();
             }
 
             return result;
         } catch (Exception e) {
-            // Revertir transacción SQL
             if (conn != null) {
                 try {
                     conn.rollback();
@@ -84,7 +77,6 @@ public class TeamManager {
             }
             throw e;
         } finally {
-            // Restaurar auto-commit original
             if (conn != null) {
                 try {
                     conn.setAutoCommit(autoCommitOriginal);
@@ -111,7 +103,6 @@ public class TeamManager {
         teamsByName.put(name, team);
         playerToTeam.put(ownerUUID, teamId);
 
-        // Persistir en storage
         saveTeam(team);
 
         plugin.getLogger().info("Equipo creado: " + name + " (ID: " + teamId + ")");
@@ -219,7 +210,6 @@ public class TeamManager {
     }
 
     private void saveTeam(Team team) {
-        // En producción, aquí se escribiría a storage
         if (storage == null) return;
         // Placeholder para persistencia real
     }
@@ -230,11 +220,6 @@ public class TeamManager {
 
     /**
      * Obtiene los equipos líderes por puntuación o balance con paginación.
-     *
-     * @param tipo   "score" o "balance"
-     * @param limit  cantidad máxima de equipos a devolver
-     * @param offset número de equipos a saltar (para paginación)
-     * @return lista de equipos ordenados
      */
     public List<Team> getTopTeams(String tipo, int limit, int offset) {
         List<Team> allTeams = new ArrayList<>(teamsById.values());
@@ -247,7 +232,6 @@ public class TeamManager {
             allTeams.sort((a, b) -> a.getName().compareToIgnoreCase(b.getName()));
         }
 
-        // Aplicar paginación
         int fromIndex = Math.min(offset, allTeams.size());
         int toIndex = Math.min(offset + limit, allTeams.size());
         if (fromIndex >= toIndex) {
@@ -257,9 +241,6 @@ public class TeamManager {
         return allTeams.subList(fromIndex, toIndex);
     }
 
-    /**
-     * Obtiene el total de equipos para paginación.
-     */
     public int getTotalTeamsCount() {
         return teamsById.size();
     }

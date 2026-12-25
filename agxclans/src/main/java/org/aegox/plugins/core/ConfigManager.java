@@ -8,10 +8,6 @@ import java.io.File;
 import java.io.IOException;
 import java.util.logging.Level;
 
-/**
- * Gestor de configuración del plugin.
- * Maneja config.yml, roles.yml y recarga en caliente.
- */
 public class ConfigManager {
 
     private final Main plugin;
@@ -31,7 +27,6 @@ public class ConfigManager {
         config = YamlConfiguration.loadConfiguration(configFile);
         rolesConfig = YamlConfiguration.loadConfiguration(rolesFile);
 
-        // Cargar defaults desde el jar si faltan archivos
         if (!configFile.exists()) {
             plugin.saveResource("config.yml", false);
             config = YamlConfiguration.loadConfiguration(configFile);
@@ -42,26 +37,17 @@ public class ConfigManager {
         }
     }
 
-    public FileConfiguration getConfig() {
-        return config;
-    }
-
-    public FileConfiguration getRolesConfig() {
-        return rolesConfig;
-    }
+    public FileConfiguration getConfig() { return config; }
+    public FileConfiguration getRolesConfig() { return rolesConfig; }
 
     public void saveConfig() {
-        try {
-            config.save(configFile);
-        } catch (IOException e) {
+        try { config.save(configFile); } catch (IOException e) {
             plugin.getLogger().log(Level.SEVERE, "No se pudo guardar config.yml", e);
         }
     }
 
     public void saveRoles() {
-        try {
-            rolesConfig.save(rolesFile);
-        } catch (IOException e) {
+        try { rolesConfig.save(rolesFile); } catch (IOException e) {
             plugin.getLogger().log(Level.SEVERE, "No se pudo guardar roles.yml", e);
         }
     }

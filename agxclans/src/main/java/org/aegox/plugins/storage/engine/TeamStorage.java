@@ -8,8 +8,6 @@ import java.sql.SQLException;
  * Implementaciones: SQLiteStorage, MySQLStorage, MariaDBStorage.
  */
 public interface TeamStorage {
-
     Connection getConnection() throws SQLException;
-
     void close() throws SQLException;
 }

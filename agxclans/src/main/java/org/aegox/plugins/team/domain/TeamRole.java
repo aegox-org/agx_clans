@@ -15,7 +15,7 @@ public class TeamRole {
 
     private final String id;
     private final String displayName;
-    private final int hierarchy; // mayor = más autoridad
+    private final int hierarchy;
     private final Set<String> permissions = new HashSet<>();
     private final RoleColor color;
 
@@ -26,31 +26,11 @@ public class TeamRole {
         this.color = color;
     }
 
-    public String getId() {
-        return id;
-    }
-
-    public String getDisplayName() {
-        return displayName;
-    }
-
-    public int getHierarchy() {
-        return hierarchy;
-    }
-
-    public Set<String> getPermissions() {
-        return permissions;
-    }
-
-    public void addPermission(String permission) {
-        permissions.add(permission);
-    }
-
-    public boolean hasPermission(String permission) {
-        return permissions.contains(permission);
-    }
-
-    public RoleColor getColor() {
-        return color;
-    }
+    public String getId() { return id; }
+    public String getDisplayName() { return displayName; }
+    public int getHierarchy() { return hierarchy; }
+    public Set<String> getPermissions() { return permissions; }
+    public void addPermission(String permission) { permissions.add(permission); }
+    public boolean hasPermission(String permission) { return permissions.contains(permission); }
+    public RoleColor getColor() { return color; }
 }

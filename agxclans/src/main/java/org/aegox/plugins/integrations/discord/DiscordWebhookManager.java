@@ -11,17 +11,12 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.logging.Level;
 
-/**
- * Gestor de webhooks de Discord.
- * Nivel 1: Canal oficial del servidor (envía a un canal fijo).
- * Nivel 2: Canal del clan (cada clan puede configurar su propio webhook).
- */
 public class DiscordWebhookManager {
 
     private final Main plugin;
     private final HttpClient httpClient;
-    private String serverWebhookUrl; // Nivel 1: canal oficial del servidor
-    private final Map<String, String> clanWebhookUrls = new HashMap<>(); // Nivel 2: clanId -> webhook URL
+    private String serverWebhookUrl;
+    private final Map<String, String> clanWebhookUrls = new HashMap<>();
 
     public DiscordWebhookManager(Main plugin) {
         this.plugin = plugin;
@@ -30,64 +25,75 @@ public class DiscordWebhookManager {
     }
 
     private void loadConfig() {
-        // Cargar webhook del servidor desde config.yml
         this.serverWebhookUrl = plugin.getConfig().getString("discord.serverWebhookUrl", "");
-        // Los webhooks de clan se cargan desde storage o config
     }
 
-    public void setServerWebhookUrl(String url) {
+    public void setWebhookUrl(String url) {
         this.serverWebhookUrl = url;
     }
 
-    public void setClanWebhookUrl(String clanId, String url) {
-        clanWebhookUrls.put(clanId, url);
+    public boolean hasWebhook() {
+        return serverWebhookUrl != null && !serverWebhookUrl.isEmpty();
     }
 
-    public void sendServerNotification(String title, String description) {
-        if (serverWebhookUrl == null || serverWebhookUrl.isEmpty()) return;
-        sendWebhook(serverWebhookUrl, title, description, 0x00AE86); // Color verde por defecto
+    public boolean isNotifyJoin() {
+        return notifyJoin;
     }
 
-    public void sendClanNotification(String clanId, String title, String description) {
-        String url = clanWebhookUrls.get(clanId);
-        if (url == null || url.isEmpty()) {
-            // Fallback al webhook del servidor si el clan no tiene uno
-            if (serverWebhookUrl != null && !serverWebhookUrl.isEmpty()) {
-                sendWebhook(serverWebhookUrl, "[" + clanId + "] " + title, description, 0x5865F2);
-            }
-            return;
-        }
-        sendWebhook(url, title, description, 0x5865F2); // Color blurple
+    public void setNotifyJoin(boolean notifyJoin) {
+        this.notifyJoin = notifyJoin;
     }
 
-    public void sendClanCreated(Team clan, String creatorName) {
-        String title = "Nuevo clan creado";
-        String description = "El clan **" + clan.getName() + "** fue creado por **" + creatorName + "**";
-        sendServerNotification(title, description);
-        sendClanNotification(clan.getId().toString(), "Clan creado", "Tu clan ha sido creado exitosamente.");
+    public boolean isNotifyLeave() {
+        return notifyLeave;
     }
 
-    public void sendClanDisbanded(Team clan, String disbanderName) {
-        String title = "Clan disuelto";
-        String description = "El clan **" + clan.getName() + "** ha sido disuelto por **" + disbanderName + "**";
-        sendServerNotification(title, description);
+    public void setNotifyLeave(boolean notifyLeave) {
+        this.notifyLeave = notifyLeave;
     }
 
-    public void sendClanChat(String clanId, String clanName, String playerName, String message) {
-        String title = "Chat de clan: " + clanName;
-        String description = "**" + playerName + ":** " + message;
-        sendClanNotification(clanId, title, description);
+    public boolean isNotifyCreate() {
+        return notifyCreate;
     }
 
-    public void sendClanWarDeclared(String clanIdA, String clanIdB, String clanNameA, String clanNameB) {
-        String title = "Guerra declarada";
-        String description = "El clan **" + clanNameA + "** ha declarado guerra al clan **" + clanNameB + "**";
-        sendServerNotification(title, description);
-        sendClanNotification(clanIdA, "Guerra declarada", "Estás en guerra con **" + clanNameB + "**");
-        sendClanNotification(clanIdB, "Guerra declarada", "El clan **" + clanNameA + "** te ha declarado la guerra");
+    public void setNotifyCreate(boolean notifyCreate) {
+        this.notifyCreate = notifyCreate;
     }
 
-    private void sendWebhook(String url, String title, String description, int color) {
+    public boolean isNotifyDisband() {
+        return notifyDisband;
+    }
+
+    public void setNotifyDisband(boolean notifyDisband) {
+        this.notifyDisband = notifyDisband;
+    }
+
+    public boolean isNotifyAlly() {
+        return notifyAlly;
+    }
+
+    public void setNotifyAlly(boolean notifyAlly) {
+        this.notifyAlly = notifyAlly;
+    }
+
+    public boolean isNotifyNeutral() {
+        return notifyNeutral;
+    }
+
+    public void setNotifyNeutral(boolean notifyNeutral) {
+        this.notifyNeutral = notifyNeutral;
+    }
+
+    private boolean notifyJoin = true;
+    private boolean notifyLeave = true;
+    private boolean notifyCreate = true;
+    private boolean notifyDisband = true;
+    private boolean notifyAlly = true;
+    private boolean notifyNeutral = true;
+
+    public void sendWebhook(String title, String description, int color) {
+        if (!hasWebhook()) return;
+
         try {
             String json = """
                 {
@@ -97,10 +103,10 @@ public class DiscordWebhookManager {
                         "color": %d
                     }]
                 }
-                """.formatted(escapeJson(title), escapeJson(description), color);
+        """.formatted(escapeJson(title), escapeJson(description), color);
 
             HttpRequest request = HttpRequest.newBuilder()
-                    .uri(URI.create(url))
+                    .uri(URI.create(serverWebhookUrl))
                     .header("Content-Type", "application/json")
                     .POST(HttpRequest.BodyPublishers.ofString(json))
                     .build();
@@ -108,16 +114,70 @@ public class DiscordWebhookManager {
             httpClient.sendAsync(request, HttpResponse.BodyHandlers.ofString())
                     .thenAccept(response -> {
                         if (response.statusCode() >= 400) {
-                            plugin.getLogger().warning("Discord webhook falló: HTTP " + response.statusCode());
+                            System.err.println("[DiscordWebhook] Error enviando webhook: HTTP " + response.statusCode());
                         }
                     })
                     .exceptionally(ex -> {
-                        plugin.getLogger().log(Level.WARNING, "Error enviando webhook de Discord", ex);
+                        System.err.println("[DiscordWebhook] Error enviando webhook: " + ex.getMessage());
                         return null;
                     });
         } catch (Exception e) {
-            plugin.getLogger().log(Level.WARNING, "Error construyendo webhook de Discord", e);
+            plugin.getLogger().log(Level.SEVERE, "Error construyendo webhook de Discord", e);
         }
+    }
+
+    public void sendTeamCreated(Team clan, String creatorName) {
+        String title = "Nuevo equipo creado";
+        String description = "El equipo **" + clan.getName() + "** fue creado por **" + creatorName + "**";
+        sendWebhook(title, description, 0x00AE86);
+        sendClanNotification(clan.getId().toString(), "Equipo creado", "Tu equipo ha sido creado exitosamente.");
+    }
+
+    public void sendTeamDisbanded(Team clan, String disbanderName) {
+        String title = "Equipo disuelto";
+        String description = "El equipo **" + clan.getName() + "** ha sido disuelto por **" + disbanderName + "**";
+        sendWebhook(title, description, 0xFF0000);
+        sendClanNotification(clan.getId().toString(), "Equipo disuelto", "Tu equipo ha sido disuelto.");
+    }
+
+    public void sendPlayerJoinedTeam(String playerName, String teamName) {
+        String title = "Nuevo miembro";
+        String description = "**" + playerName + "** se ha unido al equipo **" + teamName + "**.";
+        sendClanNotification(null, title, description);
+    }
+
+    public void sendPlayerLeftTeam(String playerName, String teamName) {
+        String title = "Miembro salió";
+        String description = "**" + playerName + "** ha salido del equipo **" + teamName + "**.";
+        sendClanNotification(null, title, description);
+    }
+
+    public void sendAllyFormed(String teamA, String teamB) {
+        String title = "Nueva alianza";
+        String description = "Los equipos **" + teamA + "** y **" + teamB + "** ahora son aliados.";
+        sendWebhook(title, description, 0x00AAFF);
+        sendClanNotification(null, title, description);
+    }
+
+    public void sendAllyRemoved(String teamA, String teamB) {
+        String title = "Alianza terminada";
+        String description = "Los equipos **" + teamA + "** y **" + teamB + "** ya no son aliados.";
+        sendWebhook(title, description, 0xFF0000);
+    }
+
+    public void sendClanNotification(String clanId, String title, String description) {
+        String webhookUrl = clanWebhookUrls.get(clanId);
+        if (webhookUrl == null || webhookUrl.isEmpty()) {
+            if (serverWebhookUrl != null && !serverWebhookUrl.isEmpty()) {
+                sendWebhook(title, description, 0x5865F2);
+            }
+            return;
+        }
+        sendWebhook(title, description, 0x5865F2);
+    }
+
+    public void setClanWebhookUrl(String clanId, String url) {
+        clanWebhookUrls.put(clanId, url);
     }
 
     private String escapeJson(String s) {

@@ -15,15 +15,7 @@ public enum WarState {
         this.label = label;
     }
 
-    public String getLabel() {
-        return label;
-    }
-
-    public boolean isHostile() {
-        return this == ENEMY;
-    }
-
-    public boolean isFriendly() {
-        return this == ALLY;
-    }
+    public String getLabel() { return label; }
+    public boolean isHostile() { return this == ENEMY; }
+    public boolean isFriendly() { return this == ALLY; }
 }

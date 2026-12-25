@@ -6,8 +6,8 @@
 
     <parent>
         <groupId>org.aegox.plugins</groupId>
-        <artifactId>agxclans-parent</artifactId>
-        <version>5.2.0</version>
+        <artifactId>agx-clans-parent</artifactId>
+        <version>5.3.0</version>
         <relativePath>../pom.xml</relativePath>
     </parent>
 
@@ -40,7 +40,6 @@
         <dependency>
             <groupId>net.kyori</groupId>
             <artifactId>adventure-platform-bukkit</artifactId>
-            <version>4.4.1</version>
             <scope>compile</scope>
         </dependency>
 
@@ -51,18 +50,18 @@
             <scope>compile</scope>
         </dependency>
 
-        <!-- Vault (opcional en runtime, provided en build) -->
+        <!-- Vault (opcional en runtime) -->
         <dependency>
             <groupId>com.github.MilkBowl</groupId>
             <artifactId>VaultAPI</artifactId>
             <scope>provided</scope>
         </dependency>
 
-        <!-- PlaceholderAPI (compile para ClanPlaceholders) -->
+        <!-- PlaceholderAPI -->
         <dependency>
             <groupId>me.clip</groupId>
             <artifactId>placeholderapi</artifactId>
-            <scope>compile</scope>
+            <scope>provided</scope>
         </dependency>
 
         <!-- SQLite (almacenamiento local por defecto) -->
@@ -73,7 +72,7 @@
             <scope>compile</scope>
         </dependency>
 
-        <!-- MySQL/MariaDB (conector) -->
+        <!-- MySQL/MariaDB -->
         <dependency>
             <groupId>mysql</groupId>
             <artifactId>mysql-connector-java</artifactId>
@@ -81,7 +80,7 @@
             <scope>compile</scope>
         </dependency>
 
-        <!-- Test -->
+        <!-- Test dependencies -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter-api</artifactId>
@@ -98,6 +97,11 @@
             <scope>test</scope>
         </dependency>
         <dependency>
+            <groupId>org.mockito</groupId>
+            <artifactId>mockito-junit-jupiter</artifactId>
+            <scope>test</scope>
+        </dependency>
+        <dependency>
             <groupId>org.assertj</groupId>
             <artifactId>assertj-core</artifactId>
             <scope>test</scope>
@@ -105,9 +109,9 @@
     </dependencies>
 
     <build>
-        <finalName>AGX Clans-${project.version}</finalName>
+        <finalName>AgxClans-${project.version}</finalName>
         <sourceDirectory>src/main/java</sourceDirectory>
-        <testSourceDirectory>src/test/java</testSourceDirectory>
+        <testSourceDirectory>src/test/java</sourceDirectory>
         <plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -122,6 +126,8 @@
                                 <exclude>META-INF/*.SF</exclude>
                                 <exclude>META-INF/*.DSA</exclude>
                                 <exclude>META-INF/*.RSA</exclude>
+                                <exclude>META-INF/*</exclude>
+                                <exclude>META-INF/versions/**</exclude>
                             </excludes>
                         </filter>
                     </filters>
@@ -131,8 +137,18 @@
                             <manifestEntries>
                                 <Main-Class>org.aegox.plugins.core.Main</Main-Class>
                             </manifestEntries>
-                        </transformer>
+                        </transformener>
                     </transformers>
+                    <relocations>
+                        <relocation>
+                            <pattern>org.bstats</pattern>
+                            <shadedPattern>com.aegox.plugins.lib.org.bstats</shadedPattern>
+                        </relocation>
+                        <relocation>
+                            <pattern>net.kyori</pattern>
+                            <shadedPattern>com.aegox.plugins.lib.net.kyori</shadedPattern>
+                        </relocation>
+                    </relocations>
                 </configuration>
                 <executions>
                     <execution>
@@ -142,18 +158,6 @@
                         </goals>
                     </execution>
                 </executions>
-            </plugin>
-            <plugin>
-                <groupId>org.apache.maven.plugins</groupId>
-                <artifactId>maven-compiler-plugin</artifactId>
-                <version>3.15.0</version>
-                <configuration>
-                    <release>21</release>
-                    <compilerArgs>
-                        <arg>-Xlint:deprecation</arg>
-                        <arg>-Xlint:unchecked</arg>
-                    </compilerArgs>
-                </configuration>
             </plugin>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
@@ -197,4 +201,3 @@
         </resources>
     </build>
 </project>
-

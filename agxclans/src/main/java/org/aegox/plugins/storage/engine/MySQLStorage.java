@@ -3,12 +3,12 @@ package org.aegox.plugins.storage.engine;
 import org.aegox.plugins.core.Main;
 import org.bukkit.configuration.file.FileConfiguration;
 
-import java.sql.*;
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+import java.sql.Statement;
 import java.util.logging.Level;
 
-/**
- * Almacenamiento MySQL para redes grandes.
- */
 public class MySQLStorage implements TeamStorage {
 
     private final Connection connection;
@@ -19,14 +19,13 @@ public class MySQLStorage implements TeamStorage {
         try {
             String host = config.getString("database.host", "localhost");
             int port = config.getInt("database.port", 3306);
-            String database = config.getString("database.database", "agxclans");
+            String database = config.getString("database.database", "betterteams");
             String user = config.getString("database.user", "root");
             String password = config.getString("database.password", "password");
 
             String url = String.format("jdbc:mysql://%s:%d/%s?useSSL=false&allowPublicKeyRetrieval=true", host, port, database);
             connection = DriverManager.getConnection(url, user, password);
             connection.setAutoCommit(true);
-
             initializeTables();
             plugin.getLogger().info("MySQL almacenamiento conectado: " + host + ":" + port);
         } catch (SQLException e) {
@@ -51,30 +50,50 @@ public class MySQLStorage implements TeamStorage {
                     created_at BIGINT DEFAULT 0,
                     disbanded TINYINT DEFAULT 0
                 );
-                """);
-
+            """);
             stmt.executeUpdate("""
                 CREATE TABLE IF NOT EXISTS team_members (
                     team_id VARCHAR(36),
                     player_uuid VARCHAR(36),
-                    role VARCHAR(32) DEFAULT 'DEFAULT',
+                    rank VARCHAR(32) DEFAULT 'DEFAULT',
                     joined_at BIGINT DEFAULT 0,
                     PRIMARY KEY (team_id, player_uuid),
                     FOREIGN KEY (team_id) REFERENCES teams(id) ON DELETE CASCADE
                 );
-                """);
+            """);
+            stmt.executeUpdate("""
+                CREATE TABLE IF NOT EXISTS team_allies (
+                    team_id VARCHAR(36),
+                    ally_team_id VARCHAR(36),
+                    status VARCHAR(32) DEFAULT 'ALLY',
+                    PRIMARY KEY (team_id, ally_team_id),
+                    FOREIGN KEY (team_id) REFERENCES teams(id) ON DELETE CASCADE
+                );
+            """);
+            stmt.executeUpdate("""
+                CREATE TABLE IF NOT EXISTS team_warps (
+                    team_id VARCHAR(36),
+                    warp_name TEXT,
+                    world TEXT,
+                    min_x INTEGER,
+                    min_y INTEGER,
+                    min_z INTEGER,
+                    max_x INTEGER,
+                    max_y INTEGER,
+                    max_z INTEGER,
+                    password TEXT,
+                    PRIMARY KEY (team_id, warp_name),
+                    FOREIGN KEY (team_id) REFERENCES teams(id) ON DELETE CASCADE
+                );
+            """);
         }
     }
 
     @Override
-    public Connection getConnection() {
-        return connection;
-    }
+    public Connection getConnection() { return connection; }
 
     @Override
     public void close() throws SQLException {
-        if (connection != null && !connection.isClosed()) {
-            connection.close();
-        }
+        if (connection != null && !connection.isClosed()) connection.close();
     }
 }

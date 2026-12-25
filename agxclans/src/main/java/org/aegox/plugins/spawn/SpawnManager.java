@@ -8,10 +8,6 @@ import org.bukkit.entity.Player;
 import java.util.HashMap;
 import java.util.Map;
 
-/**
- * Gestor de spawn (punto de aparición) del servidor.
- * Permite establecer un spawn global y spawns por mundo.
- */
 public class SpawnManager {
 
     private final Main plugin;
@@ -22,7 +18,7 @@ public class SpawnManager {
         this.plugin = plugin;
     }
 
-    public void setGlobalSpawn(Location location) {
+    public void setSpawn(Location location) {
         this.globalSpawn = location;
         plugin.getLogger().info("Spawn global establecido en " + location.toString());
     }
@@ -35,18 +31,15 @@ public class SpawnManager {
     public Location getSpawn(Player player) {
         if (player == null) return globalSpawn;
 
-        // Primero intentar spawn del mundo actual
         String worldName = player.getWorld().getName();
         if (worldSpawns.containsKey(worldName)) {
             return worldSpawns.get(worldName);
         }
 
-        // Luego spawn global
         if (globalSpawn != null) {
             return globalSpawn;
         }
 
-        // Finalmente, spawn del mundo por defecto del servidor
         return player.getWorld().getSpawnLocation();
     }
 

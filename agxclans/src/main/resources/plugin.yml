@@ -130,15 +130,25 @@ permissions:
     default: op
   betterteams.claim.admin:
     default: op
-  # Permisos de extensiones
-  betterteams.extensions.discord:
-    description: Permite usar comandos de Discord webhook
+  betterteams.home.multiple:
+    default: false
+  betterteams.feed:
+    default: true
+  betterteams.heal:
+    default: true
+  betterteams.fly:
+    default: false
+  betterteams.gamemode:
     default: op
-  betterteams.extensions.discord.admin:
-    description: Acceso completo a la extensión de Discord
+  betterteams.nick:
+    default: true
+  betterteams.nick.other:
     default: op
-  betterteams.extensions.manage:
-    description: Permite gestionar extensiones (recargar, listar)
+  betterteams.chat.global:
+    default: true
+  betterteams.chat.ally:
+    default: true
+  betterteams.admin.title:
     default: op
-  betterteams.extensions.reload:
+  betterteams.admin.chatspy:
     default: op

@@ -6,10 +6,6 @@ import org.aegox.plugins.team.domain.Team;
 import java.util.*;
 import java.util.stream.Collectors;
 
-/**
- * Gestor de hologramas de leaderboard de clanes.
- * Integra con HolographicDisplays y DecentHolograms.
- */
 public class ClanHologramManager {
 
     private final Main plugin;
@@ -20,7 +16,6 @@ public class ClanHologramManager {
     }
 
     public void createLeaderboardHologram(String id, org.bukkit.Location location, String type) {
-        // type: "score" o "balance"
         ClanHologram holo = new ClanHologram(id, location, type);
         holograms.add(holo);
         updateHologram(holo);
@@ -72,24 +67,10 @@ public class ClanHologramManager {
             this.type = type;
         }
 
-        public String getId() {
-            return id;
-        }
-
-        public org.bukkit.Location getLocation() {
-            return location;
-        }
-
-        public String getType() {
-            return type;
-        }
-
-        public List<String> getLines() {
-            return lines;
-        }
-
-        public void setLines(List<String> lines) {
-            this.lines = lines;
-        }
+        public String getId() { return id; }
+        public org.bukkit.Location getLocation() { return location; }
+        public String getType() { return type; }
+        public List<String> getLines() { return lines; }
+        public void setLines(List<String> lines) { this.lines = lines; }
     }
 }

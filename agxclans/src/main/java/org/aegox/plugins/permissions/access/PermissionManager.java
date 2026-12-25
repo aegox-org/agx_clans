@@ -7,17 +7,12 @@ import java.util.*;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-/**
- * Gestor de permisos y control de acceso.
- * Soporta roles.yml, herencia de roles y nodos dinámicos (agxclans.limit.<numero>).
- * Integra con LuckPerms y otros gestores externos.
- */
 public class PermissionManager {
 
     private final Main plugin;
     private final Map<String, Set<String>> rolePermissions = new HashMap<>();
     private final Map<String, Integer> roleHierarchy = new HashMap<>();
-    private static final Pattern DYNAMIC_LIMIT = Pattern.compile("agxclans\\.limit\\.(\\d+)");
+    private static final Pattern DYNAMIC_LIMIT = Pattern.compile("betterteams\\.limit\\.(\\d+)");
 
     public PermissionManager(Main plugin) {
         this.plugin = plugin;
@@ -25,18 +20,17 @@ public class PermissionManager {
     }
 
     private void loadDefaultPermissions() {
-        // Permisos por defecto si no hay roles.yml
         Set<String> defaults = new HashSet<>();
-        defaults.add("agxclans.chat");
-        defaults.add("agxclans.warp");
+        defaults.add("betterteams.chat");
+        defaults.add("betterteams.warp");
         rolePermissions.put("DEFAULT", defaults);
         roleHierarchy.put("DEFAULT", 0);
 
         Set<String> admins = new HashSet<>();
-        admins.add("agxclans.invite");
-        admins.add("agxclans.kick");
-        admins.add("agxclans.promote");
-        admins.add("agxclans.demote");
+        admins.add("betterteams.invite");
+        admins.add("betterteams.kick");
+        admins.add("betterteams.promote");
+        admins.add("betterteams.demote");
         rolePermissions.put("ADMIN", admins);
         roleHierarchy.put("ADMIN", 10);
 
@@ -47,6 +41,7 @@ public class PermissionManager {
     }
 
     public boolean hasPermission(Player player, String permission) {
+        if (player == null) return false;
         if (player.isOp() || player.hasPermission("*")) {
             return true;
         }
@@ -54,7 +49,6 @@ public class PermissionManager {
             return true;
         }
 
-        // Verificar nodos dinámicos agxclans.limit.<numero>
         Matcher matcher = DYNAMIC_LIMIT.matcher(permission);
         if (matcher.matches()) {
             int limit = Integer.parseInt(matcher.group(1));
@@ -66,7 +60,7 @@ public class PermissionManager {
 
     private boolean hasLimitPermission(Player player, int limit) {
         for (int i = 100; i >= 1; i--) {
-            String node = "agxclans.limit." + i;
+            String node = "betterteams.limit." + i;
             if (player.hasPermission(node) && i <= limit) {
                 return true;
             }
@@ -90,9 +84,6 @@ public class PermissionManager {
         roleHierarchy.put(roleId, hierarchy);
     }
 
-    /**
-     * Verifica si un rol hereda de otro (Owner hereda Admin, etc.)
-     */
     public boolean inheritsFrom(String childRole, String parentRole) {
         Integer childHierarchy = roleHierarchy.get(childRole);
         Integer parentHierarchy = roleHierarchy.get(parentRole);
