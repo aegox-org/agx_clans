@@ -90,3 +90,11 @@ nb-configuration.xml
 server/
 dependency-reduced-pom.xml
 /wiki/static/javadocs/
+
+##############################
+## Security (secrets - NEVER commit)
+##############################
+security/
+*.secret
+*.key
+*.keys
