@@ -117,9 +117,9 @@ public class CommandFramework implements CommandExecutor, TabCompleter {
                 return true;
 
             case "help":
-            default:
-                sendHelp(sender);
-                return true;
+            HelpCommand helpCmd = new HelpCommand(plugin);
+            helpCmd.onCommand(sender, command, label, args);
+            return true;
         }
     }
 
