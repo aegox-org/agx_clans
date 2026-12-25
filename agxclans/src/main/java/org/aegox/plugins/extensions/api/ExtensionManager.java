@@ -11,7 +11,19 @@ import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.jar.JarEntry;
 import java.util.jar.JarFile;
+import java.util.logging.Level;
 
+/**
+ * Gestor de extensiones de BetterTeams / AGX Clans.
+ *
+ * <p>Descubre automáticamente archivos JAR en la carpeta
+ * {@code plugins/BetterTeams/extensions/}, los carga con su propio
+ * {@link URLClassLoader} para evitar conflictos de clases, e inicializa
+ * cada extensión que implemente {@link BetterTeamsExtension}.
+ *
+ * @author aegox
+ * @version 5.2.0
+ */
 public class ExtensionManager {
 
     private final Main plugin;
@@ -28,10 +40,14 @@ public class ExtensionManager {
         }
     }
 
+    /**
+     * Escanea la carpeta de extensiones y carga todas las extensiones válidas.
+     * Se invoca durante {@code onEnable} del plugin principal.
+     */
     public void initializeExtensions() {
         if (!extensionsFolder.exists()) {
+            plugin.getLogger().info("Carpeta de extensiones no encontrada, creando: " + extensionsFolder.getAbsolutePath());
             extensionsFolder.mkdirs();
-            plugin.getLogger().info("No se encontraron extensiones en " + extensionsFolder.getAbsolutePath());
             return;
         }
 
@@ -68,6 +84,10 @@ public class ExtensionManager {
         plugin.getLogger().info("Extensiones cargadas: " + extensions.size() + " de " + jars.length + " archivos JAR");
     }
 
+    /**
+     * Carga una extensión desde un archivo JAR individual.
+     * Busca clases que implementen {@link BetterTeamsExtension} y las instancia.
+     */
     private void loadExtension(File jarFile) throws Exception {
         try (JarFile jar = new JarFile(jarFile)) {
             Enumeration<JarEntry> entries = jar.entries();
@@ -104,7 +124,7 @@ public class ExtensionManager {
                         ));
 
                         extension.onEnable(plugin);
-                        plugin.getLogger().info("[Extensión] Registrada: " + extName + " v" + extension.getVersion() + " por " + extension.getAuthor());
+                        plugin.getLogger().info("[Extensión] Cargada: " + extName + " v" + extension.getVersion() + " por " + extension.getAuthor());
                     }
                 } catch (NoClassDefFoundError | NoSuchMethodError e) {
                     plugin.getLogger().fine("Clase no cargable en " + className + ": " + e.getMessage());
@@ -115,6 +135,9 @@ public class ExtensionManager {
         }
     }
 
+    /**
+     * Descarga todas las extensiones cargadas.
+     */
     public void unloadExtensions() {
         List<BetterTeamsExtension> toUnload = new ArrayList<>(extensions.values());
         for (BetterTeamsExtension ext : toUnload) {
@@ -129,18 +152,30 @@ public class ExtensionManager {
         extensionClassLoader = null;
     }
 
+    /**
+     * Devuelve la extensión con el nombre especificado, o null si no existe.
+     */
     public BetterTeamsExtension getExtension(String name) {
         return extensions.get(name);
     }
 
+    /**
+     * Devuelve todas las extensiones cargadas.
+     */
     public Collection<BetterTeamsExtension> getExtensions() {
         return Collections.unmodifiableCollection(extensions.values());
     }
 
+    /**
+     * Devuelve la metadata de todas las extensiones.
+     */
     public Map<String, ExtensionInfo> getExtensionInfos() {
         return Collections.unmodifiableMap(extensionInfos);
     }
 
+    /**
+     * Verifica si una extensión con el nombre dado está cargada.
+     */
     public boolean isExtensionLoaded(String name) {
         return extensions.containsKey(name);
     }
