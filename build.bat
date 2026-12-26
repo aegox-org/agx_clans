@@ -1,1 +1,1 @@
-@"C:\Users\Hp 15-Fb3093\Documents\juan-apps\apache-maven-3.10.3-bin\apache-maven-3.10.3\bin\mvn.cmd" -f "%~dp0pom.xml" clean package -DskipTests %*
+"C:\Users\Hp 15-Fb3093\Documents\juan-apps\apache-maven-3.10.3-bin\apache-maven-3.10.3\bin\mvn.cmd" -f "C:\Users\Hp 15-Fb3093\OneDrive\Documents\opencode-mc-proyects\agx-clans\BetterTeams\pom.xml" clean package -DskipTests
