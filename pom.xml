@@ -47,7 +47,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
         <maven.compiler.release>21</maven.compiler.release>
-        <java.version>21</maven.version>
+        <java.version>21</java.version>
 
         <!-- Versiones de Minecraft soportadas -->
         <spigot.1.19.version>1.19.4-R0.1-SNAPSHOT</spigot.1.19.version>
